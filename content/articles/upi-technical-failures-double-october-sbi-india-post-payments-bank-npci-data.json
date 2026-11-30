@@ -1,0 +1,33 @@
+{
+  "title": "UPI payment failures doubled at top banks in October as volumes hit a record",
+  "dek": "Technical declines at the 20 largest sending banks rose to 0.47% from 0.24%, led by State Bank of India and India Post Payments Bank, NPCI data shows.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "UPI",
+    "Banking",
+    "Digital policy"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-11-30T13:27:37Z",
+  "updatedAt": "2026-11-30T13:27:37Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Payments made through the Unified Payments Interface (UPI) failed for technical reasons about twice as often in October as in September at India's 20 largest sending banks, according to an analysis of bank-level data published by the National Payments Corporation of India (NPCI), which runs the system. The rise came in a month when UPI handled a record 25.47 billion transactions.\n\nThe volume-weighted technical decline rate across the 20 banks rose to 0.47% in October from 0.24% in September, according to the analysis published on Monday. Technical declines are failures caused by problems in a bank's or the network's systems, as opposed to \"business\" declines, which happen when a user enters a wrong PIN or exceeds a limit. Business declines at the same banks rose to 11.08% from 10.88%.\n\n## Which banks were affected\n\nThe biggest increases were at India Post Payments Bank, where the technical decline rate rose from 0.21% to 1.15%, and State Bank of India, the country's largest lender, where it rose from 0.38% to 1.09%, according to the analysis. Seven of the 20 banks more than doubled their technical decline rates, including Bank of Baroda (0.04% to 0.32%), Indian Bank (0.08% to 0.24%) and Punjab National Bank (0.06% to 0.18%). Axis Bank and HDFC Bank both rose from 0.01% to 0.03%, still among the lowest figures.\n\nThe highest business decline rates were at payments banks: Fino Payments Bank at 23.47%, India Post Payments Bank at 19.42% and Airtel Payments Bank at 19.26%. These figures largely reflect user errors, insufficient balances and transaction limits, but for the customer at the counter the effect is the same: the payment does not go through.\n\nNPCI publishes decline rates bank by bank and for payment apps, but it does not publish a single failure rate for the whole UPI network, and its data does not explain the causes of individual failures.\n\n## Why it matters\n\nAt October's volumes, even small percentages are large numbers. UPI processed 25.47 billion transactions worth ₹31.53 lakh crore in October, according to NPCI figures cited in reports, up from 24.07 billion worth ₹29.37 lakh crore in September, and average daily payments crossed ₹1 lakh crore in value for the first time. Daily volume averaged about 820 million transactions. A technical failure rate of 1% at a large bank means millions of failed payments in a month, often at shops, petrol pumps or ticket counters, and sometimes the money is debited and refunded later.\n\nOctober was also the festive month, when payment volumes peak. State Bank of India had announced scheduled maintenance windows during which its UPI service was unavailable, including one for 45 minutes in the early hours of 3 October, according to reports. The data does not show whether planned maintenance or unplanned problems caused most of the October rise.\n\n## What happens next\n\nNeither NPCI nor the banks named have commented publicly on the October figures. November's data, due early next month, will show whether the rise was a festive-season spike or a lasting strain on bank systems.",
+  "sources": [
+    {
+      "title": "MediaNama: UPI technical decline rate nearly doubles at top 20 banks",
+      "url": "https://www.medianama.com/2026/11/223-upi-technical-decline-rate-october-2026/"
+    },
+    {
+      "title": "Free Press Journal: UPI transactions hit 25.47 billion in October, value soars to ₹31.53 lakh crore",
+      "url": "https://www.freepressjournal.in/business/upi-transactions-hit-2547-billion-in-october-value-soars-to-3153-lakh-crore"
+    },
+    {
+      "title": "Business Today: SBI UPI to be unavailable for 45 minutes on Oct 3",
+      "url": "https://www.businesstoday.in/personal-finance/banking/story/paying-bills-with-upi-sbi-upi-to-be-unavailable-for-45-minutes-on-oct-3-559103-2026-10-01"
+    }
+  ],
+  "correction": ""
+}
