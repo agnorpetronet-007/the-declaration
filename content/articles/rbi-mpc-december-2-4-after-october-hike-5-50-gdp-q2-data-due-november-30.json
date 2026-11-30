@@ -1,0 +1,38 @@
+{
+  "title": "GDP data due on Monday ahead of an RBI policy week that could bring another rate rise",
+  "dek": "Economists expect July-September growth of about 7.6%. The RBI's rate-setting committee meets on 2-4 December, two months after it raised the repo rate to 5.50% and moved to 'calibrated tightening'.",
+  "section": "Business",
+  "format": "standard",
+  "topics": [
+    "RBI",
+    "GDP",
+    "Inflation"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-11-30T02:22:17.000Z",
+  "updatedAt": "2026-11-30T02:22:17.000Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "India's official estimate of economic growth in the July-September quarter is due on Monday, two days before the Reserve Bank of India's Monetary Policy Committee begins a three-day meeting that could bring a second interest-rate rise in two months. The committee meets from 2 to 4 December and announces its decision on Friday.\n\nA poll of 43 economists put median growth in the quarter at 7.6% from a year earlier, with forecasts ranging from 6.6% to 8.2%, according to reports. Gross value added, a measure of output that leaves out taxes and subsidies, was expected to grow 7.7%. The economy grew 7.8% in April-June.\n\n## Where the RBI stands\n\nAt its last meeting, on 5-7 October, the committee voted unanimously to raise the policy repo rate, the rate at which the RBI lends to banks, by 25 basis points to 5.50%, according to the RBI's resolution. It changed its stance to \"calibrated tightening\", with two of the six members, Nagesh Kumar and Ram Singh, preferring to keep a neutral stance. The standing deposit facility rate is 5.25% and the marginal standing facility rate 5.75%.\n\nThe RBI projected consumer price inflation of 6.0% in October-December and 5.7% in January-March, above its 4% target and close to the 6% upper limit of its tolerance band. It put growth for 2026-27 at 7.1%, with 6.9% in the October-December quarter. The RBI said in October that rate cuts were not on the table in the near term, according to reports, so the choice this week is between another rise and a pause. Economists' views are divided, according to reports, and there is no clear consensus.\n\n## Pressures on the decision\n\nOil is the main external pressure. Iran's closure of the Strait of Hormuz has cut tanker traffic through the waterway to a handful of ships a day, and the international benchmark Brent crude settled at about $95 a barrel on Friday. India imports most of its crude oil, so higher prices feed into fuel costs, inflation and the rupee.\n\nAt the same time, banking-system liquidity has slipped into deficit. Last week the RBI lowered the minimum share of the cash reserve ratio banks must keep on a daily basis to 90%, giving them more room to manage cash. A rate rise would make loans and home-loan EMIs more expensive for borrowers whose rates are linked to the repo rate, while a strong GDP figure would give the committee more room to focus on inflation.\n\n## What happens next\n\n- Monday, 30 November: the National Statistics Office releases its estimate for July-September GDP\n- Wednesday, 2 December: the Monetary Policy Committee's meeting begins\n- Friday, 4 December: the RBI announces its decision, usually at 10 am IST",
+  "sources": [
+    {
+      "title": "RBI: Monetary Policy Statement, 2026-27, Resolution of the Monetary Policy Committee, October 5 to 7, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+      "primary": true
+    },
+    {
+      "title": "Investing.com (Reuters): Indian economic growth seen at annual 7.6% in July-September quarter, Reuters poll",
+      "url": "https://www.investing.com/news/economy-news/indian-economicgrowth-seen-at-annual-76-in-julyseptember-quarter-reuters-poll-5034938"
+    },
+    {
+      "title": "Straits Daily Brief: Strait of Hormuz news, 29 November 2026",
+      "url": "https://straits.live/briefs/2026-11-29"
+    },
+    {
+      "title": "Billcut: RBI policy December 2026, date, forecasts and EMI impact",
+      "url": "https://www.billcut.com/blogs/rbi-policy-december-2026/"
+    }
+  ],
+  "correction": ""
+}
