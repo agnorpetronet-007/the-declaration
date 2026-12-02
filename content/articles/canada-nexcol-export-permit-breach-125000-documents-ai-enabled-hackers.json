@@ -1,0 +1,37 @@
+{
+  "title": "Canada says hackers using AI tools took 125,000 files from its export-permit system",
+  "dek": "About 4,600 people and organisations were affected by the breach of the NEXCOL portal that exporters use to apply for permits. Ottawa has not said who was behind it.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Canada"
+  ],
+  "body": "Canada's foreign ministry says hackers who appear to have used artificial-intelligence tools broke into the online system exporters use to apply for export permits, taking about 125,000 documents linked to roughly 4,600 people and organisations.\n\nGlobal Affairs Canada learned of the breach of its New Export Controls Online (NEXCOL) system on 25 November, Foreign Minister Anita Anand said in a statement dated 30 November. It was found while officials were investigating \"unauthorized activity\" detected in Government of Canada networks, which \"appears to involve malicious threat actors using AI-enabled tools\", the statement said. NEXCOL was taken offline while protective measures were put in place, and \"all services were safely restored on November 28.\"\n\n## What was taken\n\nIn an update on Tuesday, Ms Anand gave the scale of the breach for the first time: about 125,000 documents and about 4,600 individuals and organisations. Global Affairs Canada \"directly contacted all affected individuals and organizations to notify them of the data breach\", she said, according to reports.\n\nThe government has not said what the documents contain or how the attackers got in. NEXCOL is the portal through which companies apply for permits to export goods and technology on Canada's control lists. Some reports described the stolen files as including military and commercial information; the government has not confirmed that.\n\nThe ministry said it was working with the Canadian Centre for Cyber Security, other federal agencies and outside specialists to contain the incident, and the investigation is continuing. Officials said a recruitment platform for Canada's national defence was among other sites targeted, according to reports.\n\n## No one named\n\nOttawa has not attributed the attack. Defence Minister David McGuinty declined to speculate on the source. \"We're treating this as what seems to be one in a series of occurrences in the Western world,\" he said, pointing to recent AI-assisted hacking against governments in Europe and the United States, according to reports. Prime Minister Mark Carney said some data had been compromised and promised to \"tighten the fences\" and work with allies. Ms Anand planned to raise the breach at a meeting of NATO foreign ministers on Wednesday.\n\n## Why it matters\n\nOn Monday, Canada's Office of the Chief Information Officer disclosed that unauthorised activity had been detected in government networks over the past several weeks and warned that some public-facing websites and services might be taken offline as a precaution while patches were applied. \"AI helps threat actors find and use them more quickly, giving organizations less time to respond,\" it said, referring to software vulnerabilities, according to reports.\n\nThe Canadian Centre for Cyber Security has warned that attackers are increasingly using AI-driven automation that can chain together and repeat the stages of an attack across many targets.\n\n## What happens next\n\nThe investigation is continuing, and Ottawa has not said whether it will name a culprit. Affected exporters have been notified, and further government sites may be taken offline temporarily as patches are applied.",
+  "sources": [
+    {
+      "title": "Global Affairs Canada: Statement by Minister of Foreign Affairs on cyber security breach, 30 November 2026",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+      "primary": true
+    },
+    {
+      "title": "Al Jazeera: Canada reveals 125,000 global affairs files were breached in cyberattacks",
+      "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
+    },
+    {
+      "title": "Help Net Security: Canada warns public websites could go offline after detecting AI-enabled cyberattack",
+      "url": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/"
+    },
+    {
+      "title": "The Hacker News: Hackers breach Canada's military export permit system in suspected AI-assisted attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    }
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-02T07:28:48Z",
+  "updatedAt": "2026-12-02T07:28:48Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": ""
+}
