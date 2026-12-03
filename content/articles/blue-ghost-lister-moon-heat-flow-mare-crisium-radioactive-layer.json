@@ -1,0 +1,34 @@
+{
+  "title": "First robotic heat-flow reading on the Moon points to a buried radioactive layer",
+  "dek": "A probe on the Blue Ghost lander found Mare Crisium losing about as much heat as an Apollo site, suggesting a heat source beneath the crust of the Moon's near side.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Space",
+    "Moon"
+  ],
+  "body": "The first measurement of the Moon's internal heat made by a robotic lander suggests that a layer of radioactive material may lie between the crust and the mantle under much of the Moon's near side, the side that faces Earth.\n\nThe study, by a team whose first author is Seiichi Nagihara, published in the journal Science Advances, reports a heat flow of 14 ± 2 milliwatts per square metre at Mare Crisium, a large lava plain in the Moon's north-east. That is close to the 16 mW/m² measured by Apollo 17 astronauts in 1972, even though both sites lie outside the region where radioactive elements are known to be concentrated at the surface.\n\n## How the measurement was made\n\nThe reading came from LISTER, a heat-flow probe carried by Firefly Aerospace's Blue Ghost lander, which touched down in Mare Crisium in March 2025 under NASA's Commercial Lunar Payload Services programme. LISTER used pressurised nitrogen gas to blow away soil as it drilled, measuring temperature and the ability of the soil to conduct heat at each step.\n\nIt was designed to reach 3 metres but stopped at 0.98 metres when it hit large rocks, according to reports on the paper. Because that was too shallow to calculate the heat flow directly, the team modelled it, combining the probe's data with more than a decade of surface temperature readings from lunar orbit to separate the heat coming from inside the Moon from the heat of the Sun.\n\nHeat flow, the rate at which heat escapes from a planet's interior, tells scientists how much radioactive material the body contains and how its interior has cooled over time. Before Blue Ghost, the only measurements came from Apollo 15 and Apollo 17. Apollo 15, near Mare Imbrium, recorded 21 mW/m².\n\n## What the team concluded\n\nThe crust at Mare Crisium appears to produce only a small fraction of the heat measured, so the main source is probably deeper. The authors wrote that \"it is more plausible that subcrustal radiogenic heat sources exist in the vicinity of these two sites\", meaning Mare Crisium and the Apollo 17 landing area.\n\nThey propose that a layer of what geologists call urKREEP, a residue left when the Moon's early magma ocean solidified that is rich in potassium (K), rare-earth elements (REE) and phosphorus (P), as well as in heat-producing uranium and thorium, may have remained between the crust and mantle on the near side rather than sinking deeper. Such a layer could help explain why volcanic activity on the near side continued for more than a billion years. At the surface, high concentrations of these elements are mapped in a region called the Procellarum KREEP Terrane, defined by thorium above about 3.5 parts per million; the new results suggest the warm zone extends beyond it.\n\n## Why it matters\n\nThe finding bears on a long-running puzzle about why the Moon's two hemispheres are so different, with the near side covered by dark volcanic plains and the far side largely without them. India's Chandrayaan-3 mission carried a related instrument: its ChaSTE probe measured soil temperatures to a depth of about 10 centimetres near the lunar south pole in 2023, but it was not designed to measure heat flow from the interior.\n\n## What happens next\n\nThe researchers say the boundaries of the warm region are unknown, and that measurements on the far side, and from deeper holes, would help map it.",
+  "sources": [
+    {
+      "title": "Science Advances: Nagihara et al., 'Heat flow in Mare Crisium: The first robotic measurement on the Moon' (2026), DOI 10.1126/sciadv.aej4551",
+      "url": "https://www.science.org/doi/10.1126/sciadv.aej4551",
+      "primary": true
+    },
+    {
+      "title": "Lunar and Planetary Science Conference 2026: LISTER deployment on Blue Ghost Mission One to Mare Crisium (abstract 1351, PDF)",
+      "url": "https://www.hou.usra.edu/meetings/lpsc2026/pdf/1351.pdf",
+      "primary": true
+    },
+    {
+      "title": "Phys.org: The near side of the moon may be heated by a vast layer of radioactive material between its crust and mantle",
+      "url": "https://phys.org/news/2026-12-side-moon-vast-layer-radioactive.html"
+    }
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-02T07:28:48Z",
+  "updatedAt": "2026-12-02T07:28:48Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": ""
+}

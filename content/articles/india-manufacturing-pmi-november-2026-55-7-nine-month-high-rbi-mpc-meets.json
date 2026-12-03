@@ -1,0 +1,34 @@
+{
+  "title": "Factory activity hits nine-month high of 55.7 as RBI's rate-setters begin meeting",
+  "dek": "New orders grew at the fastest pace since February and input cost inflation eased to an 11-month low, according to the HSBC survey, as the Monetary Policy Committee weighs a second rate rise.",
+  "section": "Business",
+  "format": "standard",
+  "topics": [
+    "Indian economy",
+    "RBI",
+    "Manufacturing"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-02T02:21:37Z",
+  "updatedAt": "2026-12-02T02:21:37Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": "",
+  "body": "India's manufacturing sector grew at its fastest pace in nine months in November, according to a private survey released on Tuesday, adding to signs of strong demand as the Reserve Bank of India's Monetary Policy Committee begins its three-day meeting on Wednesday.\n\nThe HSBC India Manufacturing Purchasing Managers' Index, compiled by S&P Global, rose to 55.7 in November from 54.7 in October. A reading above 50 means activity is expanding. It was the highest reading since February, though slightly below the preliminary \"flash\" estimate of 56.0 published last month.\n\n## What the survey found\n\nNew orders rose at the fastest pace since February, led by demand for aluminium, electronic components, pharmaceuticals, plastics and power transmission equipment, according to reports of the survey. Export orders continued to grow, although more slowly than in October; companies cited new business from Bangladesh, Nepal, South Africa, Sri Lanka, the United Arab Emirates, the United Kingdom and the United States.\n\nFactories hired at the fastest rate since April. Input cost inflation slowed to an 11-month low, with only about 2% of the companies surveyed reporting higher costs, and the index of expected future output edged above its long-run average.\n\n\"India's manufacturing PMI rose to its highest level since February,\" said Pranjul Bhandari, HSBC's chief India economist.\n\nThe PMI is a survey of purchasing managers rather than official output data, and it measures how widely activity is improving rather than by how much. Official industrial production figures for November will not be published until next month. HSBC's flash composite index, which also covers services, was 56.3 in November against 56.2 in October; the final services figures are due later this week.\n\n## What it means for the RBI\n\nThe survey adds to a run of strong figures. Official data released on Monday showed the economy grew 7.9% in July-September, with manufacturing up 9.3%, and goods and services tax collections for November rose 27% to ₹2.16 lakh crore.\n\nThe committee raised the repo rate by 25 basis points to 5.50% in October and adopted a stance of \"calibrated tightening\", with inflation projected at 6.0% for October-December, close to the upper end of its tolerance band. Strong demand gives the committee room to raise rates again without fear of choking growth, while the easing of factories' input costs points the other way. Oil prices, driven by the conflict around the Strait of Hormuz, remain the main outside pressure. Economists are divided on whether it will raise rates again or pause, according to reports.\n\nA further rise would make loans linked to the repo rate, including many home loans, more expensive for borrowers, and would tend to push deposit rates up for savers.\n\nMarkets were cautious on Tuesday: the Sensex fell 538 points to 84,483.08 and the Nifty 50 lost 257 points to 25,893.25, with carmakers' weaker-than-expected November sales weighing on shares.\n\n## What happens next\n\n- Wednesday, 2 December: the Monetary Policy Committee's meeting begins\n- Friday, 4 December: Governor's announcement of the decision, usually at 10 am IST",
+  "sources": [
+    {
+      "title": "RBI: Monetary Policy Statement, 2026-27, Resolution of the Monetary Policy Committee, October 5 to 7, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+      "primary": true
+    },
+    {
+      "title": "Business Standard: Manufacturing PMI rises to 9-month high of 55.7 in Nov on strong orders",
+      "url": "https://www.business-standard.com/economy/news/india-manufacturing-pmi-november-2026-orders-output-hiring-126120100230_1.html"
+    },
+    {
+      "title": "Siasat (PTI): India's manufacturing activity growth hits 9-month high in Nov",
+      "url": "https://www.siasat.com/indias-manufacturing-activity-growth-hits-9-month-high-in-nov-3590937/"
+    }
+  ]
+}

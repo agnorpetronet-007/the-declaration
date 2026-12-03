@@ -1,0 +1,40 @@
+{
+  "title": "CERT-In rates three WhatsApp flaws high severity and tells users to update",
+  "dek": "India's cyber-security agency says crafted messages or links could be used against unpatched apps on Android, iPhone and Mac. WhatsApp says one flaw may have been abused with spam to expose users' IP addresses.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "CERT-In",
+    "WhatsApp"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-11-29T07:23:23Z",
+  "updatedAt": "2026-11-29T07:23:23Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "India's national cyber-security agency, CERT-In, has rated three newly disclosed flaws in WhatsApp as high severity and told users to install the latest updates for Android, iPhone and Mac. The agency first issued its vulnerability note on 26 November and updated it on Sunday, 29 November.\n\nThe note, CIVN-2026-0576, says the flaws could let a remote attacker run code, obtain sensitive information or get round security restrictions by sending a specially crafted message or link. WhatsApp's own security advisory describes the risks more narrowly. It says it has seen no evidence that the most serious-sounding flaw was exploited, but that a third, which could reveal a user's internet address, \"may have been abused in conjunction with specific spam messages\".\n\n## Which versions are affected\n\nAccording to CERT-In, the vulnerable versions are:\n\n- WhatsApp for Android before 2.26.35.74 and 2.26.17.4\n- WhatsApp Business for Android before 2.26.23.70 and 2.26.17.4\n- WhatsApp for iOS before 2.26.24.72\n- WhatsApp Business for iOS and WhatsApp for Mac before 2.26.23.72\n\nThe fixed versions listed by CERT-In and by WhatsApp differ slightly for one Android flaw, so the simplest course for users is to update to the newest version in the Google Play Store or Apple App Store. The agency's only recommended remedy is to apply the vendor's updates.\n\n## What the three flaws are\n\nWhatsApp's November advisory sets out each one:\n\n- CVE-2026-102769, on Android: a database (\"SQL injection\") flaw triggered when a user opened a specially crafted \"order details\" message sent from an unofficial version of the app. WhatsApp says it could delete files stored locally by the app and, if the user was online, leak one bit of information about the chat database through timing. \"We have not seen evidence of exploitation in the wild,\" it said. The flaw was reported through Meta's bug bounty programme.\n- CVE-2026-44908, on all platforms: a weakness in how the app checked the security certificates of the servers that run Meta AI's \"confidential computing\" service, which is meant to keep the content of AI requests hidden even from Meta. WhatsApp says the flaw could have allowed someone inside Meta's own infrastructure to get round that protection, and that a public transparency record of the certificates shows it was not exploited.\n- CVE-2026-23871, on Android and WhatsApp Business for Android: incomplete checking of the links in replies to \"Click to WhatsApp\" adverts, which could make a target's phone reveal its IP address to an attacker. WhatsApp says this one \"may have been abused\" alongside spam messages, but does not say how widely.\n\n## Why it matters\n\nIndia is WhatsApp's largest market, and the app is used for everything from family chats to small-business sales, government notices and payments. An IP address can reveal a user's approximate location and internet provider, information that scammers and stalkers can use. CERT-In, part of the Ministry of Electronics and Information Technology, issues such notes for widely used software so that users and organisations patch quickly.\n\n## What users should do\n\nOpen the app store, search for WhatsApp or WhatsApp Business and install any pending update, and turn on automatic updates. Users should also avoid opening \"order\" messages or advert replies from unknown numbers. The note does not list affected versions of WhatsApp for Windows, although its description mentions the platform.",
+  "sources": [
+    {
+      "title": "CERT-In: Vulnerability note CIVN-2026-0576, Multiple Vulnerabilities in WhatsApp (issued 26 Nov 2026, updated 29 Nov 2026)",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0576",
+      "primary": true
+    },
+    {
+      "title": "WhatsApp: Security advisories 2026 (November update)",
+      "url": "https://www.whatsapp.com/security/advisories/2026",
+      "primary": true
+    },
+    {
+      "title": "NVD: CVE-2026-23871 detail",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-23871",
+      "primary": true
+    },
+    {
+      "title": "MediaNama: CERT-In flags high-severity vulnerabilities in WhatsApp",
+      "url": "https://www.medianama.com/2026/11/223-cert-in-vulnerabilities-whatsapp/"
+    }
+  ],
+  "correction": ""
+}

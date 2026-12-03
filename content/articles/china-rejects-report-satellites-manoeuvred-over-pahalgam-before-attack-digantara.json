@@ -1,0 +1,38 @@
+{
+  "title": "China calls report of satellites watching Pahalgam before attack a 'fabrication'",
+  "dek": "A Bengaluru firm's analysis says Chinese satellites changed orbits to pass over Pahalgam more often days before the 2025 attack. Beijing rejects any link; India says it is watching closely.",
+  "section": "World",
+  "format": "standard",
+  "topics": [
+    "China",
+    "India-China",
+    "Geopolitics"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-11-30T13:27:37Z",
+  "updatedAt": "2026-11-30T13:27:37Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "China's foreign ministry on Monday called a report that Chinese satellites changed course to watch Pahalgam in the days before the April 2025 terror attack a \"fabrication\" that was \"ill-motivated\". India's external affairs ministry has said it is following the reports and \"will take measures as appropriate\".\n\nAsked about the report at Beijing's regular press briefing, spokesperson Guo Jiakun said: \"China opposes all forms of terrorism and supports impartial investigations into the Pahalgam terrorist attack. The allegation that links Chinese satellites to the terrorist attack is fabrication and ill-motivated.\" He said China \"firmly rejects unwarranted accusations and malicious vilification\", according to the ministry's transcript.\n\n## What the report says\n\nThe findings come from an analysis by Digantara, a Bengaluru-based space-surveillance company, first published on 23 November as an exclusive by an Indian news website. The analysis tracked 1,332 Chinese space objects between 15 and 30 April 2025, a window chosen around the 22 April attack in which 26 people were killed near Pahalgam in Jammu and Kashmir. It found that 190 of them changed their orbits at least once in that period.\n\nAccording to the reported findings:\n\n- Chinese satellites made 37 manoeuvres in the period that increased their passes over Pahalgam.\n- On 16 April, six days before the attack, the satellite Yaogan-35 01A changed its orbit and doubled the number of times it passed over Pahalgam. It is officially an Earth-imaging satellite but is believed to have a signals-intelligence role.\n- Two other satellites, Yaogan-39 01B and 01C, manoeuvred on the afternoon of the attack, after the killings. After these changes they could also observe Srinagar, Gulmarg, Sonamarg and Jammu.\n- Also on 16 April, a Chinese geostationary satellite, Shijian-20, slowed its drift in a way that positioned it to watch the southern part of the subcontinent and the Indian Ocean.\n- Manoeuvres fell immediately after the attack and then rose to a peak of 37 on 29 April and 31 on 30 April, in the run-up to India's military strikes on Pakistan, Operation Sindoor, which began on 7 May 2025.\n\nThe analysis itself does not establish what the manoeuvres were for and does not prove any Chinese role in the attack, according to the report. It said such timing \"can suggest the possibility of strategic messaging or intelligence collection purposes\". It also does not allege collusion between China and Pakistan before the attack. The Declaration has not been able to examine the underlying orbital data.\n\n## What India has said\n\nAt the ministry's weekly briefing on 25 November, external affairs ministry spokesperson Randhir Jaiswal said: \"We have seen some media reports on the issue. We continue to closely follow developments which have a bearing on our security and will take measures as appropriate.\" He was also asked about separate claims that Pakistan may have used Chinese satellite data to track Indian troop movements during Operation Sindoor, according to reports. At the same briefing he noted recent talks between Indian and Chinese military commanders in the Arunachal Pradesh sector, which he said were aimed at \"maintaining peace and tranquillity in the border areas\".\n\n## Why it matters for India\n\nChina is Pakistan's main arms supplier, which is why the question of what Chinese satellites were watching during the 2025 crisis matters in Delhi. A sustained Chinese ability to watch Indian positions in Kashmir, along the western border and in the Indian Ocean, whatever its purpose, raises the cost for India of any future military operation and shows how much depends on India's own capacity to track foreign satellites.\n\nIndia has been building that capacity through private companies such as Digantara and through the Indian Space Research Organisation's space situational awareness work, but its network of tracking sensors is far smaller than China's or the United States'. The report also lands as India and China try to keep their border talks on track, as the ministry's reference to the Arunachal Pradesh meeting showed.\n\n## What happens next\n\nThe report was billed as the first of a three-part series, so further findings may follow. India has not said what measures, if any, it plans. Beijing has rejected the claims outright and has not addressed the specific orbital changes described.",
+  "sources": [
+    {
+      "title": "Ministry of Foreign Affairs of China: Foreign Ministry Spokesperson Guo Jiakun's regular press conference, 30 November 2026",
+      "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202611/t20261130_12069900.html",
+      "primary": true
+    },
+    {
+      "title": "ThePrint: Exclusive, Chinese satellite doubled passes over Pahalgam 6 days before terror attack",
+      "url": "https://theprint.in/science/exclusive-chinese-satellite-doubled-passes-over-pahalgam-6-days-before-terror-attack/3106222/"
+    },
+    {
+      "title": "ThePrint: Govt responds to ThePrint report on Chinese satellites' unusual manoeuvres days before Pahalgam",
+      "url": "https://theprint.in/india/govt-responds-to-theprint-report-on-chinese-satellites-unusual-manoeuvres-days-before-pahalgam/3109032/"
+    },
+    {
+      "title": "WION: Pahalgam terror attack, what India and China said on reports of Chinese satellite manoeuvres",
+      "url": "https://www.wionews.com/india-news/pahalgam-terror-attack-what-india-and-china-said-on-reports-of-chinese-satellite-manoeuvres-1796030926570"
+    }
+  ],
+  "correction": ""
+}
