@@ -1,0 +1,42 @@
+{
+  "title": "Nvidia's Huang tells US Senate its chips are being smuggled into China, reversing denials",
+  "dek": "At a three-hour Senate Banking hearing, Jensen Huang said computers containing Nvidia chips were reaching China, two days after telling House committees in private that some had been diverted.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Nvidia",
+    "Export controls",
+    "Geopolitics"
+  ],
+  "body": "Nvidia's chief executive, Jensen Huang, acknowledged in public for the first time on Thursday that the company's artificial-intelligence chips are being smuggled into China, telling the US Senate Banking Committee: \"Regretfully, I do believe that computers are being smuggled with our chips in it.\"\n\nThe admission, at a hearing of about three hours in Washington led by the committee's chairman, Tim Scott, and its senior Democrat, Elizabeth Warren, reverses years of denials by the head of the company whose chips power most of the world's AI systems. Mr Huang said Nvidia follows US export rules but cannot control how its chips move through the supply chain once they are sold, according to reports.\n\n## Two days of questioning\n\nThe hearing followed more than 11 hours of closed-door questioning on Tuesday by the House Foreign Affairs Committee and the House Select Committee on China. Gregory Meeks, the senior Democrat on the foreign affairs panel, said afterwards that Mr Huang had agreed under oath that some Nvidia chips had been diverted to China, contradicting his earlier statements, according to reports. In 2025 Mr Huang had told lawmakers there was \"no evidence of any AI chip diversion\", according to reports.\n\nMuch of the questioning concerned Megaspeed, a Singapore-based cloud company that was one of Nvidia's biggest buyers in South-East Asia and which the US Commerce Department added to its trade blacklist last month over the risk of diversion to China. Mr Huang said Nvidia first learned of a US investigation into Megaspeed in 2024 and put the company on a \"no-sell\" list in June 2025, according to reports. In prepared remarks to the House committees he said Megaspeed had not diverted chips \"to the best of my knowledge\". Megaspeed denies wrongdoing.\n\nSenators from both parties also pressed him on his ties to a Megaspeed executive whom US officials say had contact with China's Ministry of State Security, and on whether he should have disclosed them given his security clearance. Mr Huang said his lawyers had advised him that he did not need to, according to reports.\n\n## What lawmakers said\n\nMr Scott told Mr Huang he could be part of the \"cleanup crew or the cover-up crew\", according to reports. Catherine Cortez Masto, a Democrat, said his \"judgment, trustworthiness, [and] truthfulness\" were in serious doubt. Brian Mast, the Republican chairman of the House Foreign Affairs Committee, had earlier accused Nvidia of \"willful blindness\" and complained of repeated \"I do not recall\" answers. Mr Huang told Senator Cynthia Lummis he needed to be \"more careful\", according to reports.\n\nThe Justice Department has subpoenaed Nvidia in its inquiries into possible chip smuggling, according to reports; the company is cooperating and is not viewed as a target, one report said, citing an unnamed source. China's foreign ministry spokesperson, Mao Ning, said on Thursday she was \"not familiar with the specifics\" and that China's position on US chip export controls was \"consistent\".\n\n## Why it matters\n\nUS export controls are meant to keep the most advanced AI chips away from China's military and technology sector. Documents released by a House committee last month showed Washington had licensed more than 879,000 advanced Nvidia and AMD chips for Chinese firms in six months even before any smuggling. For India, which is building its own AI computing capacity under the IndiaAI Mission and relies on access to the same American chips, how tightly Washington polices diversion shapes the rules other countries' buyers face.\n\n## What happens next\n\nSenators called for subpoenas for Nvidia's board and for Commerce Secretary Howard Lutnick, according to reports. The House committees have not yet released the transcript of Tuesday's interview.",
+  "sources": [
+    {
+      "title": "Ministry of Foreign Affairs of China: Spokesperson Mao Ning's regular press conference, 3 December 2026",
+      "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261203_12072713.html",
+      "primary": true
+    },
+    {
+      "title": "NPR (via MPR News): What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+      "url": "https://www.mprnews.org/story/2026/12/03/npr-takeaways-nvidia-jensen-huang-senate-testimony"
+    },
+    {
+      "title": "CNBC: Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+    },
+    {
+      "title": "TechCrunch: Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+      "title": "Bloomberg: Huang says Nvidia chips diverted to China, reversing denials",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
+    }
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-04T02:23:08Z",
+  "updatedAt": "2026-12-04T02:23:08Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": ""
+}
