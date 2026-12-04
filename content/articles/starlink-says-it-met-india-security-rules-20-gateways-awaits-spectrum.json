@@ -1,0 +1,37 @@
+{
+  "title": "Starlink says it meets India’s security rules and has 20 gateways, but awaits spectrum",
+  "dek": "The satellite internet company says Indian data stays in India and its service can be geofenced and intercepted. The government says Starlink, Jio and OneWeb are at the same regulatory stage.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Starlink",
+    "Satellite internet",
+    "Telecom"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-04T13:21:06Z",
+  "updatedAt": "2026-12-04T13:21:06Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Starlink, the satellite internet service run by Elon Musk's SpaceX, said this week that it has complied with every security requirement set by the Indian government and has no reply pending with the authorities, and that it has set up 20 gateway sites in India. Its commercial launch remains on hold until the government gives final approvals and assigns spectrum.\n\n\"Starlink India has accepted all security conditions as part of its Unified License,\" the company said in its statement. It said compliance had been demonstrated to more than 30 representatives of India's security and telecom technical agencies at sessions on 30 and 31 October 2025, after a security audit that month.\n\n## What Starlink says it has done\n\nAccording to the statement, data of Indian users is stored only in India, can be accessed only by staff based in India, and every access is logged. All Indian traffic is routed through gateways on Indian soil. The company said its network allows lawful interception and monitoring by Indian agencies, and that service can be switched off or geofenced to deny it in sensitive regions, with none of these controls reachable from outside the country. It said terminals would work only if linked to an Indian account that has passed KYC checks, and that terminal locations can be identified within India when legally required.\n\nThe company said its ground network has hundreds of gateway antennas at multiple sites, and that shutting them down would stop the service across the country until they were restored.\n\n## Why it said so now\n\nThe statement follows a public row that began in October, when Musk alleged on X that Starlink was being \"blocked by certain oligarchs\" in India. The communications ministry called that suggestion \"baseless and misconceived\" and said security assessments of Starlink, Jio Satellite Communications and Eutelsat OneWeb were under way and that all three were at \"broadly the same regulatory stage\". Communications Minister Jyotiraditya Scindia said India does not allow monopolies in any sector.\n\n## Background\n\nStarlink applied for a telecom licence in October 2022 and received a Unified Licence, covering satellite phone, VSAT and internet services, in June 2025. The space regulator IN-SPACe authorised its first-generation satellite constellation in July 2025, and the Department of Telecommunications gave it provisional spectrum in August 2025 so it could demonstrate security compliance. The department had issued stricter security conditions for low-orbit satellite systems in May 2025.\n\nSatellite broadband is aimed mainly at remote and hilly areas that fibre and mobile towers do not reach well, including parts of the north-east and the Himalayan states. The government has chosen to assign satellite spectrum administratively rather than through an auction, a decision that the large mobile operators had opposed.\n\n## What happens next\n\nStarlink said it would announce prices and a launch date only after it receives all approvals and spectrum. The government has not given a timetable for final clearances for any of the three satellite operators. Until then, none of them can sell satellite broadband to Indian customers, and the 20 gateways Starlink has built will stay idle.",
+  "sources": [
+    {
+      "title": "Business Standard: Starlink says it has complied with all security norms set by Indian govt",
+      "url": "https://www.business-standard.com/amp/technology/tech-news/starlink-says-it-has-complied-with-all-security-norms-set-by-indian-govt-126120301438_1.html"
+    },
+    {
+      "title": "The Pioneer: Starlink says it has met India's security requirements, awaits final approvals to launch services",
+      "url": "https://dailypioneer.com/technology/starlink-india-launch-security-requirements-spectrum-approval"
+    },
+    {
+      "title": "Punjab Kesari: Starlink says it met Indian security rules, awaits final spectrum",
+      "url": "https://english.punjabkesari.com/india/starlink-says-it-met-indian-security-rules-awaits-final-spectrum"
+    },
+    {
+      "title": "Millennium Post: Starlink complied with security requirements in India, says no pending reply to authorities",
+      "url": "https://www.millenniumpost.in/business/starlink-complied-with-security-requirements-in-india-says-no-pending-reply-to-authorities-685670"
+    }
+  ],
+  "correction": ""
+}
