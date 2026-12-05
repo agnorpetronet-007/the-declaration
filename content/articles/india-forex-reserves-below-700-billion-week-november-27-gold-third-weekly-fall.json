@@ -1,0 +1,44 @@
+{
+  "title": "India's foreign exchange reserves slip below $700 billion as the value of gold falls",
+  "dek": "Reserves fell $1.51 billion to $699.39 billion in the week to 27 November, RBI data show, about $86 billion below September's record. The Governor says they still cover about ten months of imports.",
+  "section": "Business",
+  "format": "standard",
+  "topics": [
+    "Forex reserves",
+    "RBI",
+    "Indian economy"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-05T02:24:37Z",
+  "updatedAt": "2026-12-05T02:24:37Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "India's foreign exchange reserves fell below $700 billion, dropping by $1.51 billion to $699.39 billion in the week ended 27 November, according to data released by the Reserve Bank of India on Friday. The fall was driven by a $3.33 billion drop in the value of the RBI's gold, which outweighed a rise in its holdings of foreign currency.\n\nThe reserves are now about $86 billion below the record of $785.71 billion reached in the week ended 4 September, according to reports. Governor Sanjay Malhotra said on Friday, as the RBI raised interest rates, that they \"continue to remain adequate\".\n\n## The numbers\n\nAccording to the RBI's weekly statistical supplement, for the week ended 27 November:\n\n- Total reserves: $699.39 billion, down $1.51 billion\n- Foreign currency assets: $585.05 billion, up $1.86 billion\n- Gold: $91.19 billion, down $3.33 billion\n- Special drawing rights (SDRs): $18.41 billion, down $36 million\n- Reserve position in the IMF: $4.74 billion, down $4 million\n\nIt was the second weekly fall in a row: reserves had dropped by $4.44 billion the week before, to $700.90 billion. Gold has now fallen for three straight weeks, according to reports. Measured in rupees, total reserves were ₹65.03 lakh crore, slightly higher than a week earlier, a sign that the rupee weakened against the dollar over the week. The figures imply an exchange rate of about ₹93 to the dollar. Over the past year, reserves are up $13.16 billion.\n\n## Why they have fallen since September\n\nWeekly changes in the reserves reflect two things: the RBI's buying and selling of dollars, and changes in the value of what it already holds, as gold prices, bond prices and the dollar's exchange rate against other currencies move. The RBI does not break the weekly figure down between the two.\n\nA separate RBI release on Tuesday showed how much valuation can matter. In April-September 2026, reserves rose by $66.8 billion on a balance-of-payments basis, as money flowed into the country, but valuation losses of $20.1 billion, which the RBI put down to \"higher bond yields and lower price of gold\", cut the net rise to $46.7 billion. A year earlier, valuation had added $38.2 billion.\n\nMost of the inflow in the first half of the year came through bank deposits by non-resident Indians, which brought in $125.6 billion. The Governor's statement linked the surge to capital-flow measures taken in June and a dollar-rupee swap facility for FCNR(B) deposits. Portfolio investment showed a net outflow of $9.3 billion in the half-year, and external commercial borrowings a net outflow of $40.3 billion.\n\n## What the RBI says\n\nThe reserves cover about ten months of imports and 89.9% of India's external debt, Malhotra said in his monetary policy statement on Friday. The current account deficit widened to 2.0% of GDP ($19.2 billion) in July-September from 0.7% in April-June, which he called a seasonal rise. Foreign portfolio investors put a net $17.8 billion into Indian markets in November, he said, and the balance of payments \"is expected to record a healthy surplus in 2026-27\". The RBI remained committed to \"orderly adjustments in the exchange rate\" and to curbing excessive volatility, he said.\n\nThe same day, the RBI's Monetary Policy Committee raised the repo rate by half a percentage point to 6% after inflation rose above the top of its target band.\n\n## Why it matters\n\nReserves are India's buffer against sudden outflows of foreign money or a spike in import bills, such as the jump in oil prices caused by the war around the Strait of Hormuz. A bigger cushion lets the RBI sell dollars to slow a fall in the rupee, which makes imported fuel, electronics and gold more expensive for Indian consumers and companies.\n\n## What happens next\n\nThe RBI publishes the next weekly figures, for the week ending 4 December, on Friday, 11 December.",
+  "sources": [
+    {
+      "title": "RBI: Weekly Statistical Supplement, extract, foreign exchange reserves for the week ended 27 November 2026 (4 Dec 2026)",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64124",
+      "primary": true
+    },
+    {
+      "title": "RBI: Governor's Statement, Monetary Policy, 4 Dec 2026",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+      "primary": true
+    },
+    {
+      "title": "RBI: Sources of variation in India's foreign exchange reserves during April-September 2026 (1 Dec 2026)",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64094",
+      "primary": true
+    },
+    {
+      "title": "Daily Excelsior: Forex reserves drop USD 1.51 bn to USD 699.39 bn",
+      "url": "https://www.dailyexcelsior.com/forex-reserves-drop-usd-1-51-bn-to-usd-699-39-bn"
+    },
+    {
+      "title": "Deccan Herald: India's forex reserves fall below $700 billion after $1.51 billion drop",
+      "url": "https://www.deccanherald.com/business/economy/indias-forex-reserves-fall-below-700-billion-after-151-billion-drop-4242106"
+    }
+  ],
+  "correction": ""
+}
