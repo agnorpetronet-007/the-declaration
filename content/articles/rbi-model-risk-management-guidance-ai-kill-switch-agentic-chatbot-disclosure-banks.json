@@ -1,0 +1,43 @@
+{
+  "title": "RBI tells lenders to fit AI models with kill switches and tell customers when AI is used",
+  "dek": "Final rules on \"model risk\" cover everything from credit scores to chatbots and AI agents. Banks and NBFCs stay responsible for what third-party AI systems do, and customers must be able to ask for a human.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Artificial intelligence",
+    "RBI",
+    "Banking"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-05T02:24:37Z",
+  "updatedAt": "2026-12-05T02:24:37Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Banks and other lenders that use artificial intelligence must be able to switch their AI systems off, keep humans in charge of key decisions, and tell customers when they are dealing with a machine rather than a person, under final rules issued by the Reserve Bank of India this week.\n\nThe RBI released its Guidance on Regulatory Principles for Model Risk Management, 2026 on Thursday, after taking comments on a draft it published on 24 June. The central bank said the guidance sets out its expectations for how regulated entities manage the risks from the models they use, explicitly including third-party models and \"models employing Artificial Intelligence\".\n\n## Who it covers\n\nThe guidance applies to commercial banks, small finance banks, payments banks, co-operative banks and regional rural banks, non-banking financial companies in every layer, all-India financial institutions, asset reconstruction companies and credit information companies, according to reports of the document.\n\nIts definition of a \"model\" is narrower than in the draft. Simple rule-based tools, such as fixed pass-or-fail criteria for a loan, are not models; a statistical score that estimates the probability that a borrower will default is. Face-recognition systems and customer-service chatbots count as models, according to reports.\n\n## What lenders must do about AI\n\n- Kill switches: lenders must be able to override, suspend and deactivate models, including through kill switches, and must test that these work.\n- Humans in charge: there must be human review of model outputs, with arrangements that keep a person \"in the loop\" or \"on the loop\", and lenders must guard against staff simply trusting the machine.\n- AI agents: for \"agentic\" systems that can take actions or call on other tools and data by themselves, lenders must limit what the system is allowed to do, require human approval for certain actions, give it the least access it needs, keep a full trail of what it did and review its access regularly.\n- Security: generative and agentic models need extra controls against prompt injection, jailbreaking, data poisoning and leaks of sensitive information, and must be tested under adversarial conditions, including red-teaming.\n- Customers: people must be told when they are interacting with AI and what its limits are, and must be offered human help when they ask for it.\n\nLenders' boards must approve a model risk management policy, and a senior management committee must sign off on high-risk models and on all generative AI models, according to reports. In the draft, high-risk models were to be approved by a committee of the board.\n\n## Third-party AI\n\nLenders remain responsible for the results of every model they use, including those bought from technology companies. Where a vendor will not share how its model works, the lender must check it in other ways, for example by benchmark testing or running a \"challenger\" model alongside it, and must write audit rights and exit arrangements into contracts. A lender may restrict how it uses a model if the vendor discloses too little, according to reports. Foreign banks may rely on their group's global systems if those are at least as strict as the RBI's.\n\nThe RBI described the document as guidance, to be applied in proportion to each lender's size and risks, and did not set a deadline for compliance, according to reports.\n\n## Why it matters\n\nIndian banks and fintech lenders increasingly use machine-learning models to approve loans, set limits, detect fraud and run chatbots that answer millions of customer queries. Most of these systems come from outside vendors, and many large language models cannot fully explain how they reach an answer. The new rules put the burden on the lender, not the vendor, when an AI system makes a wrong or unfair decision.\n\nThe guidance builds on the RBI's wider work on AI in finance, including the FREE-AI framework for the responsible and ethical use of AI, published by a committee set up by the central bank in August 2025.\n\n## What happens next\n\nThe RBI published a statement responding to the comments it received on the draft alongside the final text. Banks and NBFCs will now have to rewrite their model risk policies and vendor contracts to match it.",
+  "sources": [
+    {
+      "title": "RBI: press release 2026-2027/1635, Guidance on Regulatory Principles for Model Risk Management, 2026 (3 Dec 2026)",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+      "primary": true
+    },
+    {
+      "title": "RBI: Guidance on Regulatory Principles for Model Risk Management, 2026 (full text)",
+      "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240",
+      "primary": true
+    },
+    {
+      "title": "MediaNama: RBI issues risk management guidelines, with agentic AI safeguards",
+      "url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+    },
+    {
+      "title": "FinScans: RBI finalizes regulatory guidance for model risk management in 2026",
+      "url": "https://finscans.com/news/2026/12/03/rbi-finalizes-regulatory-guidance-for-model-risk-management"
+    },
+    {
+      "title": "Business Upturn: RBI allows foreign banks to use global risk models, introduces stricter AI safeguards",
+      "url": "https://businessupturn.com/nation/rbi-allows-foreign-banks-to-use-global-risk-models-introduces-stricter-ai-safeguards/"
+    }
+  ],
+  "correction": ""
+}
