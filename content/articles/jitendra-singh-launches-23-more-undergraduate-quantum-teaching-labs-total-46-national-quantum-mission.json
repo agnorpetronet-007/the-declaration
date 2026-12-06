@@ -1,0 +1,37 @@
+{
+  "title": "India doubles its undergraduate quantum teaching labs to 46 under national mission",
+  "dek": "Science Minister Jitendra Singh launched 23 more labs, each given ₹1 crore to start, as the National Quantum Mission reports 28 startups and a 64-qubit chip.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Quantum technology",
+    "Higher education"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-05T13:21:41Z",
+  "updatedAt": "2026-12-05T13:21:41Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The Union Science and Technology Minister, Jitendra Singh, on Saturday launched 23 more undergraduate teaching laboratories for quantum technology, doubling the number of such labs set up under the National Quantum Mission to 46 across 17 states and two Union Territories.\n\nThe labs are meant to give engineering and science undergraduates hands-on training in a field that, the minister said, is not yet part of the formal curriculum in most engineering courses. Each institution received an initial ₹1 crore from the government to set up its lab, and will be encouraged to raise its own resources over time, according to the government's account of the launch.\n\n## What was announced\n\nDr Singh said undergraduate minor courses in quantum technologies had already begun and that MTech programmes were being developed. A faculty development programme will train teachers at engineering colleges and other institutions, including the IITs, to run the courses.\n\nHe also pointed to a National Framework for Quantum-Safe Ecosystems, aimed at strengthening encryption in sectors such as defence and banking against future quantum computers that could break today's codes.\n\nLarge quantum computers, once built, are expected to be able to break the public-key encryption that protects most online banking and government communication today. Governments are therefore moving sensitive systems to \"quantum-safe\" methods, a process that takes years and needs specialists. A task force of academic and research institutions, startups and others will lead the framework, he said.\n\nThe government said it would explore more funding and resource-sharing with the private sector. The institutions in the new batch were not named in the material published on Saturday.\n\n## Where the mission stands\n\nProfessor Umesh V. Waghmare, Secretary of the Department of Science and Technology, said the mission had supported 28 startups so far. He listed a 64-qubit superconducting quantum chip, a six-qubit photonic quantum computer at the Indian Institute of Science in Bengaluru, and an indigenous quantum magnetometer developed at IIT Bombay among its results.\n\nThe mission's four thematic hubs are at IISc Bengaluru, IIT Madras, IIT Bombay and IIT Delhi, and shared fabrication facilities are being set up at some of them so researchers elsewhere can build and test devices.\n\nDr Singh said India had reached its target of 1,000 km of quantum-secured communication in about three years, ahead of schedule, and that the country could now compete globally in the field.\n\n## Background\n\nThe National Quantum Mission was launched in 2023 to build Indian capability in quantum computing, communication, sensing and materials. The first 23 undergraduate teaching labs were set up earlier; a government report in March said 100 more were under consideration. Saturday's figures do not say how the current 46 relate to that larger plan.\n\n## What happens next\n\nThe government did not say on Saturday when the new labs would begin teaching or when a further batch would follow.",
+  "sources": [
+    {
+      "title": "PIB: Ministry of Science and Technology release on launch of 23 more undergraduate quantum teaching laboratories, 5 Dec 2026 (via DD India)",
+      "url": "https://ddindia.co.in/2026/12/jitendra-singh-launches-23-more-undergraduate-quantum-labs-taking-total-to-46-across-india/",
+      "primary": true
+    },
+    {
+      "title": "Nation Press: Science Minister Jitendra Singh launches 23 quantum labs",
+      "url": "https://www.nationpress.com/national/jitendra-singh-launches-23-quantum-labs"
+    },
+    {
+      "title": "Dainik Jagran English: India launches 23 more quantum teaching labs, total reaches 46",
+      "url": "https://english.dainikjagranmpcg.com/national/india-launches-23-more-quantum-teaching-labs-total-reaches-46/article-49046"
+    },
+    {
+      "title": "Daily Excelsior: Quantum teaching facility to be established in 23 academic institutions across India",
+      "url": "https://www.dailyexcelsior.com/quantum-teaching-facility-to-be-established-in-23-academic-institutions-across-india-dr-jitendra/"
+    }
+  ],
+  "correction": ""
+}
