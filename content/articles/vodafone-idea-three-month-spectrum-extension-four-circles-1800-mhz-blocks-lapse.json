@@ -1,0 +1,42 @@
+{
+  "title": "Vodafone Idea gets three more months on expiring airwaves in four states",
+  "dek": "The DoT extended 22 MHz in Bihar, Odisha, Himachal Pradesh and Jammu and Kashmir. Blocks in Mumbai, Madhya Pradesh, Assam and the North East were not renewed, and no auction date has been set.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Vodafone Idea",
+    "Spectrum",
+    "Telecom"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-06T07:25:47Z",
+  "updatedAt": "2026-12-06T07:25:47Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The Department of Telecommunications (DoT) has given Vodafone Idea three more months to use 22 MHz of mobile spectrum in Bihar, Odisha, Himachal Pradesh and Jammu and Kashmir that was due to expire this month, the company told the stock exchanges. It let other blocks of expiring airwaves in four more service areas lapse.\n\nVodafone Idea said in its filing on Friday, 4 December, that it had paid the prescribed amount to the DoT on the evening of 3 December to secure the extension. It did not disclose the amount, the new expiry dates or the frequency bands involved.\n\n## What lapses, and what it means for users\n\nAccording to reports, the blocks Vodafone Idea did not renew are all in the 1800 MHz band, which was originally used for 2G and is now widely used for 4G: 4.4 MHz each in Assam, the North East and Mumbai, and two blocks of 4.4 MHz in Madhya Pradesh. The company said it holds spectrum in other frequency bands in the service areas where it let blocks lapse, according to reports.\n\nA company spokesperson said Vodafone Idea had sought renewal or extension in selected service areas \"based on its business needs\", with the aim of a seamless customer experience and adequate network coverage, according to reports. The filing reported no immediate disruption to services. In practice, losing a block of spectrum in a band means less capacity on that band, which can mean slower data speeds at busy times unless the operator shifts traffic to its other bands.\n\nThe company's chief executive, Abhijit Kishore, told analysts in November that it had asked the DoT to let it keep using its expiring airwaves and did not expect any disruption, according to reports. At the time, the company said spectrum was due to expire in eight service areas in December.\n\n## Why the extension matters\n\nSpectrum in India is assigned for fixed periods, usually 20 years, after which operators must buy it again at auction. Significant parts of Vodafone Idea's 1800 MHz holdings are due to expire between December 2026 and March 2027, and no date has been announced for the next auction, according to reports. Without an auction, the DoT has to decide case by case whether to let operators keep using spectrum for a fee in the meantime.\n\nThe three-month extension is temporary. Vodafone Idea has not said what it will do once it ends, and the DoT has not published the terms on which it granted it.\n\n## The company's position\n\nVodafone Idea is the smallest of India's three private mobile operators and has been losing ground to Reliance Jio and Bharti Airtel for several years; the government is its largest shareholder after converting dues into equity. In October it added about 3 lakh wireless subscribers, compared with about 26.2 lakh for Airtel and between about 25.7 lakh and 25.9 lakh for Jio (reports differ), according to subscriber data published by the Telecom Regulatory Authority of India (TRAI) on 2 December.\n\nIndia had 137.47 crore telephone subscribers at the end of October, up from 136.79 crore in September, and tele-density rose to 95.93%, TRAI's data showed.\n\n## What happens next\n\nVodafone Idea will need either a further extension, a fresh auction or a decision by the DoT on renewal before the three months run out. The government has not said when it will hold the next spectrum auction.",
+  "sources": [
+    {
+      "title": "TRAI: Telecom subscription data as on 31 October 2026 (what's new)",
+      "url": "https://www.trai.gov.in/what-s-new",
+      "primary": true
+    },
+    {
+      "title": "TelecomTalk: Vodafone Idea gets 22 MHz spectrum extension in four circles",
+      "url": "https://telecomtalk.info/vodafoneidea-expiring-spectrum-bihar-odisha-himachalpradesh-jk/1014746/"
+    },
+    {
+      "title": "Business Upturn: Vodafone Idea secures 22 MHz spectrum extension in four Indian regions",
+      "url": "https://businessupturn.com/business/vodafone-idea-secures-22-mhz-spectrum-extension-in-four-indian-regions/"
+    },
+    {
+      "title": "Urban Acres: Vodafone Idea lets spectrum lapse in four telecom circles",
+      "url": "https://urbanacres.in/vi-lets-spectrum-lapse-in-fo-ua7ab8d4a30e305dac/"
+    },
+    {
+      "title": "Business Upturn: TRAI October data, Airtel adds 2.62 million users and Jio 2.57 million",
+      "url": "https://businessupturn.com/sectors/telecom/trai-october-data-mobile-base-rises-5-99-million-to-1-305-99-million-as-airtel-adds-2-62-million-users-and-jio-2-57-million/"
+    }
+  ],
+  "correction": ""
+}
