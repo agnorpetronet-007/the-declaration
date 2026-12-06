@@ -1,0 +1,44 @@
+{
+  "title": "India is a top-ten research producer in 30 critical technologies but lags on impact, atlas finds",
+  "dek": "The first Critical Tech Atlas from the Principal Scientific Adviser's office maps two million papers and 1.4 lakh patents. India publishes a lot, but its highly cited work and patents trail, most sharply in quantum.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Research",
+    "Quantum technology"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-06T02:22:08Z",
+  "updatedAt": "2026-12-06T02:22:08Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "India now ranks among the world's ten largest producers of research in 30 of 31 critical technologies, but its share of the most influential papers and of inventions is far smaller, according to the first Critical Tech Atlas published by the Office of the Principal Scientific Adviser (PSA) to the Government of India.\n\nThe atlas, released by the PSA, Professor Ajay Kumar Sood, at the Technology Dialogue 2026 at the Indian Institute of Science in Bengaluru and summarised by the government's Press Information Bureau this week, is meant as a baseline for policymakers, companies, investors and research institutions deciding where to put money.\n\n## What the atlas measures\n\nIt covers 12 critical technology domains and 31 sub-technologies, drawing on about two million scientific publications and about 1.4 lakh patented inventions published or filed between 2003 and 2024. The domains include quantum, energy, aerospace, advanced materials and manufacturing, artificial intelligence, advanced communication, agriculture, unmanned and autonomous systems, data and system security, weather and the deep ocean. Patents are counted by \"family\", grouping filings for the same invention in different countries.\n\nBy volume of publications, India is in the global top ten in 30 sub-technologies and in the top five in 17, according to reports on the atlas. It is the largest producer of research on indigenous large language models and on digital public infrastructure for AI, second in blockchain for data security, and third in fields including green hydrogen, cybersecurity, hardware security, post-quantum cryptography, and AI for weather modelling. Its output is growing faster than the world's in nearly every area.\n\n## Where India trails\n\nThe picture changes when only the top 10% most-cited papers are counted. The gap is widest in quantum technologies, where the National Quantum Mission is investing heavily:\n\n- Quantum computing: 8th by volume, 23rd by highly cited papers\n- Quantum sensing and metrology: 10th and 23rd\n- Quantum materials and devices: 6th and 18th\n- Quantum communication and cryptography: 6th and 31st, with only two papers in the top 10%\n- Lithium-ion batteries: 4th and 11th\n- Neuromorphic computing: 5th and 15th\n\nThe atlas says the gap \"reflects, in part, the stringency of the citation benchmark\". On inventions, India ranks in the top ten in 27 sub-technologies, but Indian applicants own less than 1% of global inventions in eight of them, according to reports.\n\nGlobally, China leads in the volume of publications, and the United States leads in highly cited research and in inventions protected in several countries. The atlas finds that research and invention have shifted away from the US, Europe and Japan towards China, with India and South Korea gaining ground.\n\n## What the PSA says\n\nProfessor Sood said publishing papers and filing patents was \"only part of the equation\", according to reports. He called for research to be aligned with national priorities, for faster movement of results from laboratories to industry, and for more Indian ownership and commercialisation of intellectual property.\n\n## Why it matters\n\nThe findings bear on India's dependence on imported technology, including from China, in areas such as batteries, electronics and solar equipment. Commentators on the atlas have noted that counts of papers and patents measure activity rather than capability, and that defence work often does not appear in open literature.\n\nThe PSA's office has said the atlas will be updated periodically. It has not said whether the underlying data will be released for independent checking.",
+  "sources": [
+    {
+      "title": "PIB: Office of the Principal Scientific Adviser, '2026 Edition of Technology Dialogue concludes with key takeaways for leveraging technological convergence'",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345031&reg=48&lang=1",
+      "primary": true
+    },
+    {
+      "title": "Neo Science Hub: India's first Critical Tech Atlas: a research power by volume, still a follower in impact and invention",
+      "url": "https://neosciencehub.com/indias-first-critical-tech-atlas-a-research-power-by-volume-still-a-follower-in-impact-and-invention/"
+    },
+    {
+      "title": "Dataquest: Critical Tech Atlas 2026: Can India turn research into business value?",
+      "url": "https://www.dqindia.com/news/india-critical-tech-atlas-2026-research-ip-gaps-12859240"
+    },
+    {
+      "title": "IBEF: Principal Scientific Adviser unveils first edition of Critical Tech Atlas 2026",
+      "url": "https://www.ibef.org/news/principal-scientific-adviser-unveils-first-edition-of-critical-tech-atlas-2026"
+    }
+  ],
+  "image": {
+    "src": "critical-tech-atlas-2026-india-rank-volume-vs-citations.jpg",
+    "alt": "Dot chart comparing India's world rank by research volume with its rank by share of top 10% most-cited papers: quantum computing 8th vs 23rd; quantum sensing and metrology 10th vs 23rd; quantum materials and devices 6th vs 18th; quantum communication 6th vs 31st; lithium-ion batteries 4th vs 11th; neuromorphic computing 5th vs 15th.",
+    "caption": "India's rank by volume of research and by highly cited papers in six critical technologies.",
+    "credit": "Graphic: The Declaration",
+    "hero": false
+  },
+  "correction": ""
+}
