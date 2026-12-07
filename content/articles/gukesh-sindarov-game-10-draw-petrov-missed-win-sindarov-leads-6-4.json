@@ -1,0 +1,29 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-07T02:22:45Z",
+  "updatedAt": "2026-12-07T02:22:45Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": "",
+  "title": "Gukesh misses winning chance in game 10 draw; Sindarov leads 6-4 with four games left",
+  "dek": "The champion sacrificed a rook and had the upper hand with White in Geneva, but a slip on move 25 let Sindarov escape. The challenger needs 1.5 points from the last four games to take the title.",
+  "section": "Sport",
+  "format": "brief",
+  "topics": [
+    "World Chess Championship",
+    "Chess"
+  ],
+  "body": "D. Gukesh missed a clear chance to cut Javokhir Sindarov's lead in game 10 of the World Chess Championship in Geneva on Sunday, as the game ended in a draw after 43 moves. Sindarov now leads 6-4 with four games left and needs 1.5 points to win the title.\n\nPlaying White, Gukesh met Sindarov's Petrov Defence, which the Uzbek also chose in game 4, with 8. Qe2, a move not previously played in classical chess, according to reports. He sacrificed a rook with 17. Ng5 and built a strong attack, but while short of time he played 25. f4 instead of 25. a4, the only move that kept a decisive advantage according to computer analysis, and much of his edge disappeared. Sindarov then pressed in a time scramble before the game was drawn.\n\n\"I thought I should be completely winning; I was trying to find a forced win,\" Gukesh said after the game, according to reports. Sindarov said his opponent had played \"probably his best game here\".\n\nSaturday was the last rest day of the match. Sindarov has White in game 11 on Monday, and Gukesh has White in games 12 and 14. If the score is level at 7-7 after game 14, rapid and blitz tiebreaks will be played on 12 December.",
+  "sources": [
+    {
+      "title": "The Tribune (ANI): World Chess Championship: Gukesh misses winning chance, Game 10 ends in draw",
+      "url": "https://www.tribuneindia.com/news/d-gukesh/world-chess-championship-gukesh-misses-winning-chance-game-10-ends-in-draw"
+    },
+    {
+      "title": "FIDE: Salesforce FIDE World Championship Match 2026, Game 9: Roller-coaster game ends in a draw",
+      "url": "https://www.fide.com/?p=52312",
+      "primary": true
+    }
+  ]
+}
