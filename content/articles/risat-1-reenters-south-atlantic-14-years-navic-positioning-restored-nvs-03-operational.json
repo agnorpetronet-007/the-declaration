@@ -1,0 +1,51 @@
+{
+  "title": "First home-built radar satellite RISAT-1 falls to Earth as NavIC regains positioning",
+  "dek": "RISAT-1, launched in 2012 for a five-year mission, re-entered the atmosphere on Sunday. Days earlier ISRO declared NVS-03 operational, giving NavIC the four satellites it needs.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "ISRO",
+    "NavIC",
+    "Space debris"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-07T07:24:30Z",
+  "updatedAt": "2026-12-07T07:24:30Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "RISAT-1, India's first indigenously built all-weather radar imaging satellite, re-entered Earth's atmosphere early on Sunday, more than 14 years after it was launched, with any surviving pieces falling into the South Atlantic Ocean, according to the Indian space-surveillance company Digantara.\n\nThe re-entry closes the life of one of the Indian Space Research Organisation's (ISRO) older Earth-observation satellites in the same week that ISRO restored a newer capability: on Thursday it declared the navigation satellite NVS-03 operational, giving India's own satellite navigation system, NavIC, the minimum of four satellites it needs to provide positioning on its own.\n\n## RISAT-1's end\n\nDigantara reported that the 1,858 kg satellite came down at about 2:15 am UTC (7:45 am IST) on 6 December over the South Atlantic, according to reports. A separate online re-entry tracker gave a slightly different final estimate, 11:26 pm UTC on 5 December (4:56 am IST on 6 December), also over the South Atlantic. ISRO had not published its own statement on the re-entry by Monday afternoon.\n\nThe re-entry was uncontrolled. Digantara's analysis said the satellite's aluminium structure was expected to burn up, while denser parts such as carbon-fibre cylinder sections, hydrazine thrusters and reaction wheels had a better chance of surviving, and that no densely populated area lay under the final ground track, according to reports. There were no reports of debris reaching land.\n\nRISAT-1 was launched on PSLV-C19 from Sriharikota on 26 April 2012. It carried an Indian-built C-band synthetic aperture radar (SAR), which can image the ground through cloud and at night. Designed for five years, it was used for agriculture and flood monitoring, disaster management and coastal and border surveillance, according to reports. The Department of Space's annual report for 2017-18 recorded it as no longer operational. Some reports have said it supplied imagery for the 2016 surgical strikes and the 2019 Balakot strikes; the government has not confirmed this.\n\nISRO has handled such re-entries before: when RISAT-2 re-entered in 2022, the agency said it had tracked it with its own radar and that fragments would not have survived re-entry heating.\n\n## NavIC back to four satellites\n\n\"With the successful completion of all in-orbit tests, the NVS-03 Navigation Satellite is now operational,\" Jitendra Singh, the minister of state in charge of the Department of Space, said on X on Thursday, 4 December. ISRO said the satellite's health was normal and its atomic clocks were working satisfactorily, according to reports.\n\nNavIC, earlier called IRNSS, is India's regional alternative to the American GPS, covering India and an area up to about 1,500 km around it. A receiver needs signals from at least four satellites to fix its position independently. In July the government told Parliament that only three were providing services, so NavIC could offer timing but not stand-alone positioning. The previous satellite in the series, NVS-02, was stranded in a transfer orbit in 2025 when valves on its engine failed to open.\n\nNVS-03 was launched on GSLV-F18 on 30 October and reached its working orbit on 4 November; ISRO's mission page gives its slot as 111.75 degrees East. Reports differ on which older satellites make up the four now in service.\n\n## What happens next\n\nFour satellites is the bare minimum; the full NavIC design calls for seven. NVS-04 and NVS-05 are being prepared, according to reports, though ISRO has not announced launch dates. Watch for an ISRO statement on RISAT-1 and for NavIC performance data now that positioning has resumed.",
+  "sources": [
+    {
+      "title": "ISRO: Orbit manoeuvring of NVS-03 spacecraft (mission updates)",
+      "url": "https://www.isro.gov.in/Orbit_manoeuvring_of_NVS03_spacecraft.html",
+      "primary": true
+    },
+    {
+      "title": "ISRO: Atmospheric re-entry of RISAT-2 (2022)",
+      "url": "https://www.isro.gov.in/Atmospheric_Re_entryRISAT2.html",
+      "primary": true
+    },
+    {
+      "title": "Pragativadi: India's RISAT-1 spy satellite falls back to Earth after 14 years in orbit",
+      "url": "https://pragativadi.com/indias-risat-1-spy-satellite-falls-back-to-earth-after-14-years-in-orbit/"
+    },
+    {
+      "title": "Khabargaon: RISAT-1 satellite re-entry, South Atlantic Ocean (Digantara)",
+      "url": "https://khabargaon.com/national/risat-1-satellite-re-entry-south-atlantic-ocean-isro-digantara/40244"
+    },
+    {
+      "title": "Orbital Radar: Satellite re-entry tracker",
+      "url": "https://orbitalradar.com/satellite-reentry-tracker"
+    },
+    {
+      "title": "Open: Jitendra Singh lauds ISRO as India's indigenous navigation system becomes fully operational",
+      "url": "https://openthemagazine.com/india/jitendra-singh-lauds-isro-as-indias-indigenous-navigation-system-becomes-fully-operational"
+    },
+    {
+      "title": "Business Standard: Isro says NavIC positioning services restored as NVS-03 goes operational",
+      "url": "https://www.business-standard.com/amp/india-news/isro-navic-positioning-services-restored-nvs-03-operational-126120400285_1.html"
+    }
+  ],
+  "correction": ""
+}
