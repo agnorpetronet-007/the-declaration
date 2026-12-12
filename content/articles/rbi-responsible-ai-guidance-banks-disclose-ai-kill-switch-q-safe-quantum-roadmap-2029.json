@@ -1,0 +1,48 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-11T07:23:22Z",
+  "updatedAt": "2026-12-11T07:23:22Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "title": "RBI asks banks to tell customers when they deal with AI, and sets a 2029 quantum-safe goal",
+  "dek": "Voluntary guidance issued on Thursday asks lenders and fintechs to disclose AI use, keep human channels open and be able to switch AI systems off. A separate RBI panel wants the financial sector moved to quantum-safe encryption by 2029.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Artificial intelligence",
+    "RBI",
+    "Post-quantum cryptography"
+  ],
+  "body": "The Reserve Bank of India has issued its first guidance on how banks, non-bank lenders and fintech companies should use artificial intelligence, asking them to tell customers when they are dealing with an AI system, to keep conventional channels and human help available, and to keep the ability to suspend or switch off AI-driven actions. The Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026 was released on Thursday, 10 December.\n\nA day earlier, the RBI published the report of an expert committee that sets out a 21-point roadmap for moving India's financial system to encryption that can withstand quantum computers, with full adoption targeted by December 2029. Together the two documents are the central bank's most detailed statement yet on the technology risks facing Indian finance.\n\n## What the AI guidance says\n\nThe RBI described the guidance as a \"principle-based framework with best-practices\", not binding rules, and said it may issue specific regulations \"where considered necessary\" as AI adoption grows. It applies across the AI value chain, to entities whose AI systems are used in or connected with financial services in India, including model developers and technology providers as well as regulated lenders. It covers eight areas: AI strategy and policy, innovation and experimentation, the AI lifecycle, third-party AI and dependencies, evolving AI capabilities, customer protection, security and resilience, and monitoring and independent oversight.\n\nAmong the expectations reported from the document:\n\n- board-approved AI strategies, with human oversight of AI decisions;\n- safeguards to suspend or disable AI-enabled actions, including \"kill switch\" mechanisms where warranted;\n- disclosure to customers when they are interacting with an AI system, and explanations of decisions influenced by AI;\n- access to non-AI channels, human assistance and grievance redress for AI-related complaints;\n- firms remain accountable to customers for outcomes from third-party AI, whatever their contracts with vendors say, and should assess the risk of many firms depending on the same models and cloud providers.\n\nThe guidance builds on the report of the RBI's committee on a Framework for Responsible and Ethical Enablement of AI (FREE-AI), set up in December 2024, which reported in August 2025. The RBI invited feedback on implementation challenges and risks at cgmfintech@rbi.org.in.\n\n## The quantum roadmap\n\nThe Q-SAFE committee (Quantum Secure and Adaptive Financial Ecosystem), set up on 25 May, warns that sufficiently powerful quantum computers could break the public-key cryptography that protects payments, customer authentication and financial messages. It flags the risk that \"encrypted data may be harvested now and decrypted later\", according to reports of the report.\n\nIts \"SETU\" framework has four guiding principles, eight pillars and 21 recommendations, with short-term actions due by December 2027, medium-term measures by December 2028 and long-term actions by December 2029, in line with the Department of Science and Technology's timeline for critical sectors, according to reports. The committee found that only about a third of institutions keep an inventory of the cryptography they use, and that many cannot see the cryptography built into vendors' products; skills, technical readiness and vendor support are the main constraints. The RBI is taking public comments on the report until 22 December.\n\n## Why it matters\n\nFor customers, the AI guidance sets out a right in principle to know when a chatbot or automated system is handling their loan, complaint or account, and to reach a person instead. For banks it puts AI risk on the board's agenda and places responsibility for bought-in AI firmly on the lender. The quantum roadmap follows warnings this week from MeitY Secretary S Krishnan and from C-DOT's chief executive that advances in AI have made India's post-quantum timeline more urgent.\n\n## What happens next\n\nThe RBI said it will update the AI guidance periodically and may convert parts of it into regulations. Comments on the Q-SAFE report close on 22 December, after which the RBI is expected to decide which recommendations to adopt.",
+  "sources": [
+    {
+      "title": "RBI: Guidance on Responsible Adoption of AI in the Financial Sector, 2026, press release, 10 Dec 2026",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+      "primary": true
+    },
+    {
+      "title": "RBI: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 (notification)",
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "primary": true
+    },
+    {
+      "title": "RBI: Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE), press release, 9 Dec 2026",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+      "primary": true
+    },
+    {
+      "title": "The Tribune: RBI panel proposes 21-point roadmap to make financial sector quantum-ready by 2029",
+      "url": "https://www.tribuneindia.com/news/business/rbi-panel-proposes-21-point-roadmap-to-make-financial-sector-quantum-ready-by-2029"
+    },
+    {
+      "title": "Kotak Neo: RBI seeks human control over autonomous AI actions in banking through voluntary guidance",
+      "url": "https://www.kotakneo.com/news/regulations/rbi-seeks-human-control-over-autonomous-ai-actions-in-banking-through-voluntary-guidance-with-kill-switch-safeguards-for-banks-nbfcs-and-fintechs/"
+    },
+    {
+      "title": "ANI: RBI issues AI framework for financial sector, signals possible regulations as adoption grows",
+      "url": "https://www.aninews.in/news/business/rbi-issues-ai-framework-for-financial-sector-signals-possible-regulations-as-adoption-grows20261210170025/"
+    }
+  ],
+  "correction": ""
+}
