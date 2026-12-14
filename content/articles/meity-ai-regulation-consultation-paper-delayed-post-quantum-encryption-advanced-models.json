@@ -1,0 +1,42 @@
+{
+  "title": "India's AI rulebook delayed again as officials rework it for new models and encryption",
+  "dek": "The consultation paper promised in October 'within a month' is being revised after warnings about advanced AI and post-quantum cryptography. No new date has been set.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Artificial intelligence",
+    "AI regulation",
+    "Cybersecurity"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-07T07:24:30Z",
+  "updatedAt": "2026-12-07T07:24:30Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The Ministry of Electronics and Information Technology (MeitY) has held back the consultation paper that is meant to set out how India will regulate artificial intelligence, and is rewriting parts of it to take account of fast-moving developments in advanced AI models and in encryption, according to reports citing ministry officials. No new release date has been set.\n\nElectronics and IT Minister Ashwini Vaishnaw said on 8 October that \"the time has come\" for AI regulation and that the ministry would issue a \"regulation-focused consultation paper which focuses on safety\" within a month. That deadline passed in early November.\n\n## Why the paper is late\n\nThe draft was nearly ready when officials decided to make last-minute changes, one official said, according to reports. \"The problem is there are developments all the time,\" the official said, adding: \"We can't have a law which is at standstill.\"\n\nTwo developments in the past week are cited. On 30 November the AI company Anthropic published research on the mathematics behind post-quantum encryption, including a method found by one of its unreleased models; the company said it did not threaten encryption in use today. On 2 December the White House's Office of the National Cyber Director, the US National Security Agency (NSA) and the Cybersecurity and Infrastructure Security Agency (CISA) issued a joint statement saying recent findings by AI companies \"do not present an immediate and widespread threat\" to current cryptography but urging organisations to speed up their move to post-quantum algorithms. The NSA separately told operators of US national security systems to accelerate their transition. Eight technology companies, including Amazon, Apple, Google, Microsoft and OpenAI, issued a statement backing the guidance.\n\nIn the same week Anthropic's chief executive said the company would delay the public release of its next model and restrict internal access until it had adequate safeguards against misuse, including hacking, according to reports.\n\n## What the paper is expected to say\n\nOfficials have described the document as \"an outline of what are the areas we want to look at\" rather than a draft law, according to reports. MeitY is leaning towards a sector-by-sector model: the paper would set broad principles, and each sector's regulator would write detailed rules for its own industry. Officials pointed to India's cybersecurity set-up, in which CERT-In works alongside sector-specific emergency response teams, as a template. The ministry has studied other countries' approaches and consulted experts from the IITs and several companies. Once published, the paper will be open for comment.\n\nWhen he announced it, Mr Vaishnaw said the paper would focus on safety, a \"human-first\" approach and harms such as deepfakes, and that industry would carry primary responsibility for cybersecurity and user harm, according to reports.\n\n## Background\n\nThe paper marks a shift. In 2023 the government told Parliament it was not considering a law on AI, and as recently as December 2025 MeitY Secretary S. Krishnan favoured using existing laws such as the Digital Personal Data Protection Act. In June this year Mr Vaishnaw said a new AI law was needed. Regulators have moved meanwhile: on 3 December the Reserve Bank told banks to fit their AI models with \"kill switches\" and to tell customers when AI is being used.\n\n## Why it matters\n\nIndia's banks, payment systems, Aadhaar-linked services and government platforms all rely on public-key encryption of the kind that quantum computers could one day break. A paper that ties AI safety to a timetable for post-quantum migration would affect every regulated sector. A delay leaves companies working to sector rules and voluntary guidelines for now.\n\n## What happens next\n\nThe ministry has given no date. Parliament's Winter Session runs from 21 to 30 December; any AI bill would come only after the consultation.",
+  "sources": [
+    {
+      "title": "White House (ONCD, NSA, CISA): joint statement on AI advances and cryptography, 2 Dec 2026 (PDF)",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "primary": true
+    },
+    {
+      "title": "Hindustan Times (via Kiosk): MeitY cites developments in advanced AI models as consultation paper delayed",
+      "url": "https://kiosknews.app/article/5913c81ef35753cc"
+    },
+    {
+      "title": "The420: India revises AI regulation framework as advanced models raise cybersecurity concerns",
+      "url": "https://the420.in/meity-ai-regulation-paper-delay/"
+    },
+    {
+      "title": "MediaNama: MeitY to release AI regulation consultation paper in a month",
+      "url": "https://www.medianama.com/2026/10/223-meity-consultation-paper-ai-regulation/"
+    },
+    {
+      "title": "CSO Online: NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+      "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+    }
+  ],
+  "correction": ""
+}

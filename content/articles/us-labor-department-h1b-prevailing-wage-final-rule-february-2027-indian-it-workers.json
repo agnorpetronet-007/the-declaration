@@ -1,0 +1,47 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-12T07:22:43Z",
+  "updatedAt": "2026-12-12T07:22:43Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": "",
+  "title": "US raises H-1B wage floors sharply from February, in blow to Indian IT hiring model",
+  "dek": "A Labor Department final rule lifts all four prevailing-wage levels for H-1B and green-card filings, with the entry level moving from the 17th to the 34th percentile of local pay. Indians hold most H-1B visas.",
+  "section": "World",
+  "format": "standard",
+  "topics": [
+    "H-1B visas",
+    "India-US",
+    "Geopolitics"
+  ],
+  "body": "The United States Department of Labor has issued a final rule that raises the minimum wages employers must pay foreign workers on H-1B visas and in employment-based green-card cases, a change that will fall most heavily on Indian professionals and the Indian IT companies that sponsor them. The rule was published in the Federal Register on 11 December and takes effect on 9 February 2027.\n\nIt changes how the four \"prevailing wage\" levels are calculated from the Bureau of Labor Statistics' occupational wage survey. According to the rule and summaries by immigration lawyers, the levels move as follows:\n\n- Level I (entry): from the 17th to the 34th percentile of local wages for the occupation\n- Level II: from the 34th to the 52nd percentile\n- Level III: from the 50th to the 70th percentile\n- Level IV: from the 67th to the 88th percentile\n\n## What the Labor Department says\n\nThe department says the method used since 2005 let prevailing wages fall below what similarly employed American workers earn, and that the new levels will \"discourage the replacement of U.S. workers\", according to the rule's summary. \"This final rule prevents employers from undercutting American workers with cheap foreign labor,\" Labor Secretary Keith Sonderling said, according to reports.\n\nThe department received 1,322 comments on its March proposal and adopted it without changes to the text, according to a summary by one immigration law firm. The rule also covers H-1B1 visas for Chileans and Singaporeans, E-3 visas for Australians, and the PERM labour certification used for EB-2 and EB-3 green cards.\n\n## Who is affected\n\nThe new levels apply only to wage requests and labour condition applications filed on or after 9 February. Existing approvals are not reopened. But lawyers note there is no broad protection for workers already sponsored: anyone whose employer must file a new application, for example for a job change, an extension in some cases or a green-card step, will face the higher floor. Employers must still pay the higher of the prevailing wage or what they pay comparable staff.\n\nThe increase is large. Immigration firms estimate that pay floors rise by roughly 20% to 33% depending on occupation and level. Because the H-1B lottery now gives more weight to higher-paid offers, the new thresholds could also lower the selection chances of candidates at a given salary, one immigration lawyer said, according to reports.\n\n## Why it matters for India\n\nIndians receive the large majority of H-1B visas; the IT industry body Nasscom has said 71% of H-1B holders are from India. Indian IT services companies have reduced their reliance on the visa over the past decade by hiring locally in the US, but entry-level and mid-level H-1B roles remain part of their delivery model, and higher wage floors raise costs on new projects.\n\nThe rule is the latest in a series of US measures tightening work visas, including the shift to a wage-weighted H-1B lottery and higher fees, and proposals published in recent months on student work permits and the PERM process. The Indian government has not commented on the rule. Earlier versions of similar wage rules, issued in 2020, were struck down by a US court on procedural grounds, and legal challenges to this one are possible.",
+  "sources": [
+    {
+      "title": "US Department of Labor: final rule, Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States, 91 FR 82032, 11 December 2026 (PDF)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25225.pdf",
+      "primary": true
+    },
+    {
+      "title": "Federal Register: document 2026-25225 record",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "primary": true
+    },
+    {
+      "title": "SHRM: DOL issues final rule to raise H-1B wage requirements",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/dol-final-rule-to-raise-h-1b-wage-requirements"
+    },
+    {
+      "title": "Murthy Law Firm: DOL issues final rule increasing prevailing wage levels for H-1B, H-1B1, E-3 and PERM",
+      "url": "https://www.murthy.com/2026/12/11/newsflash-dol-issues-final-rule-increasing-prevailing-wage-levels-for-h1b-h1b1-e-3-and-perm/"
+    },
+    {
+      "title": "The Tribune: US shift to pay-based H-1B visa selection system raises legal, economic concerns: Nasscom",
+      "url": "https://www.tribuneindia.com/news/business/us-shift-to-pay-based-h-1b-visa-selection-system-raises-legal-economic-concerns-nasscom/"
+    },
+    {
+      "title": "All India Radio News: US government raises minimum salary requirements for H1B visa workers",
+      "url": "https://newsonair.gov.in/us-government-raises-minimum-salary-requirements-for-h1b-visa-workers/"
+    }
+  ]
+}

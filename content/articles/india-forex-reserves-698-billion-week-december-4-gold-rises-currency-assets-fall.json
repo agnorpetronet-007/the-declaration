@@ -1,0 +1,47 @@
+{
+  "title": "India's forex reserves dip to $698.6 billion as gold rises but currency assets fall",
+  "dek": "Reserves fell $802 million in the week to 4 December, RBI data show, a third weekly drop. The rupee firmed to about 92.5 to the dollar on Friday as oil prices slid.",
+  "section": "Business",
+  "format": "standard",
+  "topics": [
+    "Forex reserves",
+    "RBI",
+    "Indian economy"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-12T02:26:35Z",
+  "updatedAt": "2026-12-12T02:26:35Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "India's foreign exchange reserves fell by $802 million to $698.59 billion in the week ended 4 December, according to data the Reserve Bank of India released on Friday. A $5.46 billion fall in foreign currency assets more than wiped out a $4.74 billion rise in the value of the RBI's gold, which grew for the first time in four weeks.\n\nIt was the third weekly fall in a row, and it left reserves below $700 billion for a second week. They are about $87 billion below the record of $785.71 billion reached in the week ended 4 September. The rupee, meanwhile, ended its trading week stronger, closing at about 92.5 to the dollar on Friday as crude oil prices fell, according to market reports.\n\n## The numbers\n\nAccording to the RBI's weekly statistical supplement, for the week ended 4 December:\n\n- Total reserves: $698.59 billion, down $802 million\n- Foreign currency assets: $579.59 billion, down $5.46 billion\n- Gold: $95.93 billion, up $4.74 billion\n- Special drawing rights (SDRs): $18.35 billion, down $67 million\n- Reserve position in the IMF: $4.72 billion, down $23 million\n\nForeign currency assets make up about 83% of the total and gold nearly 14%. In rupee terms the reserves stood at ₹64.96 lakh crore, which implies an exchange rate of about ₹93 to the dollar on the reporting date.\n\nThe longer view shows how the mix has changed. Since the end of March, total reserves are up $7.48 billion: foreign currency assets have grown by $27.31 billion, while the value of gold has fallen by $19.46 billion. Over the past year reserves are up $11.33 billion, but gold is worth $11.05 billion less than it was a year ago, the RBI's figures show.\n\n## What moves the figures\n\nWeekly changes in foreign currency assets reflect both the RBI's buying and selling of dollars in the currency market and changes in the dollar value of the euro, yen and other currencies it holds. The RBI does not split the two in its weekly data; it publishes a breakdown of the sources of change every six months. The value of gold moves with the world price.\n\nThe rupee's gain this week has come as Brent crude, the oil benchmark, dropped to its lowest level since August, below $86 a barrel, on hopes of fewer attacks on energy supplies in the Gulf. Cheaper oil matters for India's reserves because the country imports most of the crude it uses and pays for it in dollars.\n\nReports differ on the rupee's exact close on Friday, from 92.42 to 92.51 to the dollar; all put it stronger than on Thursday. Foreign investors bought Indian shares and bonds during the week, reports said.\n\n## What happens next\n\nThe RBI raised its policy interest rate on 4 December, and Governor Sanjay Malhotra said then that the reserves \"continue to remain adequate\", covering about ten months of imports. The next weekly figures, for the week ended 11 December, are due on Friday, 18 December. Oil prices and the flows of foreign money in and out of Indian markets, after the US Federal Reserve's rate rise this week, are likely to set the direction.",
+  "sources": [
+    {
+      "title": "RBI: Weekly Statistical Supplement, extract, foreign exchange reserves for the week ended 4 December 2026 (11 Dec 2026)",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+      "primary": true
+    },
+    {
+      "title": "RBI: Governor's Statement, Monetary Policy, 4 Dec 2026",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+      "primary": true
+    },
+    {
+      "title": "Business Standard: India's forex reserves decline by $802 million to $698.59 billion: RBI",
+      "url": "https://www.business-standard.com/finance/news/india-s-forex-kitty-drops-by-802-million-to-698-59-billion-rbi-data-126121100874_1.html"
+    },
+    {
+      "title": "ANI: India's forex reserves decline despite USD 4.74 billion jump in gold reserves",
+      "url": "https://www.aninews.in/news/business/indias-forex-reserves-decline-despite-usd-474-billion-jump-in-gold-reserves-rbi20261211174029/"
+    },
+    {
+      "title": "ThePrint: Rupee rises 22 paise to 92.51 against US dollar on softer crude oil prices",
+      "url": "https://theprint.in/economy/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/3124270/"
+    },
+    {
+      "title": "Business Recorder: Indian rupee gains on week as oil prices drop, AI worries draw foreign flows",
+      "url": "https://www.brecorder.com/news/40453174/indian-rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows"
+    }
+  ],
+  "correction": ""
+}

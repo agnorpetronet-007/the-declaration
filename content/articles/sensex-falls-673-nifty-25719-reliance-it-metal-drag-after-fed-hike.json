@@ -1,0 +1,33 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-10T13:22:01Z",
+  "updatedAt": "2026-12-10T13:22:01Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": "",
+  "title": "Sensex falls 673 points, Nifty ends at 25,719 as Reliance and IT shares drag after Fed rise",
+  "dek": "All sectoral indices closed lower on Thursday. Reliance fell 3.5% for a fourth straight loss; defence shares bucked the trend.",
+  "section": "Business",
+  "format": "brief",
+  "topics": [
+    "Stock markets",
+    "Sensex",
+    "Indian economy"
+  ],
+  "body": "The Sensex fell 672.68 points, or 0.8%, to close at 83,839.77 on Thursday, and the Nifty 50 lost 243.90 points, or 0.94%, to end at 25,719.45, as information technology, metal and oil stocks fell a day after the US Federal Reserve raised interest rates. Every sectoral index closed lower, according to market reports.\n\nReliance Industries fell 3.48%, its fourth straight daily fall, and was the biggest drag on both indices. JSW Steel lost 3.21%, HCL Technologies 3% and Infosys 1.98%. The Nifty IT index fell 1.85%, the media index 1.91% and the metal index 1.62%. Bharat Electronics rose 1.85%, the best performer in the Nifty, as defence shares gained, and Mahindra & Mahindra and Maruti Suzuki rose more than 1% each.\n\nThe Nifty had fallen by more than 300 points from its high of the day by the close. Losing shares outnumbered gainers by 2,297 to 1,306 on the National Stock Exchange. The Nifty Midcap 100 and Smallcap 100 indices each fell 0.88%.\n\nMarket reports linked the selling, especially in IT shares, to the Fed's 25-basis-point rise on Wednesday and its signal of more increases in 2027. Other Asian markets closed mostly higher. Trading in SpiceJet's shares was suspended on Thursday after the airline delayed filing its financial results, according to reports.\n\nThe fall ended four days of small gains.",
+  "sources": [
+    {
+      "title": "Upstox: Market wrap, Dec 10: Sensex declines 673 pts, Nifty 50 ends at 25,719 as IT, metal stocks drag; RIL dips 3%",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/"
+    },
+    {
+      "title": "Business Standard: Stock market close: RIL, financials drag Sensex 673 pts lower; Nifty at 25,719; all sectors in red",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+    },
+    {
+      "title": "HDFC Sky: Sensex crashes 673 points, Nifty falls below 25,800",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+    }
+  ]
+}

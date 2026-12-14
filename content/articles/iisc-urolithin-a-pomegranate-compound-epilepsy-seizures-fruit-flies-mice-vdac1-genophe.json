@@ -1,0 +1,44 @@
+{
+  "title": "IISc team finds pomegranate-derived compound curbs seizures in flies and mice",
+  "dek": "Researchers at the Indian Institute of Science say urolithin A acts on a mitochondrial protein, VDAC1, and could one day help people with drug-resistant epilepsy. The work has not yet been tested in humans.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Epilepsy",
+    "Medical research",
+    "IISc"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-14T07:25:47Z",
+  "updatedAt": "2026-12-14T07:25:47Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Scientists at the Indian Institute of Science (IISc) in Bengaluru have found that urolithin A, a compound the body makes from substances in pomegranates, reduced seizures and the nerve-signalling problems linked to them in fruit flies and mice with epilepsy, according to reports of the work in recent days. The team, led by Upendra Nongthomba, says the compound acts through a protein called VDAC1 and could become a treatment for epilepsy that does not respond to existing drugs.\n\nThe research has been done only in animals, and the compound has not been tested in people with epilepsy. IISc has transferred the technology to a company, GenoPhe Biotech, to develop it and work towards human trials, according to reports.\n\n## What the researchers found\n\nThe team set out its findings in a paper posted in preprint form on Research Square, most recently updated in June 2025, with ten authors including Shefali Mishra, Vijaya Verma, Sambit Pradhan, Sujit Sikdar and James Clement. Recent reports said the findings had been published in a peer-reviewed journal; The Declaration has reported the study from the preprint.\n\nIn fruit flies (Drosophila), urolithin A reduced the behavioural and synaptic problems caused by epilepsy, whether the seizures were brought on by chemicals or by genetic mutations, the authors wrote. In mice given repeated doses of the drug pentylenetetrazol (PTZ), a standard way of producing chronic epilepsy in the laboratory, long-term treatment with the compound eased the abnormal signalling between nerve cells.\n\nThe team then looked for the molecule's target. Using protein purification and gene-activity analysis, it found that urolithin A binds to a complex of tubulin, part of the cell's internal skeleton, and VDAC1, a channel in the outer membrane of mitochondria, the cell's power plants. When the researchers switched off VDAC1 only in the flies' nerve cells, the flies behaved as if they had been given urolithin A. The authors propose that blocking VDAC1 protects nerve cells and could be a new approach to drug-resistant epilepsy.\n\nThere is an important limit. Urolithin A did not stop seizures in nerve tissue in a dish, the authors reported, which suggests it does not work as an instant anti-seizure drug. Its benefit appears to come from long-term treatment, which may protect nerve cells over time.\n\n## Why it matters\n\nEpilepsy is one of the most common serious brain disorders. Around 50 million people worldwide have it, according to the World Health Organization, which says up to 70% could become seizure-free with the right use of existing anti-seizure medicines. That leaves a large group whose seizures are not controlled, for whom treatments that work in a different way are a research priority.\n\nUrolithin A is not made by the pomegranate itself. Gut bacteria produce it from ellagitannins, compounds found in pomegranates, walnuts and some berries, and how much a person makes varies widely. A nutraceutical form of the compound is already on the market. Reports on the IISc study noted that matching the doses used in the experiments with fruit alone would mean eating about two kilograms of pomegranate a day, so the researchers are not suggesting people treat epilepsy with diet.\n\n## What happens next\n\nGenoPhe Biotech will need to complete safety and dosing studies before any trial in patients. Results in flies and mice often fail to carry over to people, and the team has not announced a timetable for human trials. People with epilepsy should not change their treatment on the basis of this research.",
+  "sources": [
+    {
+      "title": "Research Square preprint: Mishra, Verma, Pradhan et al., Urolithin A mitigates behavioural and synaptic deficits associated with epilepsy (v2, June 2025)",
+      "url": "https://sciety.org/articles/activity/10.21203/rs.3.rs-4987164/v2",
+      "primary": true
+    },
+    {
+      "title": "IISc etd repository: thesis, Urolithin-A mitigates synaptic dysfunctions associated with epilepsy through VDAC1 inhibition",
+      "url": "https://etd.iisc.ac.in/handle/2005/6103",
+      "primary": true
+    },
+    {
+      "title": "Deccan Herald: IISc scientists find potential epilepsy treatment using pomegranate compound",
+      "url": "https://www.deccanherald.com/science/iisc-scientists-find-potential-epilepsy-treatment-using-pomegranate-compound-4252043"
+    },
+    {
+      "title": "NewsBytes: IISc Bengaluru studies pomegranate compound for possible epilepsy treatment",
+      "url": "https://www.newsbytesapp.com/news/science/iisc-bengaluru-studies-pomegranate-compound-for-possible-epilepsy-treatment/tldr"
+    },
+    {
+      "title": "WHO: Epilepsy fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/epilepsy",
+      "primary": true
+    }
+  ],
+  "correction": ""
+}

@@ -1,0 +1,43 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-10T07:25:02Z",
+  "updatedAt": "2026-12-10T07:25:02Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": "",
+  "title": "Jio, Airtel and Vi push back on TRAI's draft rules for AI in telecom networks",
+  "dek": "The three operators say AI needs a national framework, not telecom-only rules, and want TRAI's guidelines to stay voluntary. The draft would make operators answerable for every AI system they use, including bought-in ones.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Artificial intelligence",
+    "TRAI",
+    "Telecom"
+  ],
+  "body": "India's three private telecom operators, Reliance Jio, Bharti Airtel and Vodafone Idea (Vi), have objected to the telecom regulator's draft rules on how they use artificial intelligence (AI). In their comments to the Telecom Regulatory Authority of India (TRAI), all three said rules written only for the telecom sector are unnecessary, and that AI should instead be governed under one national framework, according to reports on Thursday. They also asked that any guidelines remain non-binding recommendations rather than mandatory rules.\n\nAirtel also questioned whether TRAI has the power to regulate AI at all, according to reports. TRAI has not said whether it will change the draft.\n\n## What the draft says\n\nTRAI released its draft \"Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services\" on 30 October and asked for comments by 27 November, according to its press release. It said the draft applies the Government of India's AI governance guidelines, issued in February 2026, to the telecom sector.\n\nThe draft covers any company with a licence under the Indian Telegraph Act, 1885, or an authorisation under the Telecommunications Act, 2023, that uses or plans to use AI in its networks or services. Among its main requirements:\n\n- a board-approved internal AI policy, reviewed at least once a financial year and filed with TRAI within seven working days of taking effect;\n- an AI Governance and Safety Committee, headed by a senior executive designated as the AI Governance and Safety Officer;\n- risk classification of AI systems as high, medium or low, with human oversight and a grievance mechanism for users harmed by AI;\n- an inventory of all AI systems, including inactive and decommissioned ones, and checks before new systems are deployed;\n- reporting of critical and high-severity AI incidents to TRAI.\n\nThe draft makes each operator accountable for the outcomes of all its AI systems, whether built in-house or bought from other companies. TRAI says the aim is to deal with risks such as biased training data, \"model drift\" (when a system's performance degrades over time) and attacks on critical digital infrastructure.\n\n## What the operators want\n\nThe operators argued that telecom companies mostly use AI built by other firms, and that it would be unfair to hold them responsible for defects in those systems, according to reports. They said the draft overlaps with existing cybersecurity and data-protection rules, and asked TRAI not to create duplicate standards.\n\nJio and Airtel also asked that sensitive data used to train or run AI systems be stored in India and be subject to Indian law, according to reports. Vi said TRAI should act only where it is needed.\n\n## Why it matters\n\nThe draft would apply to AI systems inside the networks and services that carry Indians' calls and data, and it would make operators answerable for those systems' outcomes. The dispute is also about who regulates AI in India. The national guidelines issued in February set broad principles. The operators want any rules to come from that national level rather than from individual sector regulators.\n\n## What happens next\n\nTRAI will consider the comments before issuing final guidelines. It has not given a date. Draft guidelines can change significantly after consultation, and TRAI's final version could be issued as binding rules or as recommendations.",
+  "sources": [
+    {
+      "title": "TRAI: Press release No. 145/2026 on draft guidelines on responsible use of AI in telecommunication networks and services (PDF)",
+      "url": "https://www.trai.gov.in/sites/default/files/2026-10/PR_No145of2026.pdf",
+      "primary": true
+    },
+    {
+      "title": "TRAI: Draft guidelines on responsible use of AI in telecommunication networks and provision of telecommunication services, 30 Oct 2026 (PDF)",
+      "url": "https://www.trai.gov.in/sites/default/files/2026-10/Draft_CP_30102026.pdf",
+      "primary": true
+    },
+    {
+      "title": "Business Today: Telecom giants push back on TRAI draft AI rules, urge national framework and non-binding norms",
+      "url": "https://www.businesstoday.in/india/story/telecom-giants-push-back-on-trai-draft-ai-rules-urge-national-framework-and-non-binding-norms-572263-2026-12-10"
+    },
+    {
+      "title": "Business Upturn: Jio, Airtel and Vodafone Idea push back on TRAI's draft AI rules",
+      "url": "https://businessupturn.com/technology/ai/jio-airtel-and-vodafone-idea-push-back-on-trais-draft-ai-rules/"
+    },
+    {
+      "title": "Telecom Review Asia: India's telecom regulator drafts rules for responsible AI deployment",
+      "url": "https://www.telecomreviewasia.com/news/policy-news/30716-indias-telecom-regulator-drafts-rules-for-responsible-ai-deployment/"
+    }
+  ]
+}

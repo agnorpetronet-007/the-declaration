@@ -1,0 +1,37 @@
+{
+  "title": "CBI arrests three over 'AI-enabled' Rs 26 crore fintech hack; student held over SBI data sale",
+  "dek": "The CBI searched sites in nine states and froze a crypto wallet but has not said how AI was used. Separately, Maharashtra Cyber arrested a student accused of selling SBI customer records on the dark web.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Cyber crime",
+    "Data breach"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-13T13:23:34Z",
+  "updatedAt": "2026-12-13T13:23:34Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Two arrests announced in the past two days show how stolen banking data and fraud proceeds move through India's cyber underground. The Central Bureau of Investigation (CBI) said it had arrested three people over what it called an \"AI-enabled cyberattack\" on a fintech company that caused losses of more than Rs 26 crore. Separately, Maharashtra Cyber arrested a 20-year-old computer applications student from Kerala over the alleged sale of State Bank of India (SBI) customer data on the dark web.\n\nNeither agency has explained exactly how the breaches happened. In the CBI case, the agency has not named the fintech company or said how artificial intelligence was used.\n\n## The CBI case\n\nThe CBI said it registered a case after the attack and traced the flow of the stolen money, identifying people and companies allegedly involved in moving the proceeds: handlers of \"mule\" accounts (bank accounts rented or bought to pass on fraud money), suspected shell companies and bank officials it accused of conniving in the fraud.\n\nOn Friday, 11 December, it searched locations in nine states: Delhi, Rajasthan, West Bengal, Bihar, Maharashtra, Tamil Nadu, Andhra Pradesh, Telangana and Manipur. It said it recovered incriminating documents and digital devices and froze a cryptocurrency wallet linked to the case; it did not give the wallet's balance.\n\nThe three people arrested are from Tamil Nadu, Odisha and West Bengal. The CBI described their alleged roles as end beneficiary, mule-account aggregator and mule-account handler. The Declaration is not naming them, as they have not been charged. The agency is working with law-enforcement partners abroad to trace the people who planned the attack, according to reports. It also warned the public against sharing bank account credentials with anyone.\n\n## The SBI data sale\n\nAccording to reports, the SBI data was taken from systems linked to the bank's Global IT Centre in Navi Mumbai in October, and appeared on a dark-web forum on 16 October. Reports put the leaked set at about 3.75 lakh records across 32 spreadsheet files and 2,721 PDF documents, including customer names, mobile numbers, addresses, dates of birth, loan applications and account-opening documents.\n\nMaharashtra Cyber said investigators traced the suspect using digital forensics, threat intelligence and covert operations on the dark web, according to reports. He is accused of selling the data for payment and of building an application programming interface (API), a tool that lets other software query a database automatically, to distribute it. Police said they were still establishing whether he had a role in the original breach and were looking for accomplices and buyers.\n\nSBI's preliminary assessment found 3,897 customer records containing personally identifiable information within the larger dataset, according to reports. The bank has said customers' funds are safe and its core banking operations were not affected.\n\n## Why it matters\n\nBoth cases show the same weak points: personal data that can be sold, and mule accounts that let fraudsters move stolen money before it can be frozen. Leaked account-opening documents and loan papers are valuable to fraudsters because they make phishing calls and fake loan applications more convincing.\n\nThe Indian Computer Emergency Response Team (CERT-In) and the Indian Cyber Crime Coordination Centre have recently warned banks and fintech firms about attacks that use AI tools, according to reports. In the CBI case, the AI element has not been described, and the investigation is still at an early stage.\n\n## What customers can do\n\nCustomers worried about leaked data are advised to treat unexpected calls, messages or emails that quote their personal details with suspicion, never share one-time passwords or credentials, and report fraud on the national cybercrime helpline, 1930, or at cybercrime.gov.in.",
+  "sources": [
+    {
+      "title": "The Tribune: CBI conducts raids across 9 states in AI-enabled cyberattack case, arrests 3",
+      "url": "https://www.tribuneindia.com/news/india/cbi-conducts-raids-across-9-states-in-ai-enabled-cyberattack-case-arrests-3"
+    },
+    {
+      "title": "Inc42: CBI nabs three over Rs 26 crore hack at a fintech platform",
+      "url": "https://inc42.com/buzz/cbi-nabs-three-over-%E2%82%B926-cr-hack-at-a-fintech-platform/"
+    },
+    {
+      "title": "Deccan Chronicle: CBI arrests three in Rs 26-crore cyberattack on fintech firm",
+      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cbi-arrests-three-in-26-crore-cyberattack-on-fintech-firm-2013377"
+    },
+    {
+      "title": "VARINDIA: SBI data breach exposes 3.75 lakh records",
+      "url": "https://www.varindia.com/news/sbi-data-breach-exposes-3-75-lakh-records"
+    }
+  ],
+  "correction": ""
+}

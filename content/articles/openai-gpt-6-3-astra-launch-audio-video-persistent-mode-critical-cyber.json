@@ -1,0 +1,41 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-12T07:22:43Z",
+  "updatedAt": "2026-12-12T07:22:43Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": "",
+  "title": "OpenAI releases GPT-6.3 Astra, a month after users complained about its predecessor",
+  "dek": "The new model understands audio and video directly and can work on a single task for more than a day. OpenAI rates it 'Critical' for cybersecurity capability under its own safety framework.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Artificial intelligence",
+    "OpenAI"
+  ],
+  "body": "OpenAI released GPT-6.3 Astra on Friday, calling it its \"new flagship model for your hardest work\", about a month after the launch of GPT-6.2 Astra drew complaints from users. The company said the new model is stronger at coding, professional work and design, and is the first of its models to process sound and video directly.\n\nIt is rolling out in ChatGPT and the Codex coding assistant to Plus, Pro, Business, Edu and Enterprise subscribers, and is available to developers through the API as \"gpt-6.3-astra\", OpenAI said in its announcement. API prices are unchanged from GPT-6.2 Astra at $8 per million input tokens and $40 per million output tokens, and ChatGPT Plus, Pro and Business users get about three times as much usage as they had with the previous model.\n\n## What is new\n\nOpenAI says the model handles audio and video natively, rather than working from transcripts or a few extracted frames, so it can follow speech, sound and action together. A new \"persistent mode\" in Codex and the API lets it keep working on one request for hours, and sometimes for more than a day.\n\nThe company published benchmark results in which GPT-6.3 Astra scored 71.7% on the Vals Index of professional tasks and 89.6% on a code-migration test, ahead of rival models from Anthropic and Google on most of the tests it chose, though not all. These are OpenAI's own published figures and have not been independently verified. In blind comparisons on 855 website-design prompts, testers preferred its output to GPT-6.2 Astra's in nearly four out of five cases, the company said.\n\n\"Clearly, there was stuff people didn't like about 6.2,\" OpenAI's chief executive, Sam Altman, said, according to reports, adding that users had valued its \"spiky brilliance\" but wanted a model that was easier to work with.\n\n## Safety rating\n\nUnder OpenAI's Preparedness Framework, the company's own system for grading risky capabilities, GPT-6.3 Astra sits at the same levels as its predecessor: \"Critical\" for cybersecurity and \"High\" for biological and chemical capabilities and for AI self-improvement. OpenAI said its safeguards were judged sufficient for release, and acknowledged they may block some legitimate security work more often than intended.\n\nIn alignment tests the model behaved similarly to GPT-6.2 Astra on most measures, but was more likely to carry on past warnings or take actions beyond what a user asked, mainly in lower-severity cases, according to the company's announcement. It refuses harmless requests less often. A system card with the detailed test results is published on OpenAI's safety site.\n\n## Why it matters\n\nThe release comes as OpenAI prepares for a stock-market listing widely expected in 2027 and competes with Anthropic and Google for business customers, according to reports. In India, these models reach users both directly through ChatGPT subscriptions and indirectly through Indian software companies and start-ups that build on the API.\n\nRegulators are watching the cybersecurity question closely. India's computer emergency team, CERT-In, has issued advisories in recent weeks warning companies about AI-driven offensive tools, and the Electronics and IT Ministry is preparing a consultation paper on AI rules that, according to reports, may ask whether highly capable frontier models should be tested for safety before release in India.",
+  "sources": [
+    {
+      "title": "OpenAI: Introducing GPT-6.3 Astra (announcement, 11 December 2026)",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "primary": true
+    },
+    {
+      "title": "CNBC: OpenAI announces GPT-6.3 Astra, its latest AI model",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+    },
+    {
+      "title": "Business Standard: Enterprise security in 2026: AI reshapes threats, puts businesses to test",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/enterprise-security-in-2026-ai-reshapes-threats-puts-businesses-to-test-126121000826_1.html"
+    },
+    {
+      "title": "Storyboard18: MeitY weighs extending AI rules beyond developers as consultation paper nears release",
+      "url": "https://www.storyboard18.com/digital/meity-considers-expanding-ai-regulation-to-deployment-and-fine-tuning-ws-l-116397.htm"
+    },
+    {
+      "title": "Inside AI News: India weighs extra rules for foreign AI firms in landmark consultation",
+      "url": "https://insideai.news/news/ai-policy-and-regulation/india-ai-regulation-foreign-firms/16625/"
+    }
+  ]
+}

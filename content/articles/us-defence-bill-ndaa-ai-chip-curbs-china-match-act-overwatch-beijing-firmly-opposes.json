@@ -1,0 +1,38 @@
+{
+  "title": "US defence bill adds new curbs on AI chips and chipmaking tools for China; Beijing objects",
+  "dek": "The compromise text would keep Nvidia's top chips out of China for at least 18 months and press allies to match US tool controls. China's foreign ministry said it 'firmly opposes' the measures.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Semiconductors",
+    "US-China relations",
+    "Geopolitics"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-09T13:21:13Z",
+  "updatedAt": "2026-12-09T13:21:13Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The compromise text of the United States' annual defence bill, released on 8 December by the House Armed Services Committee, includes three measures to tighten China's access to advanced artificial intelligence chips and the machines used to make them, according to reports. China's foreign ministry said on Wednesday that it \"firmly opposes\" them.\n\nThe National Defense Authorization Act (NDAA) for the 2027 financial year sets US military policy and is usually passed every year. The final text still has to pass both houses of Congress and be signed by President Donald Trump. The chip measures were added after Senate Banking Committee chair Tim Scott agreed to include them earlier this month, according to reports. The Declaration has not been able to read the bill text itself; the details below are from reports and may change.\n\n## What the measures would do\n\nThe AI Overwatch Act would bar export licences for AI chips above a set performance level to China and other \"countries of concern\", and the level could not be changed for 18 months, according to reports. That would keep chips of the class of Nvidia's Blackwell out of China for at least that long. The Commerce Department would have to notify Congress 15 days before approving exports of advanced AI chips to China. An earlier proposal for a 30-day notice and a congressional veto was dropped, one report said.\n\nThe Chip Security Act would require companies, within a year, to have ways of checking whether advanced AI chips sold abroad have been illegally diverted. A requirement for location-tracking devices was loosened to allow on-site inspections and software checks, according to reports. Remote access to US AI chips by Chinese users through data centres in other countries would also need approval.\n\nThe MATCH Act deals with chipmaking equipment. It would require the US to agree a list of controlled tools with allies, including deep-ultraviolet immersion lithography machines and advanced packaging tools used to make high-bandwidth memory, and to apply US rules directly to an ally's equipment if that ally does not match US controls within 150 days, according to reports. Existing chip plants in China owned by companies based outside China, such as South Korea's Samsung Electronics and SK hynix, would be exempt for five years, one report said. Reports differ on how far the final text restricts the servicing of machines already in China.\n\n## What Beijing says\n\nAsked about the bill at Wednesday's regular briefing, foreign ministry spokesperson Mao Ning said China firmly opposes the inclusion of the AI Overwatch Act and the MATCH Act. She accused the US of politicising trade and technology issues and urged it to implement the understandings reached by the two countries' presidents, according to the ministry's transcript. China has long said US export controls are meant to hold back its development.\n\n## Why it matters for India\n\nIndia is not a target of these measures, but it sits in the middle of the supply chains they cover. India imports the advanced GPUs used in its AI data centres, including those bought under the government's IndiaAI Mission, and the Chip Security Act's checks on diversion would apply to advanced chips shipped to any country, according to reports. India's first chip plants, now being built, depend on lithography and other tools from the US, the Netherlands and Japan, the same suppliers the MATCH Act targets.\n\nTighter US controls could make India a more attractive place for chip assembly and data centres that companies want to keep outside China. But they also add paperwork and compliance checks for Indian buyers of US chips, and China's earlier response to US controls, including curbs on rare earth exports, hit Indian manufacturers that depend on Chinese supplies.\n\n## What happens next\n\nThe House and Senate are expected to vote on the bill in the coming days; reports describe it as all but certain to pass, but no vote dates have been set.",
+  "sources": [
+    {
+      "title": "China's Ministry of Foreign Affairs: Spokesperson Mao Ning's regular press conference, 9 Dec 2026 (transcript)",
+      "url": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261209_12076058.htm",
+      "primary": true
+    },
+    {
+      "title": "Seoul Economic Daily: U.S. Congress advances 'Chip 3' bills, with 5-year exemption for Korean plants in China",
+      "url": "https://en.sedaily.com/world/2026/12/09/us-congress-advances-chip-3-bills-with-5-year-exemption-for"
+    },
+    {
+      "title": "Senator Jim Banks: Tech: Chips bills poised for NDAA ride",
+      "url": "https://www.banks.senate.gov/news/in-the-news/tech-chips-bills-poised-for-ndaa-ride/"
+    },
+    {
+      "title": "CNBC: Jensen Huang scandal fuels bipartisan push to block AI chip sales to China",
+      "url": "https://www.cnbc.com/2026/11/17/congress-ai-china-jensen-huang-chips.html"
+    }
+  ],
+  "correction": ""
+}

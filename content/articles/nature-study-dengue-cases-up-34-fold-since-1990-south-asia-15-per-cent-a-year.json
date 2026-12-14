@@ -1,0 +1,41 @@
+{
+  "title": "Dengue cases rose 34-fold since 1990, fastest in newer regions like South Asia, study finds",
+  "dek": "A Nature study rebuilding 35 years of records from 143 countries finds reported cases grew 9% a year worldwide and 15.3% a year in South Asia, faster than earlier estimates.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Dengue",
+    "Public health",
+    "Climate and health"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-10T02:23:56Z",
+  "updatedAt": "2026-12-10T02:23:56Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Reported dengue cases worldwide rose almost 34-fold between 1990 and 2024, and the disease spread fastest in regions where it arrived recently, including South Asia, according to a study published in the journal Nature on Wednesday. The researchers estimate that reported cases grew by 9% a year on average, about 60% faster than the previous global estimate.\n\nThe study, by an international team led from the London School of Hygiene and Tropical Medicine (LSHTM), rebuilt a month-by-month record of reported dengue cases for 143 countries over 35 years. In South Asia, which includes India, Bangladesh and Pakistan, reported cases grew by 15.3% a year, against 4.4% in South-East Asia, where dengue has been established for longer.\n\n## What the study found\n\nThe team expanded OpenDengue, a public database of dengue surveillance data, with additional national records, and used statistical methods to fill gaps and split annual totals into months. It estimates that 74 million dengue cases were reported worldwide from 1990 to 2024, including 10.7 million that are missing from the World Health Organization's digitised databases. Reported cases rose 33.9-fold over the period, the paper says, though the uncertainty range is wide, from 17.7-fold to 43-fold.\n\nGrowth was fastest in regions where dengue had been reported only recently: 24.4% a year in Africa, 19% in the Middle East and 15.3% in South Asia, according to the paper's summary. Across countries, growth slowed by about 1.1 percentage points for every extra year since dengue was first reported, which the authors say fits a pattern of rapid growth after the disease arrives, slowing once it becomes endemic.\n\nThe researchers also found that epidemic cycles in different countries have become increasingly synchronised, with the largest multi-year epidemics spanning both hemispheres at once. \"Together, these findings show that dengue is expanding faster and with greater global synchrony than previously recognized,\" they write.\n\nOliver Brady, director of the Global Dengue Observatory at LSHTM and the paper's senior author, said the data existed but was scattered: \"we need systems that can bring it together, interpret it and show us what is happening now\", he said, according to reports.\n\n## Why it matters for India\n\nThe study counts reported cases, so part of the rise reflects better testing and reporting, not only more infections. But it adds to evidence that the disease is moving into new areas and seasons. India recorded 1,13,440 dengue cases and 94 deaths from January to November 2025, the government told Parliament last December, according to reports. West Bengal, and Kolkata in particular, has had some of the country's largest outbreaks in recent years.\n\nDengue is spread by Aedes mosquitoes, which breed in clean standing water in containers, construction sites and drains, and transmission in India usually peaks after the monsoon. There is no specific treatment, and the main public health measures are removing breeding sites and early diagnosis.\n\nA separate analysis, the Global Burden of Disease study, estimated 37.5 million symptomatic dengue infections and 52,700 deaths worldwide in 2023, with South Asia carrying the largest number of deaths of any Asian region, about 33,100, according to reports of that study.\n\n## What happens next\n\nThe authors say the reconstructed record can be used to study what is driving dengue's spread, such as climate, urban growth and travel, to evaluate interventions such as vaccines and mosquito control, and to improve forecasts.",
+  "sources": [
+    {
+      "title": "Nature: Lim et al., Rapid global growth and intensification of dengue since 1990, 9 December 2026",
+      "url": "https://www.nature.com/articles/s41586-026-11419-1",
+      "primary": true
+    },
+    {
+      "title": "Archyde: Dengue cases surge 34-fold since 1990, Nature study finds",
+      "url": "https://www.archyde.com/dengue-cases-surge-34-fold-since-1990-nature-study-finds/"
+    },
+    {
+      "title": "IANS: India records 1,13,440 dengue cases, 94 deaths till November: Govt",
+      "url": "https://ianslive.in/india-records-113440-dengue-cases-94-deaths-till-november-govt--20251216174121"
+    }
+  ],
+  "correction": "",
+  "image": {
+    "src": "dengue-growth-by-region-1990-2024.jpg",
+    "alt": "Bar chart of average annual growth in reported dengue cases from 1990 to 2024 by region: Africa 24.4%, Middle East 19.0%, South Asia 15.3%, world 9.0%, South-East Asia 4.4%.",
+    "caption": "Reported dengue cases have grown fastest in regions where the disease arrived recently, including South Asia.",
+    "credit": "Graphic: The Declaration",
+    "hero": false
+  }
+}

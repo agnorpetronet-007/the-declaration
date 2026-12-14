@@ -1,0 +1,33 @@
+{
+  "title": "Every central ministry must spend 15% of its IT budget on cybersecurity, MeitY secretary says",
+  "dek": "S Krishnan urged states and large companies to follow suit, saying India has been 'brought up on pirated software' and must move quickly to quantum-safe encryption.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "MeitY",
+    "Post-quantum cryptography"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-09T07:24:14Z",
+  "updatedAt": "2026-12-09T07:24:14Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The Union government now requires every department to spend at least 15 per cent of its information technology budget on cybersecurity, the Secretary of the Ministry of Electronics and Information Technology (MeitY), S Krishnan, has said.\n\n\"We have an internal rule within the Government of India now that at least 15% of the IT budget of each department needs to be spent on cybersecurity,\" Mr Krishnan said, speaking virtually to the CII Connect 2026 conference in Chennai on Monday, 7 December, according to reports. The government has not published a notification or circular setting out the rule, and it is not clear from his remarks when it took effect.\n\n## What he said\n\nMr Krishnan asked state governments, naming Tamil Nadu, and large companies to adopt a similar floor voluntarily. He said this would build a home market for Indian cybersecurity start-ups and help address a shortage of skilled professionals, according to reports.\n\nHe was blunt about current practice. \"Indian companies and even the Indian government and many others do not take cybersecurity very seriously,\" he said, adding that organisations were unwilling to pay for security products. \"We are a country which has brought up on pirated software,\" he said, according to reports.\n\nHe made the same 15 per cent argument at an industry summit in July, when he described it as a target the government should meet. His remarks this week present it as a rule that is now in force for central departments.\n\n## The quantum deadline\n\nMr Krishnan also said India must \"move quickly\" to post-quantum cryptography: encryption designed to resist future quantum computers, which could break the RSA, Diffie-Hellman and elliptic-curve methods that protect most online banking, government systems and messaging today. He said Tamil Nadu could lead the shift, citing work at IIT Madras and the Society for Electronic Transactions and Security in Chennai.\n\nHis comments followed a critical-severity advisory issued on 4 December by CERT-In, the national computer emergency response team, urging organisations to begin migrating. According to reports of the advisory, it asks them to list all their cryptographic systems, identify those using quantum-vulnerable algorithms, and assess their exposure to \"harvest now, decrypt later\" attacks, in which adversaries collect encrypted data today in order to decrypt it once quantum computers are powerful enough. It sets out a four-phase plan starting with public-facing systems and ending with legacy infrastructure, with particular attention to operators of critical information infrastructure such as power grids and banks.\n\n## Why it matters\n\nThe 15 per cent floor would put money behind a policy goal that officials have stated for years, and the CERT-In advisory adds a technical deadline that will require spending on new software and hardware. India's broader AI and digital rulebook, which officials have said will address encryption for advanced AI models, has been delayed while it is reworked.\n\n## What happens next\n\nMeitY has not said how compliance with the 15 per cent rule will be checked. Departments will have to show the spending in their next IT budgets, and states will decide whether to adopt similar rules.",
+  "sources": [
+    {
+      "title": "MediaNama: Centre mandates 15% of govt IT budgets for cybersecurity",
+      "url": "https://www.medianama.com/2026/12/223-centre-mandates-15-percent-it-budget-cybersecurity/"
+    },
+    {
+      "title": "DT Next: Govt departments mandated to spend 15% of IT budget on cybersecurity: MeitY Secretary",
+      "url": "https://www.dtnext.in/news/business/govt-departments-mandated-to-spend-15-of-it-budget-on-cybersecurity-meity-secretary"
+    },
+    {
+      "title": "IANS: Should allocate 15 pc of IT budget to cybersecurity: MeitY Secretary (July 2026)",
+      "url": "https://ianslive.in/allocate-15-pc-of-it-budget-to-cybersecurity-meity-secretary--20260703154515"
+    }
+  ],
+  "correction": ""
+}
