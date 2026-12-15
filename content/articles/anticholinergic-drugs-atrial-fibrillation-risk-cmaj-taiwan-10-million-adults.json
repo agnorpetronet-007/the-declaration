@@ -1,0 +1,37 @@
+{
+  "title": "Heavy use of common allergy and bladder drugs linked to higher risk of irregular heartbeat",
+  "dek": "A study of 10.5 million adults in Taiwan found that the heaviest cumulative use of anticholinergic medicines was linked to a 65% higher risk of atrial fibrillation. The authors say it does not prove the drugs cause it.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Medical research",
+    "Heart health"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-15T07:25:07Z",
+  "updatedAt": "2026-12-15T07:25:07Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "People who take more anticholinergic medicines over the years, a group that includes older allergy pills, motion-sickness tablets and drugs for overactive bladder, are more likely to develop atrial fibrillation, the most common serious heart-rhythm disorder, according to a large study published on Monday in the Canadian Medical Association Journal (CMAJ).\n\nThe researchers followed 10.5 million adults in Taiwan aged 40 or over, none of whom had atrial fibrillation at the start. Compared with people who had the least exposure to these drugs, those with medium, high and very high cumulative exposure had 6%, 23% and 65% higher risks of developing the condition. The authors stress that the study shows a link, not proof that the medicines cause it.\n\n## What the study did\n\nThe team used Taiwan's national health insurance database, which covers more than 99% of the island's population, and took adults enrolled in 2016 who had no recorded diagnosis of atrial fibrillation in the previous year. They followed them for an average of 8.3 years, according to reports of the paper.\n\nEvery six months, the researchers recalculated each person's cumulative exposure to anticholinergic drugs over a rolling five-year window, taking account of the drug's strength, the dose and how long it was taken. Risk rose step by step with exposure. At the highest level, the relative increase was larger in women, at 74%, than in men, at 63%, according to reports.\n\n\"Atrial fibrillation is more than an irregular heartbeat,\" said the study's lead author, Dr Sheng-Feng Sung of Ditmanson Medical Foundation Chia-Yi Christian Hospital in Taiwan, according to reports. He said the study found a link with greater cumulative exposure, \"but it does not prove that the medications cause atrial fibrillation\".\n\n## Why it matters\n\nAnticholinergic drugs block acetylcholine, a chemical messenger in the nervous system. They are used for allergies, motion sickness, overactive bladder, chronic obstructive pulmonary disease and Parkinson's disease. Earlier studies have linked heavy cumulative use to dementia and pneumonia.\n\nAtrial fibrillation makes the upper chambers of the heart beat irregularly. It sharply raises the risk of stroke, because blood clots can form in the heart and travel to the brain.\n\nOlder first-generation antihistamines such as chlorpheniramine have strong anticholinergic effects and are common ingredients in the cough-and-cold combinations sold at Indian chemists. Newer second-generation antihistamines have much weaker effects of this kind. The study did not look at Indian patients, and its findings come from one country's records.\n\n## What patients and doctors should do\n\nThe authors say patients should not stop their medicines on their own, but should discuss their risks and alternatives with a doctor. They urge clinicians to review patients' drug lists and \"consider safer options whenever possible\". Options include second-generation antihistamines for allergies and drugs such as mirabegron or vibegron for bladder symptoms, according to reports of the paper.\n\n## What it cannot show\n\nThe research is observational. People who take many anticholinergic drugs may differ in other ways, such as being in poorer health, that also raise their risk, and claims records do not capture medicines bought without a prescription. Trials or further studies would be needed to show whether cutting these drugs lowers the risk.",
+  "sources": [
+    {
+      "title": "CMAJ: Cumulative anticholinergic exposure and the risk of incident atrial fibrillation: a population-based retrospective cohort study (Shao SC et al., 2026)",
+      "url": "https://doi.org/10.1503/cmaj.260304",
+      "primary": true
+    },
+    {
+      "title": "Medical Xpress: Increased risk of atrial fibrillation with cumulative use of some common drugs",
+      "url": "https://medicalxpress.com/news/2026-12-atrial-fibrillation-cumulative-common-drugs.html"
+    },
+    {
+      "title": "Eurasia Review: Increased risk of atrial fibrillation with cumulative use of some common drugs",
+      "url": "https://www.eurasiareview.com/15122026-increased-risk-of-atrial-fibrillation-with-cumulative-use-of-some-common-drugs/"
+    },
+    {
+      "title": "Particle: Study links long-term anticholinergic use to higher atrial fibrillation risk",
+      "url": "https://particle.news/story/study-links-long-term-anticholinergic-use-to-higher-atrial-fibrillation-risk"
+    }
+  ],
+  "correction": ""
+}
