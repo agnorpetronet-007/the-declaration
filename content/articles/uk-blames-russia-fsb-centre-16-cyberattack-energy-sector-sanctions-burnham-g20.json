@@ -1,0 +1,44 @@
+{
+  "title": "UK says Russia's FSB hacked its energy sector, the first such attack, and imposes sanctions",
+  "dek": "London says an FSB unit was 'almost certainly' behind a June cyberattack on a British energy target, and the same unit tried to black out part of Poland last winter. The Kremlin calls the charge baseless.",
+  "section": "World",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Russia",
+    "Geopolitics"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-14T13:23:47Z",
+  "updatedAt": "2026-12-14T13:23:47Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The British government on Monday accused Russia's Federal Security Service (FSB) of carrying out a cyberattack on Britain's energy sector in June, the first known offensive cyber operation by the Russian state against the UK, and imposed sanctions on the unit it blamed. The Kremlin rejected the accusation.\n\nThe announcement, made jointly with Poland, came as Prime Minister Andy Burnham arrived in Miami for the G20 summit, where Russia's President Vladimir Putin is expected to take part by video link.\n\n## What London says\n\nIn a statement, the Prime Minister's Office said FSB Centre 16, a unit of Russia's domestic intelligence service that specialises in electronic communications and technical penetration, was \"almost certainly\" responsible for the June attack. It did not say which company or installation was hit, how the intruders got in or how long they stayed. The attack had limited impact and did not threaten Britain's energy supply, the government said, but \"the hostile intent was clear\", according to reports.\n\nThe UK believes the same unit was behind an operation against Poland's energy grid in December 2025, which Britain and the European Union formally blamed on Centre 16 in July. Had it succeeded, it could have cut power to 500,000 people in Poland in the middle of winter, the government said.\n\nBritain has now sanctioned Centre 16 under its cyber sanctions regulations. After the June attack, the government briefed chief executives in the energy sector on how to protect their systems, it said.\n\n> \"We will not tolerate state-backed attacks on our critical infrastructure or on our allies.\" Prime Minister Andy Burnham\n\nMr Burnham also said that \"Russian aggression doesn't stop at Ukraine's borders\" and that the UK was working with allies to make sure Russia \"pays a price\", according to reports. He said that if Mr Putin joined a G20 session remotely, he would condemn Russia's invasion of Ukraine to his face and call for an immediate ceasefire.\n\n## Moscow's response\n\nThe Kremlin spokesman, Dmitry Peskov, called the accusations \"completely baseless\", according to reports. Russia has consistently denied involvement in cyberattacks attributed to its intelligence services.\n\n## Background\n\nCentre 16 is the unit that Western governments and security firms associate with the hacking groups known as Energetic Bear, Dragonfly and Berserk Bear. A British government factsheet says it ran significant campaigns against the energy sector in 2014 and against aviation in 2020. In July, Britain and the EU announced their first joint sanctions package against Russian cyber operators, after the Polish grid attack.\n\nThe accusation follows a series of British warnings about what officials call \"hybrid\" activity by Russia, including sabotage and arson in Europe. The government's statement said this continues against countries that support Ukraine. Last week, the government launched a National Cyber Action Plan with more than 40 measures to harden businesses and public services against attack.\n\n## Why it matters for India\n\nPower grids are a recognised target for state-backed hackers, and India has its own experience. In 2021 and 2022, the US threat-intelligence firm Recorded Future reported that groups it linked to China had targeted Indian power-grid control centres, including in Ladakh near the Line of Actual Control. Beijing denied the reports at the time. Indian officials acknowledged attempted intrusions but said operations were not affected.\n\nBritain's move is also a reminder of how sharply Western governments now link Russia's war in Ukraine to attacks on their own infrastructure, at a time when India continues to buy Russian oil and is trying to finalise a trade deal with Washington.\n\n## What happens next\n\nThe G20 summit runs on Monday and Tuesday at Doral, near Miami. Mr Putin is expected to address it by video, and Mr Burnham has said he will raise the attack and Ukraine there. Britain has not said whether it will take further action, and the targets of the June attack have not been identified.",
+  "sources": [
+    {
+      "title": "UK Government (Prime Minister's Office): UK sanctions Russian spies behind cyber-attack on Britain, 14 Dec 2026",
+      "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+      "primary": true
+    },
+    {
+      "title": "UK Government: UK and EU strike Russian cyber networks with new sanctions, 13 Jul 2026",
+      "url": "https://www.gov.uk/government/news/uk-and-eu-strike-russian-cyber-networks-with-new-sanctions",
+      "primary": true
+    },
+    {
+      "title": "UK Government: Russia's FSB malign activity: factsheet",
+      "url": "https://www.gov.uk/government/publications/russias-fsb-malign-cyber-activity-factsheet/russias-fsb-malign-activity-factsheet",
+      "primary": true
+    },
+    {
+      "title": "Al Jazeera: UK accuses Russia of cyberattack on energy sector this summer",
+      "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+    },
+    {
+      "title": "CNBC: UK says Russia 'almost certainly' behind energy cyberattack",
+      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
+    }
+  ],
+  "correction": ""
+}
