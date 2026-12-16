@@ -1,0 +1,46 @@
+{
+  "title": "Kotak Mahindra Bank shut UPI and apps for a day after 'suspicious activity' in its cloud systems",
+  "dek": "The bank told the stock exchanges its security monitoring had spotted suspicious activity in parts of its cloud infrastructure. Services are back and it says no customer data or money was lost, but it has not said what happened or who its cloud provider is.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Cloud outage",
+    "Banking"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-16T07:23:36Z",
+  "updatedAt": "2026-12-16T07:23:36Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Kotak Mahindra Bank took its UPI payments, net banking and mobile apps offline for most of Monday after its security systems detected suspicious activity in parts of its cloud infrastructure, the bank told the stock exchanges. All the affected services were restored by Monday evening, and the bank said its assessment so far had found no compromise of customer data and no financial loss.\n\nThe incident came in the same 48 hours as a failure in Microsoft's Azure cloud that grounded 287 IndiGo flights, and it adds to questions about how dependent India's banks, airlines and payment systems have become on a small number of cloud providers.\n\n## What the bank said\n\nIn its disclosure, the bank said it had faced an interruption to certain banking services \"since late night on December 13, 2026\", after its security monitoring systems \"identified suspicious activity in parts of its cloud infrastructure\". It said it had temporarily suspended some services as a precaution and was working with its cloud service provider to investigate and put in place further safeguards. \"All affected services, including Net Banking, mobile banking apps and UPI, have since been restored,\" the bank said, and apologised to customers.\n\nThe bank did not name the cloud provider or describe the activity. It did not say whether the episode was a confirmed intrusion, an attempted one, a misconfiguration or something else, or whether it had reported it to the Indian Computer Emergency Response Team (CERT-In). Under CERT-In's 2022 directions, organisations must report cyber security incidents to the agency within six hours of noticing them.\n\n## What customers saw\n\nThe trouble began after scheduled maintenance between 1 am and 5 am on Sunday, during which transfers, payee changes and OTPs were unavailable. Complaints on the outage-tracking site Downdetector passed 300 between midnight and 7 am on Monday and 600 by about 8:30 am, according to reports; 44% concerned the app, 27% fund transfers and 17% mobile banking. Customers reported failed UPI payments at shops and petrol pumps, and some saw a message saying the bank's network was down and advising them to pay from another bank's account, according to reports. Kotak acknowledged the outage on Monday morning but gave no cause or timeline until it announced on Monday evening that services had been restored, according to reports.\n\n## Background\n\nKotak has been under regulatory scrutiny over its technology before. In April 2024 the Reserve Bank of India barred it from bringing in new customers through online and mobile channels and from issuing new credit cards, citing serious deficiencies in its IT risk management and information security found in two consecutive years of examinations. The RBI lifted those restrictions in February 2025 after the bank made changes and passed an external audit.\n\nThe bank's episode follows the Azure storage failure of 13 and 14 December, which Microsoft traced to a fault in a host agent and which knocked out IndiGo's reservation and check-in systems for hours. A business group, the Chamber of Trade and Industry, has asked the government to order an aviation regulator's inquiry into the IndiGo disruption and to make backup systems mandatory for critical services, according to reports.\n\n## What happens next\n\n- Kotak has said its investigation with the cloud provider is continuing; it has not said whether it will publish its findings.\n- Neither the RBI nor CERT-In had commented publicly on the incident by Wednesday morning.",
+  "sources": [
+    {
+      "title": "Kotak Mahindra Bank: disclosure to stock exchanges on interruption of services after suspicious cloud activity, 14 Dec 2026 (as reported by TipRanks)",
+      "url": "https://www.tipranks.com/news/company-announcements/kotak-mahindra-bank-says-affected-services-restored-after-suspicious-cloud-activity",
+      "primary": true
+    },
+    {
+      "title": "Inc42: Kotak Mahindra Bank outage hits UPI payments, digital banking",
+      "url": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/"
+    },
+    {
+      "title": "Trak.in: Kotak Mahindra Bank restores UPI and apps after cloud security scare",
+      "url": "https://trak.in/stories/kotak-mahindra-bank-restores-upi-digital-apps-cloud-security-scare/"
+    },
+    {
+      "title": "Yahoo Finance: Kotak Mahindra Bank restores digital services after cloud security alert",
+      "url": "https://finance.yahoo.com/news/kotak-mahindra-bank-restores-digital-110052775.html"
+    },
+    {
+      "title": "ANI: CTI seeks aviation safeguards, DGCA probe as Azure outage triggers 269 IndiGo cancellations",
+      "url": "https://www.aninews.in/news/business/cti-seeks-aviation-safeguards-dgca-probe-as-azure-outage-triggers-269-indigo-cancellations20261214095027/"
+    },
+    {
+      "title": "Business Standard: Curbs on Kotak Mahindra Bank: how RBI has pulled up other firms in 5 years",
+      "url": "https://www.business-standard.com/amp/companies/news/curbs-on-kotak-mahindra-bank-how-rbi-has-pulled-up-other-firms-in-5-years-124042400940_1.html"
+    }
+  ],
+  "correction": ""
+}
