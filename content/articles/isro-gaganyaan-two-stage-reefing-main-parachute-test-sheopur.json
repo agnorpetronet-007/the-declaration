@@ -1,0 +1,50 @@
+{
+  "title": "ISRO tests a new two-stage parachute design to bring Gaganyaan astronauts down gently",
+  "dek": "A 5.25-tonne test platform dropped from an IAF aircraft over Madhya Pradesh landed safely, ISRO says. It is the first time an Indian parachute system has opened in stages.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Gaganyaan",
+    "ISRO",
+    "Space"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-16T13:24:21Z",
+  "updatedAt": "2026-12-16T13:24:21Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The Indian Space Research Organisation has tested a new design for the main parachutes that will lower the Gaganyaan crew module into the sea, in which each canopy opens in two stages rather than all at once. The test, on Tuesday at Sheopur in Madhya Pradesh, was successful, ISRO said in a release.\n\nA test platform weighing about 5.25 tonnes and fitted with instrumented main parachutes was dropped from an Indian Air Force IL-76 aircraft at an altitude of 2.5 km, according to ISRO. A drogue parachute first stabilised it and slowed it down; the main parachutes then deployed at about 1 km and opened in two stages, gradually reducing the platform's speed until it landed safely. ISRO said this was the first time a two-stage \"reefing\" configuration had been introduced and tested in an Indian parachute system.\n\n## Why open a parachute in stages\n\nA parachute that opens fully in one go produces a sharp jolt, which loads the canopy, its lines and the capsule it is carrying. Reefing holds the canopy partly closed, usually with a line around its rim, for the first few seconds, then releases it to open fully once the capsule has slowed. ISRO said the new design is meant to cut structural loads during deployment and descent, and so to improve the margins and reliability of the whole system. NASA's Orion capsule and SpaceX's Crew Dragon use reefed main parachutes for the same reason.\n\nThe test was carried out jointly by ISRO, the Defence Research and Development Organisation, the Indian Air Force and the Indian Army, at the drop zone run by DRDO's Aerial Delivery Research and Development Establishment.\n\n## How Gaganyaan comes home\n\nThe crew module's descent system uses ten parachutes of four types, according to ISRO: two apex cover separation parachutes, which pull off the protective cover over the parachute bay; two drogues, which stabilise and slow the module; three pilot parachutes, which pull out the mains once the drogues are released; and three main parachutes, which slow the module for splashdown.\n\nISRO has been qualifying the system through a series of air-drop tests at Sheopur. In July it carried out the fifth Integrated Main Parachute Airdrop Test, which checked a single main parachute against the highest loads expected on the first uncrewed flight, and said that test gave it the confidence it needed for that mission. Tuesday's test is the first of the new two-stage design. ISRO has not said whether it will fly on the first uncrewed mission or on a later flight.\n\n## What happens next\n\nThe first uncrewed orbital test flight, G1, will carry the half-humanoid robot Vyommitra. ISRO chairman V. Narayanan said in November that G1 was scheduled for December 2026 and was not delayed, according to reports, but some reports since then have said it is unlikely before early 2027. ISRO has not announced a launch date. Two more uncrewed flights are planned before Indian astronauts fly.",
+  "sources": [
+    {
+      "title": "ISRO: ISRO conducted validation of new design of main parachute for Gaganyaan mission, 15 Dec 2026",
+      "url": "https://www.isro.gov.in/new_design_Parachute_for_Gaganyaan_Mission.html",
+      "primary": true
+    },
+    {
+      "title": "ISRO: ISRO successfully conducts Integrated Main Parachute Air Drop Test (IMAT-05) for Gaganyaan programme, 8 Jul 2026",
+      "url": "https://www.isro.gov.in/Integrated_Main_Parachute_Air_Drop_Test.html",
+      "primary": true
+    },
+    {
+      "title": "TheReader (India Today): Isro tests main parachute that will land Gaganyaan astronauts returning from space",
+      "url": "https://thereader.ai/news/science/isro-tests-main-parachute-that-will-land-gaganyaan-astronauts-returning-from-space-6b21fbb4b25e6a31109437f0"
+    },
+    {
+      "title": "NewsBytes: ISRO tests two-stage parachute for Gaganyaan astronauts",
+      "url": "https://www.newsbytesapp.com/news/science/isro-tests-two-stage-parachute-for-gaganyaan-mission/story"
+    },
+    {
+      "title": "Business Today: Gaganyaan's first test flight is set for December",
+      "url": "https://www.businesstoday.in/latest/trends/photo/gaganyaans-first-test-flight-is-set-for-december-what-flies-what-it-tests-and-when-astronauts-follow-568238-2026-11-18"
+    }
+  ],
+  "correction": "",
+  "image": {
+    "src": "gaganyaan-two-stage-parachute-test.jpg",
+    "alt": "Schematic diagram of the descent in ISRO's 15 December 2026 test: a 5.25-tonne platform is dropped from an IAF IL-76 at 2.5 km; a drogue parachute opens to stabilise and slow it; at about 1 km the main parachutes deploy, first held partly closed (reefed) and then fully open, slowing the platform gradually to a safe landing. Not to scale.",
+    "caption": "The sequence of the test at Sheopur, as described by ISRO.",
+    "credit": "Graphic: The Declaration",
+    "hero": false
+  }
+}
