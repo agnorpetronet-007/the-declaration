@@ -1,0 +1,38 @@
+{
+  "title": "An ageing NASA satellite's drifting orbit shows Punjab's farm fires have moved later in the day",
+  "dek": "Aqua's MODIS sensor, now passing about 4 pm, logged roughly 41,500 fires in Punjab this season against about 4,900 seen by a satellite passing near 1 pm, raising questions about how farm fires are counted.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Stubble burning",
+    "Air quality",
+    "NASA"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-17T02:23:19Z",
+  "updatedAt": "2026-12-17T02:23:19Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "A NASA satellite whose orbit has been slowly drifting has given scientists a rare view of crop fires in Punjab late in the afternoon. It has found far more burning at that hour than the midday satellites that are usually used to count farm fires. NASA's Earth Observatory published the findings on Wednesday.\n\nThe MODIS sensor on NASA's Aqua satellite recorded about 41,500 fire detections in Punjab between 1 October and 28 November 2026. Over the same period, the VIIRS sensor on the NOAA-20 satellite, which passes over at about 1 pm, recorded about 4,900. Hiren Jethva, a scientist at NASA and Morgan State University, puts most of the gap down to Punjab's farmers lighting their fields later in the day.\n\n## Why the satellite sees more\n\nFor nearly two decades Aqua crossed Punjab at about 1:35 pm local time. It has run low on fuel, and since 2022 engineers have not been able to correct the slow pull of atmospheric drag on its orbit. As a result, its passes have been getting later. By 2026 it was crossing Punjab about two and a half hours later than it used to.\n\nNASA published an image Aqua took at about 4 pm on 8 November, during Diwali and the busiest week of burning this season. It shows dozens of small, round smoke plumes, which Dr Jethva described as signs of \"fresh, undiluted and unmixed smoke\".\n\n\"The later timing allowed Aqua to observe many late-afternoon fires in 2026 that it would have missed in earlier years,\" he said. \"We were fortunate this year to have a rare glimpse of late-afternoon fires because of Aqua's changing orbit.\"\n\nThe two sensors detect fires differently, so their counts cannot be compared directly. Dr Jethva uses a scaling method to adjust the MODIS readings to match VIIRS. Even so, the difference points to a large amount of burning that midday passes miss.\n\n## Why it matters\n\nFarmers in Punjab and Haryana burn rice stubble between October and December to clear their fields quickly for winter wheat. The smoke adds to the fine particulate pollution that covers the Indo-Gangetic plain each winter, from Delhi to Kolkata, where hundreds of millions of people live.\n\nSatellite fire counts are the main way governments track whether stubble burning is falling. On 1 December, India's Environment Ministry said cumulative paddy-fire incidents in Punjab, Haryana and Delhi-NCR were down by more than 90% compared with 2021. That figure is based on counts from satellites that pass at fixed times. Researchers have reported for several years that farmers are shifting their burning to late afternoon, after the main satellite passes. Dr Jethva's earlier work used geostationary satellites, which watch continuously, to show this shift.\n\nNASA was careful about what the new numbers show. \"Fire counts from MODIS and VIIRS are just one piece of the puzzle,\" Dr Jethva said. Polar-orbiting satellites see a place only at set times and miss some fires. To measure long-term trends, scientists need hour-by-hour data from geostationary satellites and measurements of burned area and smoke.\n\n## What happens next\n\nThe burning season is ending as wheat sowing finishes. Aqua's orbit will keep drifting, and the satellite, which was launched in 2002, is in the final years of its mission. Its late-afternoon view will not last, which makes this year's data more valuable for checking how far the official counts fall short.",
+  "sources": [
+    {
+      "title": "NASA Earth Observatory: Aqua Satellite Eyes Punjab Fires (Image of the Day, 16 Dec 2026)",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "primary": true
+    },
+    {
+      "title": "NASA: Recently published news and features, 16 Dec 2026",
+      "url": "https://www.nasa.gov/news/recently-published/",
+      "primary": true
+    }
+  ],
+  "correction": "",
+  "image": {
+    "src": "punjab-farm-fires-modis-viirs.jpg",
+    "alt": "Bar chart comparing farm-fire detections in Punjab between 1 October and 28 November 2026: about 41,500 by the MODIS sensor on NASA's Aqua satellite, passing at about 4 pm, against about 4,900 by the VIIRS sensor on NOAA-20, passing at about 1 pm. A note says the sensors differ and the counts are not directly comparable.",
+    "caption": "Fire detections in Punjab, 1 October to 28 November 2026, by satellite pass time. Source: NASA Earth Observatory.",
+    "credit": "Graphic: The Declaration",
+    "hero": false
+  }
+}

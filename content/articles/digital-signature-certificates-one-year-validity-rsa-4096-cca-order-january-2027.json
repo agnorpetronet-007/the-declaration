@@ -1,0 +1,41 @@
+{
+  "title": "New digital signatures will last only a year, and need stronger keys from 1 January",
+  "dek": "An order from MeitY's Controller of Certifying Authorities cites AI and future quantum computers. Certifying authorities must file upgraded requests by Friday, which affects anyone who signs tax, GST or company filings with a DSC.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Digital policy"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-17T02:23:19Z",
+  "updatedAt": "2026-12-17T02:23:19Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Digital Signature Certificates (DSCs) issued in India will now be valid for a maximum of one year, and from 1 January 2027 every new one must use much stronger encryption keys. The change comes in an order from the Office of the Controller of Certifying Authorities (CCA), part of the Ministry of Electronics and Information Technology. The licensed companies that issue the certificates must submit upgraded requests for their own signing certificates by Friday, 18 December.\n\nThe order, dated 8 December, cites \"rapid advancements in Artificial Intelligence (AI), high-performance computing and emerging cryptanalytic capabilities\". It says the growing computing power available to potential adversaries calls for a \"proactive review\" of the keys that protect digital identities, electronic transactions and critical services. It says one-year certificates are needed because of \"the planned migration to post-quantum cryptography (PQC)-based digital signatures\".\n\n## What changes\n\nDSCs are the electronic signatures that company directors, chartered accountants and businesses use to sign income tax and GST returns, Ministry of Corporate Affairs forms, EPFO filings and government tenders. The CCA licenses the companies, known as certifying authorities, that issue them.\n\nUnder the order:\n\n- From 8 December, certifying authorities may issue new end-user DSCs with a maximum validity of one year. Two- and three-year certificates are no longer allowed.\n- From 1 January 2027, no new DSC may use RSA 2048-bit or elliptic-curve P-256 keys. New certificates must use RSA 4096-bit or P-384 keys.\n- The certifying authorities' own signing certificates and internal systems must also move to RSA 4096 or P-384. Their revised certificate signing requests are due by 18 December.\n- Their websites, portals and APIs must be protected end to end with TLS 1.3.\n- Each must file a compliance report with the CCA by 30 December.\n\nAny deviation \"may attract appropriate regulatory action under the Information Technology Act, 2000\", the order says. It is signed by the CCA's Deputy Controller (Technology).\n\nThe order applies to certifying authorities and to fresh certificates. It does not cancel certificates already issued, which stay valid until their printed expiry date. Reports noted that it does not change filing rules on the tax, GST or company-affairs portals. In practice, people who buy a DSC will now have to renew it every year rather than every two or three years.\n\n## Why now\n\nA longer key is harder to break by brute force. RSA 2048 is still widely considered secure against ordinary computers, but it would be broken by a large enough quantum computer, which is the threat post-quantum algorithms are designed to meet. Short-lived certificates make it easier to swap the whole system over to new algorithms when India's standards are ready, because old certificates expire quickly.\n\nThe order is the latest in a series of government warnings this month. Earlier in December, CERT-In issued a critical-severity advisory urging organisations to speed up their move to post-quantum cryptography, and MeitY Secretary S. Krishnan said advances in frontier AI models had upset India's timetable for quantum-safe encryption, according to reports. He also said government departments must spend at least 15% of their IT budgets on cybersecurity, according to reports.\n\n## What happens next\n\nCertifying authorities have until Friday to submit their new requests and until 30 December to report compliance. Anyone who buys a new DSC after 1 January will get one with the stronger keys and a one-year life. Tax professionals have advised clients with certificates expiring in the coming months to plan renewals so that filings are not held up.",
+  "sources": [
+    {
+      "title": "MeitY, Office of the Controller of Certifying Authorities: Office Order on strengthening cryptographic security parameters for CAs and DSCs, 8 Dec 2026 (PDF)",
+      "url": "https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf",
+      "primary": true
+    },
+    {
+      "title": "CalcGuru: CCA cuts fresh DSC validity to one year; stronger keys from 1 January 2027",
+      "url": "https://calcguru.in/tax-updates/cca-fresh-dsc-validity-one-year-rsa-4096-from-1-january-2027/"
+    },
+    {
+      "title": "NewsBytes: India tightens digital signature rules: What changes for you?",
+      "url": "https://www.newsbytesapp.com/news/science/meity-mandates-digital-certificate-upgrade-to-counter-ai-threats/story"
+    },
+    {
+      "title": "ThePrint: AI has upended India's post-quantum timeline, govt 'ever vigilant' about cyber threats—MeitY secy",
+      "url": "https://theprint.in/india/governance/ai-has-upended-indias-post-quantum-timeline-govt-ever-vigilant-about-cyber-threats-meity-secy/3122801/"
+    },
+    {
+      "title": "MediaNama: Centre mandates 15% of govt IT budgets for cybersecurity",
+      "url": "https://www.medianama.com/2026/12/223-centre-mandates-15-percent-it-budget-cybersecurity/"
+    }
+  ],
+  "correction": ""
+}
