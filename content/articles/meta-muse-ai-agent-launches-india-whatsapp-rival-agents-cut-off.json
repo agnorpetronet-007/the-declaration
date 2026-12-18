@@ -1,0 +1,41 @@
+{
+  "title": "Meta brings its Muse AI agent to India, days after cutting rival agents off WhatsApp",
+  "dek": "The agent can shop, book travel and send emails through an app and WhatsApp, which has more than 500 million users in India. Reports differ on the price of its paid plans.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Artificial intelligence",
+    "WhatsApp",
+    "Meta"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-18T02:22:57Z",
+  "updatedAt": "2026-12-18T02:22:57Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": "",
+  "body": "Meta has launched Muse, its artificial-intelligence agent, in India, making the country the largest market for a service that can shop, book travel and send emails on a user's behalf. The launch on Wednesday came two days after rival AI agents lost access to WhatsApp in India and most other markets under a Meta policy that bars general-purpose assistants from other companies from its business platform.\n\nMuse is available in India on iPhones and inside WhatsApp, with an Android app \"to follow soon\", Meta's chief executive, Mark Zuckerberg, said in a post. WhatsApp has more than 500 million users in India, its biggest market.\n\n## What it does and what it costs\n\nMuse works as an agent rather than a chatbot: given an instruction, it can carry out tasks across services, such as ordering food, booking a trip or drafting and sending an email. Reports said it launched with about 20 Indian partners, including Zomato, Swiggy and MakeMyTrip.\n\nThere is a free tier and two paid plans, but reports differ on their price. One report put them at Rs 1,599 and Rs 8,999 a month; several Indian outlets reported Rs 1,999 and Rs 10,900. Meta has not published the paid prices in its India posts, according to reports. The Declaration could not confirm which figures are correct.\n\nMuse first launched in the United States in September. In October Mr Zuckerberg told analysts that more than 10 million people in the US and Canada had set it up, and that the cost of running it had held back a wider roll-out. He has said he wants to bring what he calls \"personal superintelligence\" to billions of people through the apps they already use.\n\n## The WhatsApp question\n\nThe timing has drawn attention. On Monday, rival agents, including one called Instinct, lost access to WhatsApp in India and most other markets, according to reports. Meta's policy, which shuts general-purpose AI assistants built by other companies out of the WhatsApp Business platform, is already under antitrust scrutiny in the European Union and Brazil. Meta has said Muse does not use the WhatsApp Business interface, according to reports.\n\nIn India, the Competition Commission fined Meta Rs 213 crore in November 2024 over WhatsApp's 2021 privacy policy, which it found was an abuse of dominance. It has not said whether it will look at the AI-agent policy.\n\nMeta also faces a separate government deadline in India to make WhatsApp stop working on a phone once its SIM card is removed, a rule meant to curb fraud that Meta has resisted, according to reports.\n\n## Why it matters\n\nIndia has become the main battleground for AI agents. OpenAI and Anthropic are also rolling out agents that act for users, and Indian start-ups and the government-backed IndiaAI Mission are building models in Indian languages. An agent that can pay for things and send messages also raises questions about consent, data protection and liability when it makes a mistake. India's Digital Personal Data Protection rules, which are being phased in, will govern how such services collect and use personal data.\n\n## What happens next\n\n- Android: Meta says the Android version is coming soon.\n- Regulators: rivals shut out of WhatsApp may take complaints to competition authorities, as they have in Europe and Brazil.\n- Pricing: Meta has not yet confirmed the India prices publicly.",
+  "sources": [
+    {
+      "title": "Investing.com (Reuters): Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+      "url": "https://www.investing.com/news/stock-market-news/meta-launches-muse-ai-agent-in-india-days-after-booting-rival-agents-off-whatsapp-5088938"
+    },
+    {
+      "title": "The Next Web: Meta launches Muse agent in India days after barring rivals from WhatsApp",
+      "url": "https://thenextweb.com/news/meta-muse-ai-agent-india-launch-whatsapp"
+    },
+    {
+      "title": "Chip Dispatch: Meta Muse AI agent pricing in India",
+      "url": "https://chipdispatch.com/articles/10-900-a-month-meta-prices-muse-ai-agent-for-500-mn-whatsapp-users"
+    },
+    {
+      "title": "AI World Today: Meta brings its Muse AI agent to India",
+      "url": "https://www.aiworldtoday.net/p/meta-muse-india-whatsapp-price-privacy"
+    },
+    {
+      "title": "Technology.org: Meta launches Muse AI agent in India on WhatsApp",
+      "url": "https://www.technology.org/2026/12/16/meta-muse-ai-agent-india-launch-whatsapp-pricing/"
+    }
+  ]
+}
