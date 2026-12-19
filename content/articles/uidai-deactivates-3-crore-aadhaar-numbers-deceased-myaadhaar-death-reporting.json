@@ -1,0 +1,43 @@
+{
+  "title": "UIDAI has now switched off over 3 crore Aadhaar numbers of dead people",
+  "dek": "The identity authority says it matches death records from registrars, states, banks and ration data, and families can report a death online.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Aadhaar",
+    "Digital policy"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-18T13:25:02Z",
+  "updatedAt": "2026-12-18T13:25:02Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The Unique Identification Authority of India (UIDAI) has deactivated more than 3 crore (30 million) Aadhaar numbers belonging to people who have died, the Ministry of Electronics and Information Technology said on Friday, as it widens a clean-up of the world's largest biometric identity database.\n\nThe figure has more than doubled in about 17 months. UIDAI reported about 1.17 crore deactivations in July 2025, more than 2 crore in November 2025 and more than 2.5 crore in February 2026, when the government told the Lok Sabha that India had about 134 crore live Aadhaar holders.\n\n## How the clean-up works\n\nUIDAI collects records of deaths from several sources and matches them against Aadhaar, the ministry said. They include the Registrar General of India, which runs the civil registration system for births and deaths; state and Union Territory governments; the Public Distribution System that supplies subsidised rations; major banks; and the National Social Assistance Programme, which pays old-age, widow and disability pensions. UIDAI said it would keep working with other bodies to obtain more data.\n\nFamilies can also report a death themselves. On the myAadhaar portal, an authenticated family member can submit the dead person's Aadhaar number, the death registration number and other details, without visiting an Aadhaar centre. The information \"is subject to due validation\", after which UIDAI decides on deactivation, the ministry said. UIDAI urged people to report deaths in their families once they have a death certificate from the registration authority.\n\n## Why it matters\n\nAn Aadhaar number is never reissued to anyone else. But a number that stays active after its holder's death can be misused to draw pensions, rations or other benefits in the dead person's name, or to commit identity fraud. Deactivation \"is an important safeguard\", the ministry said.\n\nAadhaar is used to authenticate payments under many welfare schemes, for bank and mobile phone verification, and for tax filing, so errors in either direction carry costs. A number left active invites fraud; a number wrongly deactivated can cut a living person off from benefits until the record is restored. The ministry's release does not say how many deactivations have been challenged or reversed, or what safeguards apply when a death record is matched to the wrong person.\n\nQuestions remain about how much of the gap has been closed. One analysis published in late 2025, when deactivations passed 2 crore, estimated that about 2.83 crore Aadhaar numbers of dead people were still active, and noted that until recently there was no provision to deactivate a dead person's number at all, according to reports. UIDAI has not published an estimate of how many numbers of dead people remain active.\n\n## Other safeguards\n\nIn its February answer to Parliament, the government listed other measures against misuse, including the option for holders to lock their biometrics, face authentication with a \"liveness\" check to confirm a person is physically present, offline verification through a secure QR code, and a rule that agencies must store Aadhaar numbers in encrypted \"data vaults\".\n\n## What happens next\n\nUIDAI says the exercise is ongoing and that it will add more sources of death data. Families who want to report a death can do so through the \"Reporting of Death of a Family Member\" service on the myAadhaar portal.",
+  "sources": [
+    {
+      "title": "PIB: Ministry of Electronics and IT release, UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals, 18 Dec 2026",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351537",
+      "primary": true
+    },
+    {
+      "title": "UIDAI/PIB: Over 2.5 crore Aadhaar numbers of deceased persons deactivated (Lok Sabha answer), 4 Feb 2026 (PDF)",
+      "url": "https://uidai.gov.in/images/Over_25_Crore_Aadhaar_Numbers_of_Deceased_Persons_Deactivated_to_Prevent_Identity_Fraud.pdf",
+      "primary": true
+    },
+    {
+      "title": "UIDAI: UIDAI deactivates over 2 crore Aadhaar numbers of deceased individuals, Nov 2025 (PDF)",
+      "url": "https://uidai.gov.in/images/UIDAI_deactivates_over_2_Crore_Aadhaar_numbers_of_deceased_individuals.pdf",
+      "primary": true
+    },
+    {
+      "title": "News On AIR: UIDAI deactivates 1.17 crore Aadhaar numbers of deceased, launches online death reporting service",
+      "url": "https://www.newsonair.gov.in/uidai-deactivates-1-17-cr-aadhaar-numbers-of-deceased-launches-online-death-reporting-service"
+    },
+    {
+      "title": "Moneylife: 20mn Aadhaar numbers of dead individuals deactivated by UIDAI, 28.3mn 'ghost' IDs still active",
+      "url": "https://moneylife.in/article/20mn-aadhaar-numbers-of-dead-individuals-deactivated-by-uidai-283mn-ghost-ids-still-active/78957.html"
+    }
+  ],
+  "correction": ""
+}

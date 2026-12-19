@@ -1,0 +1,45 @@
+{
+  "title": "Japan issues week-long 'megaquake' advisory after magnitude 7.4 quake off Hokkaido",
+  "dek": "No tsunami or damage was reported, but the weather agency says the chance of a magnitude 8 quake nearby has risen from 0.1% to 1% for a week. It stresses this is not a prediction.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Earthquakes",
+    "Japan"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-19T07:22:43Z",
+  "updatedAt": "2026-12-19T07:22:43Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Japan has told people in 182 municipalities along its north-eastern Pacific coast to be ready for a possible great earthquake over the coming week, after a strong quake struck off eastern Hokkaido on Friday night. The Japan Meteorological Agency (JMA) stressed that the advisory is not a prediction.\n\nThe quake hit at about 9:54 pm local time on Friday (6:24 pm IST) at the northern end of the Kuril Trench, known in Japan as the Chishima Trench, the undersea fault where the Pacific plate dives beneath northern Japan. The agency first put its magnitude at 7.2 and a depth of 40 km, then revised it to 7.4 at a depth of 52 km, according to reports. The US Geological Survey put it at about 7.1. Reports differ on the figures because the agencies use different measurement methods and the early estimates were preliminary.\n\nShaking reached \"upper 5\" on Japan's seven-level intensity scale in the town of Betsukai and \"lower 5\" in Nemuro, according to reports. There was no tsunami, and no damage or injuries were immediately reported. The Nuclear Regulation Authority said it found no abnormalities at nuclear plants and facilities in Hokkaido and neighbouring Aomori.\n\n## What the advisory means\n\nAt 12:15 am on Saturday (8:45 pm IST on Friday), the JMA issued a \"Hokkaido and Sanriku subsequent earthquake\" advisory covering Hokkaido, Aomori, Iwate, Miyagi, Fukushima, Ibaraki and Chiba prefectures, according to reports. It runs for about a week.\n\nThe system rests on statistics, not on any ability to forecast. Around the world, roughly one in 100 earthquakes of magnitude 7 or more is followed within a week by a far larger quake nearby, according to the agency. The JMA estimates the chance of a magnitude 8 or larger quake in the area within a week has risen from about 0.1% to about 1%, according to reports.\n\nSo the agency asks residents to check emergency water and food, secure furniture and know their evacuation routes, so they can leave quickly if a big quake hits, but not to change their daily routines or evacuate in advance.\n\n## Why this coast\n\nThe trenches off Hokkaido and north-eastern Honshu are among the most active plate boundaries on Earth. A magnitude 9.0 quake on the neighbouring Japan Trench in March 2011 caused the tsunami that killed nearly 20,000 people and set off the Fukushima nuclear disaster. Japanese government studies have warned that a quake of magnitude 9 on the Kuril or Japan trenches could produce tsunamis tens of metres high along this coast.\n\nThe advisory system for this region was set up in December 2022, learning from 2011, when a magnitude 7.3 foreshock two days before the main quake gave no formal warning. This is the third time it has been used, after December 2025 and April 2026, according to reports. Both earlier advisories were lifted after a week without a larger quake.\n\nA separate system covers the Nankai Trough off south-western Japan, where the government issued its first such advisory in August 2024.\n\n## What happens next\n\nThe advisory is due to end after a week if no larger quake occurs, as the two earlier ones did. Aftershocks are common after a quake of this size. Scientists will be studying the rupture to see whether it has added strain to neighbouring parts of the fault.",
+  "sources": [
+    {
+      "title": "Cabinet Office of Japan (Disaster Management): leaflet on the Hokkaido and Sanriku subsequent earthquake advisory (PDF)",
+      "url": "https://www.bousai.go.jp/jishin/nihonkaiko_chishima/pdf/multileaflet-chishima01.pdf",
+      "primary": true
+    },
+    {
+      "title": "Jiji (via Nippon.com): Quake advisory lifted 1 week after major temblor off northeastern Japan (April 2026)",
+      "url": "https://www.nippon.com/en/news/yjj2026042700532/"
+    },
+    {
+      "title": "The Japan Times: Strong Hokkaido quake prompts rare advisory for subsequent temblor",
+      "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/"
+    },
+    {
+      "title": "Jiji Press: Huge quake advisory issued after Hokkaido temblor",
+      "url": "https://jen.jiji.com/japan/society/2026121900374/"
+    },
+    {
+      "title": "ABC News (Australia): 'Megaquake' advisory made in Japan after magnitude-7.2 tremor off Hokkaido",
+      "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620"
+    },
+    {
+      "title": "The Korea Times (AP): Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+      "url": "https://www.koreatimes.co.kr/world/20261219/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido"
+    }
+  ],
+  "correction": ""
+}

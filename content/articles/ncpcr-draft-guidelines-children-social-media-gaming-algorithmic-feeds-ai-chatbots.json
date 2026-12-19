@@ -1,0 +1,53 @@
+{
+  "title": "Child rights body proposes switching off algorithmic feeds for under-18s, not a ban",
+  "dek": "The NCPCR's draft guidelines would also block AI chatbots, livestreams and infinite scroll for 13 to 15-year-olds and require real age checks. Suggestions are open until 20 January.",
+  "section": "Technology",
+  "format": "indepth",
+  "topics": [
+    "Child online safety",
+    "Digital policy",
+    "Social media"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-19T07:22:43Z",
+  "updatedAt": "2026-12-19T07:22:43Z",
+  "lead": true,
+  "breaking": false,
+  "status": "published",
+  "body": "India's child rights commission has proposed that social media and gaming platforms switch off algorithmic feeds, recommendation engines and autoplay for every user under 18, and block AI chatbots and companions for 13 to 15-year-olds. It has stopped short of a ban on children using the platforms. The National Commission for Protection of Child Rights (NCPCR) published its draft guidelines on Friday and is taking public suggestions until 20 January 2027, according to its website.\n\nThe draft, titled \"Draft Guidelines for Responsible, Safe and Age Appropriate Use of Social Media & Gaming Platform by Children\", is the most detailed set of rules any Indian authority has proposed for how children use apps such as Instagram, YouTube, Snapchat and online games. Neither children nor their parents could switch the feeds back on, according to reports on the text. The commission said its safeguards \"will target harm, not children's presence online\", according to reports.\n\n## What the draft proposes\n\nThe draft splits teenagers into two age bands, 13 to 15 and 16 to 17, with stricter rules for the younger group. Until a platform has established which band a user falls in, it must treat the account as belonging to a 13 to 15-year-old, according to reports. That could mean some adults who do not verify their age get the same restrictions.\n\nFor all users under 18, the draft would:\n\n- switch off algorithmic feeds, recommendation engines and autoplay, with no option to turn them back on;\n- make accounts private by default and limit messaging to known contacts;\n- mute notifications from 10 pm to 7 am, and during school hours (8 am to 3 pm, Monday to Saturday, by default);\n- bar tracking, behavioural monitoring and targeted advertising, and ban advertisements for alcohol, tobacco, gambling, online money games, weight-loss products, dating, loans and crypto-assets;\n- forbid platforms from selling children's data or passing it to advertisers or data brokers.\n\nFor 13 to 15-year-olds, AI chatbots and companions, livestreaming, video calls, in-app purchases and infinite scrolling would also be switched off, and like counts would be hidden, according to reports. For 16 and 17-year-olds, AI chatbots would be allowed with guardrails but no romantic or sexual role-play, and purchases would need a parent's approval within a monthly limit the parent sets. Loot boxes, the paid random rewards common in games, could not be offered to anyone under 16.\n\nChildren under 13 could use a platform only with verifiable parental consent, and their accounts would stay under parental control. There would be no daily screen-time cap, but parents could set limits, and platforms would have to show break prompts that children cannot easily dismiss.\n\n## Age checks and deadlines\n\nPlatforms could no longer rely on a user typing in a date of birth. They would have to use more than one signal to estimate age, and a user who declared they were under 18 could not later switch to adult status without further checks, according to reports.\n\nPlatforms would have three months from the final guidelines to put in age checks and parental controls and apply the default settings to new and existing child accounts, and six months to test what their recommendation systems show children. Complaints about intimate or morphed images of a child would have to be acted on within two hours, in line with the amended IT Rules. The draft says platforms should not break encryption to find harmful content, relying instead on user reports, metadata and on-device features.\n\n## How much force it has\n\nThe draft is issued under Section 13 of the Commissions for Protection of Child Rights Act, 2005, which allows the commission to review safeguards for children and recommend measures. That law does not give the NCPCR power to fine companies, and the draft sets out no penalty for those who do not comply, according to reports. Where the guidelines conflict with an existing law, the law will prevail.\n\nStronger legal teeth sit elsewhere. Under the Digital Personal Data Protection Rules, platforms must get verifiable parental consent before processing the data of anyone under 18 from May 2027, and the Act allows penalties of up to Rs 200 crore for breaches involving children's data. The Solicitor General told the Supreme Court in September that the Centre would amend the IT Rules to stop under-18s opening accounts, according to reports; no such amendment has been announced. Any decision to make the commission's rules binding would rest with the Ministry of Electronics and Information Technology, according to reports.\n\n## Background\n\nThe commission has spent most of 2026 preparing the rules. It identified 47 online safety concerns in 10 categories, from age checks and child sexual abuse material to endless short-video scrolling and recommendation algorithms, and held three rounds of consultation with Meta, Google, ShareChat, Snapchat and X, along with two rounds with civil society groups, according to reports. Its final meeting with platforms, which also included Reddit and Roblox, was on 12 November, according to reports.\n\nThe draft is part of a wider global debate. Australia has banned social media for children under 16, Britain is preparing similar limits, and Karnataka has proposed barring users under 16 from such platforms, according to reports. India's commission chose a different route: keep children on the platforms but strip out the features designed to keep them scrolling.\n\n## What they are saying\n\nAparajita Bharti, founding partner at The Quantum Hub, a public policy firm, said the draft \"creates a balance between online access and safety for children\", but that some features were \"overly prescriptive\" and needed another look, according to reports. She said she hoped the industry would engage constructively.\n\nMeta and Google did not immediately respond to requests for comment, according to reports.\n\nReports also pointed to gaps in the text. The draft says it covers messaging, AI and education services, but defines a platform as one that works mainly as a social media or gaming intermediary, so it is unclear whether those other services are included. It also gives two different deadlines for annual compliance reports.\n\n## What happens next\n\n- Suggestions can be sent through the NCPCR website until 20 January 2027.\n- The commission has said it aims to finalise the guidelines early in 2027, according to reports.\n- Platforms would then have three months to bring in age checks, parental controls and child-safe default settings, and six months to test their recommendation systems.\n- Parental consent rules under the data protection law take effect in May 2027.",
+  "sources": [
+    {
+      "title": "NCPCR: Draft Guidelines for Responsible, Safe and Age Appropriate Use of Social Media & Gaming Platform by Children, 18 Dec 2026 (suggestions page, deadline 20 Jan 2027)",
+      "url": "https://ncpcr.gov.in/suggestion",
+      "primary": true
+    },
+    {
+      "title": "ThePrint: NCPCR puts out social media draft rules: no algorithms for under-18s, no video calls for under-16s",
+      "url": "https://theprint.in/tech/ncpcpr-puts-out-social-media-draft-rules-no-algorithms-for-under-18s-no-video-calls-for-under-16s/3130448/"
+    },
+    {
+      "title": "Reuters (via Devdiscourse): India watchdog proposes social media curbs, not ban, for children",
+      "url": "https://www.devdiscourse.com/article/international/4023376-india-watchdog-proposes-social-media-curbs-not-ban-for-children"
+    },
+    {
+      "title": "CNBC-TV18 (via The Reader): NCPCR proposes disabling addictive social media features for children, setting 10 pm-7 am notification curfew",
+      "url": "https://thereader.ai/news/technology/ncpcr-proposes-disabling-addictive-social-media-features-for-children-setting-10-pm-7-am-notification-curfew-6b253bbc27a2652e9753b079"
+    },
+    {
+      "title": "ThePrint: Child safety: NCPCR identifies 47 online safety concerns as it prepares rules for social media, AI",
+      "url": "https://theprint.in/india/child-safety-ncpcr-identifies-47-online-safety-concerns-as-it-prepares-rules-for-social-media-ai/3117263/"
+    },
+    {
+      "title": "Newslocker: Curbs proposed on use of AI chatbots by children, it's up to MeitY to take call",
+      "url": "https://www.newslocker.com/en-in/news/general-india/curbs-proposed-on-use-of-ai-chatbots-by-children-its-up-to-meity-to-take-call/"
+    }
+  ],
+  "correction": "",
+  "image": {
+    "src": "ncpcr-draft-children-social-media-rules.jpg",
+    "alt": "Fact card comparing the NCPCR draft rules by age band. All under-18s: algorithmic feeds, recommendations and autoplay off; private accounts; notifications muted 10 pm to 7 am and in school hours; no targeted ads. Ages 13 to 15: also no AI chatbots or companions, livestreaming, video calls, in-app purchases or infinite scroll. Ages 16 to 17: AI chatbots with guardrails, purchases with parental approval within a monthly limit. Under 13: verifiable parental consent. Suggestions open until 20 January 2027.",
+    "caption": "What the draft would change, by age band.",
+    "credit": "Graphic: The Declaration",
+    "hero": true
+  }
+}
