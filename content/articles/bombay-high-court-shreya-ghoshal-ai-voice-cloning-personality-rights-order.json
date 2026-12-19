@@ -1,0 +1,37 @@
+{
+  "title": "Bombay High Court bars AI platforms from cloning Shreya Ghoshal's voice",
+  "dek": "An interim order says 'a voice is as personal to a singer as her face and body' and orders takedowns, blocked websites and disclosure of uploaders. The case returns on 30 March.",
+  "section": "Culture",
+  "format": "standard",
+  "topics": [
+    "Artificial intelligence",
+    "Music",
+    "Personality rights"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-19T07:22:43Z",
+  "updatedAt": "2026-12-19T07:22:43Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The Bombay High Court has barred AI voice-cloning platforms, online sellers and unidentified websites from using the singer Shreya Ghoshal's voice, name, image or likeness without her permission. The court said that \"a voice is as personal to a singer as her face and body\".\n\nJustice Kamal Khata passed the interim order on 17 December in a suit Ms Ghoshal filed against Starbar Corporation and others, according to reports of the order. The order was passed ex parte, meaning before the other side was heard, and runs until the next hearing on 30 March 2027.\n\n## What the court ordered\n\nThe platforms named in the suit include VoiceStars, run by Starbar Corporation, along with Lalals, ModelsLab, Jammable and Any Voice Lab, according to reports. Several of them let users upload a recording and convert it into the voice of a well-known singer. The court said a tool that lets anyone turn a voice into Ms Ghoshal's without her permission \"prima facie violates her personality rights\", according to reports of the order.\n\nThe order:\n\n- restrains the defendants and unknown entities from using her name, voice, likeness and persona, including through AI voice models, deepfakes, GIFs and merchandise;\n- protects her moral rights under the Copyright Act, which let a performer object to distortion of their work;\n- directs that the specific links cited in the suit be taken down;\n- orders three websites using her name (shreyaghoshal.org, shreyaghoshal.in and a GoDaddy-hosted costume site) to be blocked or suspended;\n- requires social media platforms, e-commerce marketplaces and domain registrars to disclose who uploaded the material within two weeks.\n\nThe court said such content \"reduces an accomplished performer to an object\", and that once it is circulating it \"cannot be effectively recalled or removed from the face of the internet\", according to reports. It held that the misuse violated her rights of publicity and privacy and her right to live with dignity under Article 21 of the Constitution.\n\n## Why it matters\n\nMs Ghoshal, who was born in Murshidabad and grew up partly in Rajasthan, is one of India's most-recorded playback singers, with songs in Hindi, Bengali and many other languages. For a singer, the voice is the livelihood, and AI tools can now produce convincing songs in a famous voice in minutes.\n\nIndian courts have been building a body of protection for performers against such tools, case by case, because no Indian law specifically covers AI voice cloning. The Bombay High Court relied on its own earlier order in a suit by the singer Arijit Singh, which held that a celebrity's protection extends to AI-generated and manipulated media. The Delhi High Court granted a similar order to the actor Anil Kapoor in 2023, and several other actors and singers have since won orders against unauthorised use of their names, faces and voices.\n\nThe orders largely target small platforms and anonymous sellers. They do not settle wider questions such as whether training AI models on a singer's recordings is lawful. That question is being argued separately in the courts.\n\n## What happens next\n\nThe court will take up the case again on 30 March 2027, when the defendants can respond and the court will consider further relief. In the meantime, the platforms must take the material down, and the intermediaries must reveal the identities of the uploaders within two weeks.",
+  "sources": [
+    {
+      "title": "Bar and Bench: 'Voice personal to singers': Bombay High Court restrains AI use of Shreya Ghoshal's voice, image",
+      "url": "https://www.barandbench.com/news/voice-personal-to-singers-bombay-high-court-restrains-ai-use-of-shreya-ghoshals-voice-image"
+    },
+    {
+      "title": "Udayavani: Bombay HC protects Shreya Ghoshal's personality rights; restrains AI platforms from cloning voice",
+      "url": "https://udayavani.com/entertainment/bombay-hc-protects-shreya-ghoshals-personality-rights-restrains-ai-platforms-from-cloning-voice-539285?lang=en"
+    },
+    {
+      "title": "Voice Over Herald: Court orders AI platforms to stop cloning Ghoshal",
+      "url": "https://www.voiceoverherald.com/shreya-ghoshal-ai-voice-clone-bombay-high-court-order/"
+    },
+    {
+      "title": "Gulf News: Delhi High Court blocks AI commercial use of Anil Kapoor's image, voice (2023)",
+      "url": "https://gulfnews.com/entertainment/bollywood/delhi-high-court-blocks-ai-commercial-use-of-bollywood-actor-anil-kapoors-image-voice-1.1695206562978"
+    }
+  ],
+  "correction": ""
+}
