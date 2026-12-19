@@ -1,0 +1,48 @@
+{
+  "title": "Air India flies Delhi to London on Indian-made green jet fuel for the first time",
+  "dek": "The fuel, made by IndianOil from used cooking oil at Panipat, was a 1% blend, ahead of India's target for international flights from 2027.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Sustainable aviation fuel",
+    "Climate change",
+    "Aviation"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-18T13:25:02Z",
+  "updatedAt": "2026-12-18T13:25:02Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "An Air India flight from Delhi to London took off on Friday partly powered by sustainable aviation fuel (SAF) made in India, the first time Indian-produced SAF has been used on an international commercial flight, the Ministry of Civil Aviation said. The fuel was made by Indian Oil Corporation (IndianOil) at its Panipat refinery in Haryana from used cooking oil.\n\nThe Civil Aviation Minister, Kinjarapu Ram Mohan Naidu, and the Petroleum and Natural Gas Minister, Hardeep Singh Puri, launched the flight at Terminal 3 of Indira Gandhi International Airport, where IndianOil's chairman, A.S. Sahney, handed a certificate for the SAF batch to Air India's chief executive, Tewolde Gebremariam, the Petroleum Ministry said. The ministry said the event marked a move \"from demonstration to commercialisation\".\n\n## How the fuel was made\n\nSAF is a renewable substitute for conventional jet fuel (aviation turbine fuel, or ATF) that can be used in existing engines and fuelling systems. The batch for Friday's flight was produced by \"co-processing\": treated used cooking oil was fed into Panipat's existing refinery units together with conventional feedstock. Reports put the share of cooking oil at about 1%, so only a small fraction of the fuel on board was renewable. Mr Naidu referred to \"the historic achievement of 1% SAF blending\".\n\nDepending on the feedstock and production method, SAF can cut lifecycle carbon emissions by up to 80% compared with conventional jet fuel, the government said. That figure covers emissions from growing or collecting the raw material through to burning the fuel, and applies to the renewable portion only.\n\nPanipat became the first Indian refinery to receive ISCC-CORSIA certification for producing SAF, in August 2025, the Petroleum Ministry said; BPCL's Mumbai refinery followed in May 2026. The certification lets airlines count the fuel towards international emissions rules.\n\n## Why now\n\nFrom 1 January 2027 the International Civil Aviation Organization's scheme for offsetting carbon from international flights, known as CORSIA, enters its mandatory phase, and India has set SAF blending targets for international flights of 1% in 2027, 2% in 2028 and 5% in 2030. The European Union requires at least 6% SAF at its airports by 2030 and 70% by 2050, Mr Puri said.\n\nThe Ministry of Civil Aviation said it is finalising a National Framework on Sustainable Aviation Fuel with the Petroleum Ministry, and that a draft will \"shortly\" be published for public consultation. In July Mr Naidu told a stakeholder meeting that the government's \"immediate priority\" was to meet the 1% requirement \"in the most cost-effective manner\" and that the policy must put \"the least possible burden on passengers and airlines\". SAF generally costs more than conventional jet fuel.\n\n## The bigger claims\n\nMr Puri said India had a potential SAF production capacity of 84.76 crore litres a year and more than 750 million tonnes of biomass a year, including nearly 230 million tonnes of surplus crop residue, and that India \"must emerge as a reliable global supplier and exporter of SAF\". Mr Naidu said a mature domestic SAF industry could cut India's crude import bill by about $5 billion to $7 billion a year and create a million green jobs. These are government estimates, not independent projections.\n\nUsing crop residue for fuel could also give farmers an alternative to burning stubble, a major source of winter air pollution in north India, though the Panipat batch was made from waste cooking oil, not crop residue.\n\n## What happens next\n\nThe draft SAF framework is due for public consultation, and India's 1% blending target for international flights takes effect next year. IndianOil has also signed an agreement with Akasa Air to explore SAF supply, according to reports.",
+  "sources": [
+    {
+      "title": "PIB: Ministry of Civil Aviation release on first international commercial flight using indigenously produced SAF, 18 Dec 2026",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351442",
+      "primary": true
+    },
+    {
+      "title": "PIB: Ministry of Petroleum and Natural Gas release on launch of SAF-powered Air India flight, 18 Dec 2026",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351500",
+      "primary": true
+    },
+    {
+      "title": "PIB: Ministry of Civil Aviation release on review of SAF and CORSIA preparedness, 29 Jul 2026",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2291473",
+      "primary": true
+    },
+    {
+      "title": "ANI: Indian Oil refuels Air India's London-bound flight with indigenously produced sustainable aviation fuel",
+      "url": "https://www.aninews.in/news/business/indian-oil-refuels-air-indias-london-bound-flight-with-indigenously-produced-sustainable-aviation-fuel20261218153638/"
+    },
+    {
+      "title": "Gulf News: Air India operates India's first international flight with green fuel",
+      "url": "https://gulfnews.com/business/aviation/air-india-makes-aviation-history-with-first-international-flight-using-indias-own-green-fuel-1.500788454"
+    },
+    {
+      "title": "Open: Can used cooking oil fuel Air India flights?",
+      "url": "https://openthemagazine.com/business/can-the-oil-that-fries-your-samosa-power-an-air-india-flight-to-london"
+    }
+  ],
+  "correction": ""
+}
