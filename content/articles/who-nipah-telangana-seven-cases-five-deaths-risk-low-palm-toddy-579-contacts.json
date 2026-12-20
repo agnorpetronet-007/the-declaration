@@ -1,0 +1,43 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-20T07:22:06Z",
+  "updatedAt": "2026-12-20T07:22:06Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": "",
+  "title": "WHO rates Telangana Nipah outbreak low risk, counting seven cases and five deaths",
+  "dek": "The World Health Organization says the cases were confined to two districts and probably came from locally made palm toddy. It advises against travel or trade restrictions.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Nipah virus",
+    "Telangana",
+    "Public health"
+  ],
+  "body": "The World Health Organization has assessed the public health risk from Telangana's first outbreak of the Nipah virus as low at the national, regional and global levels. In a Disease Outbreak News report published on Saturday, 19 December, it counted seven laboratory-confirmed infections, five of them fatal, all reported from Jagtial and Karimnagar districts between 2 and 16 December, according to reports of the WHO report.\n\nThe WHO said preliminary investigations pointed to a possible common source: palm wine, or toddy, made locally from date palm sap in Jagtial district. Investigations are continuing. About 579 contacts of the patients were under follow-up in hospital or at home, the report said, according to reports. The WHO does not recommend any restrictions on travel or trade with India.\n\n## What the WHO found\n\nAll seven patients were adults aged between 25 and 52, and most had neurological symptoms, the WHO said, according to reports. Five of the seven died, a share in line with the 40 to 75 per cent fatality rate the agency gives for earlier Nipah outbreaks. The first case was confirmed on 2 December. No case has been found outside the two districts, the WHO said.\n\nThe WHO said the national risk was low because the cases were localised in Telangana with no spread to other states. The regional risk for neighbouring countries was low because there had been no cross-border transmission, and the global risk was low because Nipah outbreaks are rare, human-to-human spread is limited and there has been no sustained spread anywhere, according to reports. Nipah can spread between people, mainly in hospitals where infection control is weak, the WHO noted.\n\nThe incubation period is usually 3 to 14 days, though it has occasionally been as long as 45 days, the WHO said. That long tail is why contacts are followed up for weeks after the last confirmed case.\n\n## The response\n\nIndia deployed a national joint outbreak response team after the first case was confirmed and activated the National Public Health Emergency Operations Centre, the WHO said, according to reports. A mobile Biosafety Level-3 laboratory was sent to the area for rapid testing, surveillance for acute encephalitis and severe respiratory infections was stepped up, and monoclonal antibody therapies are under consideration. Community advisories have told people not to drink toddy or raw date palm sap.\n\nA 2019 survey of bats across six southern states found Nipah antibodies in 51 of 255 animals tested, the WHO noted, but none in Telangana; it cautioned that this did not prove the virus was absent there, according to reports.\n\n## Why it matters for Bengal\n\nNipah is carried by fruit bats, which can contaminate date palm sap as it is collected overnight. Before this outbreak, India's human cases had been recorded only in West Bengal and Kerala; West Bengal's outbreaks in Siliguri in 2001 and Nadia in 2007 were linked to the same kind of exposure, and the state reported cases again in January this year. The tapping of date palm sap for khejur gur and fresh juice in Bengal is now under way and runs through the winter, the season of greatest risk. The WHO's advice to avoid raw sap applies there too.\n\n## What happens next\n\nInvestigations into the toddy source are continuing, and contacts remain under follow-up, according to reports. The WHO's count of five deaths is the same as the state's tally on 9 December, and its seven cases match the state's count since 12 December.",
+  "sources": [
+    {
+      "title": "WHO: Nipah virus fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
+      "primary": true
+    },
+    {
+      "title": "WHO: Disease Outbreak News, Nipah virus infection, India (West Bengal), 30 Jan 2026",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON593",
+      "primary": true
+    },
+    {
+      "title": "ThePrint (PTI): WHO reports 7 Nipah cases, 5 deaths in Telangana; assesses public health risk as low",
+      "url": "https://theprint.in/india/who-reports-7-nipah-cases-5-deaths-in-telangana-assesses-public-health-risk-as-low/3131534/"
+    },
+    {
+      "title": "ECDC: Nipah virus disease, India (Telangana), public health event",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00042/2026-12-10"
+    },
+    {
+      "title": "The Logical Indian: Telangana reports 5 Nipah deaths in 3 days, nearly 700 people under quarantine",
+      "url": "https://thelogicalindian.com/telangana-reports-5-nipah-deaths-136728/"
+    }
+  ]
+}
