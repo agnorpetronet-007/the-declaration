@@ -1,0 +1,37 @@
+{
+  "title": "Hackers breach Bank of Maharashtra's OTP system and move Rs 92 crore in four days",
+  "dek": "Pune Police say 1,113 transfers were made from corporate accounts, including a state road scheme's and the BCCI's, to accounts at 57 banks. The bank says operations are unaffected.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Banking",
+    "Cyber crime"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-20T13:22:21Z",
+  "updatedAt": "2026-12-20T13:22:21Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Hackers broke into the one-time password (OTP) system of state-run Bank of Maharashtra and moved about Rs 92.5 crore out of corporate accounts between 14 and 17 December, Pune Police said on Saturday. Most of the money, about Rs 88 crore, came from an account linked to the Maharashtra government's Mukhya Mantri Gram Sadak Yojana, the state's rural roads scheme, and several crore from an account of the Board of Control for Cricket in India (BCCI).\n\nPune Police Commissioner Amitesh Kumar said two major accounts had been defrauded, according to reports. A case has been registered at the city's cyber police station on a complaint from bank officials.\n\n## How the money moved\n\nPolice said the attackers made 1,113 transactions from corporate customers' accounts to beneficiary accounts at 57 banks, totalling about Rs 92.54 crore, according to reports. Investigators believe they tampered with the bank's \"maker-checker\" controls, under which one employee or user initiates a payment and a second approves it, as well as the OTP step that confirms transactions, according to reports. How the attackers got into the bank's systems has not been established.\n\nReports differ on the BCCI figure: a police statement cited about Rs 3.5 crore, while the cricket board put it at Rs 3.92 crore. The BCCI said the bank had reversed the full amount, that it had suffered no loss, and that the attack targeted the bank's systems rather than its own controls, according to reports. It was not clear on Sunday whether the larger sum taken from the road scheme's account had been frozen or recovered.\n\nPune Police have set up a team of about 200 personnel to trace the money, according to reports. Money stolen in large bank frauds is typically split and moved quickly through chains of \"mule\" accounts, so the speed of freezing orders at the 57 receiving banks will largely decide how much is recovered.\n\n## What the bank says\n\nBank of Maharashtra told the stock exchanges on 19 December that its preliminary assessment showed no material impact on its operations or business continuity, that a detailed assessment was under way, and that it was putting remedial measures in place, according to reports. It has not disclosed technical details of the breach.\n\n## Background\n\nOTPs sent by text message are the main second check on online banking transactions in India. Most cyber frauds reported so far have involved tricking customers into sharing their OTPs; a breach of a bank's own OTP and approval systems is rarer and more serious, because it bypasses the customer altogether. The Reserve Bank of India has been encouraging banks to adopt additional forms of authentication beyond text-message OTPs.\n\n## What happens next\n\nPolice are working with cybersecurity experts to identify the attackers and trace the funds. The RBI has not commented publicly. The bank is expected to give the exchanges an update once its assessment is complete.",
+  "sources": [
+    {
+      "title": "Business Standard: BCCI, state scheme accounts hit in Rs 92 cr Bank of Maharashtra cyber fraud",
+      "url": "https://www.business-standard.com/industry/banking/bcci-state-scheme-accounts-hit-in-92-cr-bank-of-maharashtra-cyber-fraud-126121900978_1.html"
+    },
+    {
+      "title": "National Herald: Hackers breach Bank of Maharashtra OTP system, siphon off Rs 92.5 crore",
+      "url": "https://www.nationalheraldindia.com/national/hackers-breach-bank-of-maharashtra-otp-system-siphon-off-rs-925-crore"
+    },
+    {
+      "title": "IBTimes India: Bank of Maharashtra cyber attack: Rs 92.5 crore fraud, BCCI and Maharashtra government accounts hacked",
+      "url": "https://www.ibtimes.co.in/bank-maharashtra-cyber-attack-rs-92-5-crore-fraud-bcci-maharashtra-government-accounts-hacked-909293"
+    },
+    {
+      "title": "The Federal: Cyber scammers dupe Bank of Maharashtra; BCCI, govt account hit",
+      "url": "https://thefederal.com/category/business/cyber-scammers-dupe-bank-of-maharashtra-of-rs-94-cr-bcci-govt-account-hit-266816"
+    }
+  ],
+  "correction": ""
+}
