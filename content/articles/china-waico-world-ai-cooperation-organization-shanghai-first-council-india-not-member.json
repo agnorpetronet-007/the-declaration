@@ -1,0 +1,47 @@
+{
+  "title": "China's world AI body starts work in Shanghai, with India outside it",
+  "dek": "The China-led World Artificial Intelligence Cooperation Organization held its first council meeting and appointed a secretary-general. Pakistan, Russia and most of India's BRICS partners are members; India is not.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Artificial intelligence",
+    "India-China",
+    "Geopolitics"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-20T02:24:03Z",
+  "updatedAt": "2026-12-20T02:24:03Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "correction": "",
+  "body": "The World Artificial Intelligence Cooperation Organization (WAICO), a China-led intergovernmental body for artificial intelligence, began full operations in Shanghai on Saturday with the first plenary meeting of its council, at which China's Foreign Minister Wang Yi urged members to oppose what he called a \"silicon curtain\" in AI.\n\nIndia is not a member. The organisation's founding agreement was signed in Shanghai on 16 July by 29 countries, among them Russia, Brazil, South Africa, Indonesia, Malaysia and Pakistan, according to reports; later signatories have taken the count to 37 or 38, by different counts. India is the only one of the five original BRICS countries that has stayed out, and no G7 country has joined.\n\n## What happened on Saturday\n\nThe council adopted its rules of procedure and the working regulations of the secretariat, which will be based in Shanghai, and appointed Chen Jie as the founding secretary-general for a three-year term, according to reports. China's Ma Zhaoxu was elected the council's first chair. More than 300 representatives of member states and international organisations attended, according to reports. No budget, staffing numbers or detailed work programme for 2027 have been published.\n\nIn his speech, released by China's foreign ministry, Mr Wang called WAICO \"the first intergovernmental organization dedicated to AI\" and a response to \"the call of the Global South and to bridge the AI divide\". He set out four principles for members: solidarity, mutual benefit, \"security and controllability\" and capacity building.\n\nHe also listed six offers from China as host. Beijing will share its experience of AI strategies, laws and regulation; help member states deploy and train \"sovereign large models\", build data sets and develop open-source AI; provide financing and development aid; give members priority for AI training; supply its AI-based weather warning system, MAZU, to members first; and help them deal with AI security risks.\n\nMr Wang said global AI governance was \"fragmented\" and backed a UN-centred system, saying WAICO and the UN's own AI processes should reinforce each other.\n\n## Why it matters for India\n\nThe body gives Beijing an institutional channel to shape AI rules, standards and training across much of the developing world, including in India's neighbourhood: Pakistan is a founding member, and Bangladesh, Nepal and Sri Lanka are the kind of Global South governments Mr Wang's offer of models, finance and training is aimed at. For governments that accept China's help to build \"sovereign\" models on open-source systems, the risk for India is that their AI infrastructure, data practices and security arrangements come to depend on Chinese technology and training.\n\nIndia has pursued a separate path. It hosted the AI Impact Summit in New Delhi in February, runs its own IndiaAI Mission to build domestic models and computing capacity, and signed up in November to the US-led Pax Silica supply-chain declaration on semiconductors and AI. New Delhi has not publicly explained its decision to stay out of WAICO; analysts have linked it to India's push to reduce dependence on foreign AI platforms and to its wider security concerns about Chinese technology, according to reports.\n\nCritics of WAICO have noted that its founding documents set out no enforcement mechanism. Beijing presents it as an open platform and has invited \"more like-minded countries\" to join.\n\n## What happens next\n\nThe council's next meeting is due at the 2027 World Artificial Intelligence Conference in Shanghai, where it is expected to review skills development, technology transfer and access to AI computing, according to reports.",
+  "sources": [
+    {
+      "title": "Ministry of Foreign Affairs of China: Wang Yi, 'Working Relentlessly for Our Shared Cause', remarks at the WAICO Council plenary, 19 Dec 2026",
+      "url": "https://www.fmprc.gov.cn/mfa_eng/wjbzhd/202612/t20261219_12082985.html",
+      "primary": true
+    },
+    {
+      "title": "Ministry of Foreign Affairs of China: Spokesperson Guo Jiakun's regular press conference, 18 Dec 2026",
+      "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261218_12082567.html",
+      "primary": true
+    },
+    {
+      "title": "N Globe News: World AI Cooperation Organization holds first council plenary in Shanghai, adopts rules and appoints first secretary-general",
+      "url": "https://nglobenews.com/en/article/china-waico-shanghai-first-council-plenary-secretary-general-2026-12-19"
+    },
+    {
+      "title": "WION: China launches 'World AI Body' with Pakistan and Russia in, India out",
+      "url": "https://www.wionews.com/world/xi-jinping-s-new-ai-bloc-china-launches-world-ai-body-with-pakistan-and-russia-in-india-out-1784480997641"
+    },
+    {
+      "title": "Convergence: WAICO: why India stayed out of China's new global AI governance body",
+      "url": "https://www.convergence-now.com/artificial-intelligence/waico-why-india-stayed-out-of-chinas-new-global-ai-governance-body/"
+    },
+    {
+      "title": "The Diplomat: China's World AI Cooperation Organization agenda",
+      "url": "https://thediplomat.com/2026/08/chinas-world-ai-cooperation-organization-agenda/"
+    }
+  ]
+}
