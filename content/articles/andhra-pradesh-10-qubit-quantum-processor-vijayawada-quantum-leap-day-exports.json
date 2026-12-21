@@ -1,0 +1,46 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-21T13:22:45Z",
+  "updatedAt": "2026-12-21T13:22:45Z",
+  "status": "published",
+  "correction": "",
+  "lead": false,
+  "breaking": false,
+  "title": "Andhra Pradesh presents a 10-qubit quantum processor it calls India's first homegrown chip",
+  "dek": "Chief Minister N. Chandrababu Naidu received the packaged superconducting chip at Vijayawada, where the state also flagged off its first quantum-hardware exports. No performance figures have been published.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Quantum technology",
+    "Andhra Pradesh"
+  ],
+  "body": "Andhra Pradesh on Monday presented a packaged 10-qubit superconducting quantum processor that the state government describes as India's first indigenously designed quantum chip. Chief Minister N. Chandrababu Naidu received the processor at Quantum Leap Day, an event in Vijayawada organised by Amaravati Quantum Valley, the state's quantum technology hub, under the slogan \"Built in Amaravati. Made for the World.\"\n\nThe chip was developed by the start-up Srsti Quantum with the SRM Institute of Science and Technology, according to reports; some reports spell the company's name Srishti. The state has not published performance figures for the processor, such as how long its qubits hold their state or how accurately its operations run, which are the usual measures of a quantum chip's quality. One report described it as an early-stage achievement rather than a practical replacement for conventional computers.\n\n## What was announced\n\nAlongside the chip, the organisers showed a homegrown quantum control system and specialised power systems, components that India has mostly imported, according to reports. Mr Naidu flagged off export orders for quantum hardware made in Amaravati and bound for the United States and Europe, including cryogenic systems and specialised cryogenic wiring, which carries signals inside quantum computers that run at temperatures close to absolute zero. One report said the buyers were academic institutions.\n\nThe programme also listed:\n- Bharat Quantum OS, an open-source effort to build an operating system for quantum computers\n- an open quantum foundry meant to let Indian start-ups and researchers fabricate chips in the country\n- a quantum cybersecurity centre to be set up by C-DAC and a public sector bank, and a quantum-safe digital signature on a sample loan document\n- a secure quantum communications test bed by SRM and C-DOT, the government's telecom research centre\n- 13 memorandums of understanding with technology companies, chip-design firms, start-ups and IIT- and IIIT-linked innovation hubs\n- live runs of two quantum algorithms on IBM systems\n\nNara Lokesh, the state's IT and Human Resources Development minister, was listed to give the keynote address and Mr Naidu to lead the closing session. Most details of the day's programme come from announcements made before the event; a report published after it confirmed that the processor was presented and that Bharat Quantum OS was launched.\n\n## Is it really the first?\n\nThe claim needs care. At the launch of 23 quantum teaching laboratories on 5 December, Union Science and Technology Minister Jitendra Singh listed a 64-qubit superconducting quantum chip among the results of the National Quantum Mission, according to the ministry's release. In April 2025 QpiAI, a Bengaluru start-up selected under the mission, launched QpiAI-Indus, a 25-qubit machine it described as India's first full-stack quantum computer. The Andhra Pradesh government has not explained how its chip differs from these, for example whether its claim rests on design, fabrication or packaging being done entirely in India.\n\n## Background\n\nThe National Quantum Mission was launched in 2023 to build Indian capability in quantum computing, communication, sensing and materials. Andhra Pradesh has set out to make Amaravati a hub for the industry: in April it opened two quantum computing test beds near Vijayawada, and an IBM Quantum System Two installation, built with TCS, is planned for the Amaravati quantum park. For comparison, the leading superconducting processors made by IBM and Google have more than 100 qubits.\n\n## What happens next\n\nThe state says the open foundry and the research hubs announced on Monday will follow. Independent assessment of the chip will depend on its developers publishing technical data.",
+  "sources": [
+    {
+      "title": "PIB: Ministry of Science and Technology release on launch of 23 more undergraduate quantum teaching laboratories, 5 Dec 2026 (via DD India)",
+      "url": "https://ddindia.co.in/2026/12/jitendra-singh-launches-23-more-undergraduate-quantum-labs-taking-total-to-46-across-india/",
+      "primary": true
+    },
+    {
+      "title": "Department of Science and Technology: Startup selected under NQM launches one of India's most powerful quantum computers",
+      "url": "https://dst.gov.in/startup-selected-under-nqm-launches-one-indias-most-powerful-quantum-computers",
+      "primary": true
+    },
+    {
+      "title": "Business Today: India's first homegrown quantum chip debuts in Andhra today, why it's a big deal",
+      "url": "https://www.businesstoday.in/india/story/indias-first-homegrown-quantum-chip-debuts-in-andhra-today-why-its-a-big-deal-574595-2026-12-21"
+    },
+    {
+      "title": "The Quantum Insider: India to unveil its first domestically designed quantum chip in Amaravati",
+      "url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/"
+    },
+    {
+      "title": "Particle: Andhra Pradesh unveils India's first homegrown 10-qubit quantum processor",
+      "url": "https://particle.news/story/andhra-pradesh-unveils-indias-first-homegrown-10qubit-quantum-processor"
+    },
+    {
+      "title": "Deccan Chronicle: Naidu to unveil India's homegrown quantum chip in Amaravati",
+      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-to-attend-quantum-leap-day-conference-in-vijayawada-on-dec-21-2015767"
+    }
+  ]
+}
