@@ -1,0 +1,43 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-21T07:23:43Z",
+  "updatedAt": "2026-12-21T07:23:43Z",
+  "status": "published",
+  "correction": "",
+  "lead": false,
+  "breaking": false,
+  "title": "GST bills before Parliament would end tax officers' arrest powers and lift prosecution bar to Rs 5 crore",
+  "dek": "Three bills listed for the Lok Sabha on Monday turn the GST Council's October process reforms into law: no arrests, fewer notices, smaller penalties, faster refunds and easier registration for small online sellers.",
+  "section": "Business",
+  "format": "standard",
+  "topics": [
+    "GST",
+    "Parliament",
+    "Taxation"
+  ],
+  "body": "The three GST amendment bills that Finance Minister Nirmala Sitharaman has listed for introduction in the Lok Sabha would remove GST officers' power to arrest taxpayers, raise the threshold for criminal prosecution from Rs 1 crore to Rs 5 crore of tax, and stop tax notices from being sent over small sums, putting into law the process reforms the GST Council recommended at its 57th meeting on 8 October.\n\nThe Central Goods and Services Tax (Amendment) Bill, the Integrated Goods and Services Tax (Amendment) Bill and the Union Territory Goods and Services Tax (Amendment) Bill, all of 2026, were on Monday's list of business, the first day of Parliament's winter session. The Lok Sabha was adjourned until 2 pm amid Opposition protests before they were reported as taken up. The bills do not change GST rates; the Council left the rate slabs untouched in October.\n\n## What changes for taxpayers\n\nAccording to the GST Council's recommendations, released by the Finance Ministry after the meeting chaired by Ms Sitharaman, the changes include:\n\n- Arrest: the power of arrest under the CGST Act would be withdrawn, and the prosecution threshold raised from Rs 1 crore to Rs 5 crore.\n- Notices: no show-cause notice where the tax involved is below Rs 10,000.\n- Penalties: the maximum general penalty would be cut from Rs 25,000 to Rs 10,000, and late fees for delayed returns waived for taxpayers with turnover up to Rs 5 crore.\n- Input tax credit: restrictions on claiming credit for items such as outdoor catering, health and life insurance and free samples would be eased, and taxpayers could object to credit blocked by officers under Rule 86A.\n- Refunds: refunds would increasingly be processed by the system, in phases, beginning with automatic sanction of excess balances in the electronic cash ledger. Tax practitioners' summaries of the decisions say 90 per cent of export and inverted-duty refunds would be paid provisionally.\n- Online sellers: small sellers on e-commerce platforms could register in a state using the platform operator's warehouse as their principal place of business, without a physical office there.\n- Exports of services: the \"same person\" condition for services exported through foreign offices would go.\n\nSome changes, such as a new mechanism to amend returns, are slated to start from the April 2027 return period, according to the recommendations. Several of the changes need amendments to the GST laws passed by Parliament; states must make matching changes to their own GST laws.\n\n## Why it matters\n\nBusinesses have long complained that GST enforcement relies too heavily on arrests, blocked credit and notices over small amounts, which tie up working capital, especially for small firms and exporters. Decriminalising lower-value offences has been part of the government's wider \"ease of doing business\" push; the Corporate Laws (Amendment) Bill on the same list does similar work for company law.\n\nGST revenues have been strong: gross collections in November rose 27 per cent from a year earlier to Rs 2.16 lakh crore, with refunds doubling, according to official data published at the start of the month.\n\n## What happens next\n\nThe government wants the bills passed before the session ends on 30 December, though the Opposition has said seven sittings are too few for proper scrutiny. Once passed, the provisions take effect on dates the government notifies; the Council said in October that many process changes would be rolled out through rules and circulars as well as the law.",
+  "sources": [
+    {
+      "title": "PIB: Recommendations of the 57th Meeting of the GST Council (8 October 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934&lang=1&reg=48",
+      "primary": true
+    },
+    {
+      "title": "PIB: Next-Gen GST process reforms towards simpler, faster and more predictable (PDF)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10142_20261009_21430401.pdf",
+      "primary": true
+    },
+    {
+      "title": "Outlook India: Parliament winter session 2026, six new bills, anti-doping and GST amendments",
+      "url": "https://www.outlookindia.com/national/parliament-winter-session-2026-six-new-bills-anti-doping-and-gst-amendments"
+    },
+    {
+      "title": "ANI: Three GST reform bills to be introduced in Lok Sabha on Monday",
+      "url": "https://www.aninews.in/news/business/three-gst-reform-bills-to-be-introduced-in-lok-sabha-on-monday20261220112700/"
+    },
+    {
+      "title": "TaxGuru: 57th GST Council meeting, key reforms to registration, ITC, refunds and enforcement",
+      "url": "https://taxguru.in/goods-and-service-tax/57th-gst-council-meeting-key-reforms-registration-itc-refunds-enforcement.html"
+    }
+  ]
+}
