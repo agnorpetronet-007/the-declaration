@@ -1,0 +1,39 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-22T02:23:15Z",
+  "updatedAt": "2026-12-22T02:23:15Z",
+  "status": "published",
+  "correction": "",
+  "lead": false,
+  "breaking": false,
+  "title": "ISRO tests the floats that will turn a Gaganyaan capsule upright at sea",
+  "dek": "Three 400-litre floats inflated together within the required time in a ground test on 18 December, ISRO says. It is the second Gaganyaan safety test in a week.",
+  "section": "Science",
+  "format": "brief",
+  "topics": [
+    "Gaganyaan",
+    "ISRO",
+    "Space"
+  ],
+  "body": "ISRO has tested the system meant to keep the Gaganyaan crew capsule upright after it lands in the sea, the second safety test for India's human spaceflight programme in a week.\n\nIn the test, on 18 December at the Liquid Propulsion Systems Centre in Thiruvananthapuram, three floats of 400 litres each were inflated at the same time on an instrumented mock-up of the crew module, ISRO said in a release. They followed the sequence planned for flight and filled within the required time.\n\nA capsule can tip over or settle upside down in the water after splashdown, which is dangerous for the crew and makes recovery harder. ISRO's Crew Module Uprighting System uses bottles of high-pressure gas, valves, and two sets of floats, so that one can do the job if the other fails. It is designed to float a crew module of up to six tonnes.\n\nThis was a ground test, not a trial at sea. It came three days after ISRO dropped a 5.25-tonne test platform from an aircraft at Sheopur in Madhya Pradesh to try out main parachutes that open in two stages.\n\nThe system will be used on G1, the first uncrewed Gaganyaan flight, ISRO said. The agency has not announced a launch date. Its chairman said in November that the mission was not delayed, but recent reports say it is unlikely before February 2027.",
+  "sources": [
+    {
+      "title": "ISRO: Successful development of Crew Module Up-righting System (CMUS) for Gaganyaan G1 mission",
+      "url": "https://www.isro.gov.in/Successful_Development_of_CMUS_Gaganyaan_G1_mission.html",
+      "primary": true
+    },
+    {
+      "title": "ISRO: ISRO conducted validation of new design of main parachute for Gaganyaan mission, 15 Dec 2026",
+      "url": "https://www.isro.gov.in/new_design_Parachute_for_Gaganyaan_Mission.html",
+      "primary": true
+    },
+    {
+      "title": "DT Next: ISRO completes two key Gaganyaan safety tests in a week ahead of 2027 uncrewed mission",
+      "url": "https://www.dtnext.in/news/tamilnadu/isro-completes-two-key-gaganyaan-safety-tests-in-a-week-ahead-of-2027-uncrewed-mission"
+    },
+    {
+      "title": "Starlust: ISRO tests critical capsule safety system ahead of Gaganyaan's first uncrewed launch",
+      "url": "https://starlust.org/isro-tests-critical-capsule-safety-system-ahead-of-gaganyaans-first-uncrewed-launch/"
+    }
+  ]
+}

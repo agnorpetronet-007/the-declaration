@@ -1,0 +1,50 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-22T02:23:15Z",
+  "updatedAt": "2026-12-22T02:23:15Z",
+  "status": "published",
+  "correction": "",
+  "lead": false,
+  "breaking": false,
+  "title": "US Congress clears AI chip curbs on China 331-0; checks would reach chips sold to India",
+  "dek": "The bill bars the most advanced AI chips from China, tightens rules on chipmaking machines and orders checks on where exported chips end up. Donald Trump has not said whether he will sign it.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Export controls",
+    "Semiconductors",
+    "US-China relations"
+  ],
+  "body": "The US House of Representatives on Monday passed a sweeping package of controls on exports of advanced chips to China, by 331 votes to none. The Export Controls Modernization Act had cleared the Senate unanimously a day earlier and now goes to President Donald Trump, who has not said whether he will sign it.\n\nIndia is not a target. But the bill also orders checks on where advanced American AI chips go after they are sold abroad, which would cover chips bought by data centres in India and other countries outside China.\n\n## What the bill does\n\nThe act, numbered S. 6088, combines three earlier proposals, according to the House Select Committee on China.\n\n- The AI Overwatch Act writes licensing rules for AI chips into law. Licences for the most powerful chips, a class that includes Nvidia's Blackwell, would be refused to companies in China and other \"countries of concern\". For less advanced chips, the Commerce Department would have to give Congress 15 days' notice before approving a sale, according to reports.\n- The Chip Security Act requires safeguards to detect whether exported chips have been illegally diverted. These could include software-based location checks, inspections and audits. The bill rules out \"kill switches\" that could disable a chip, according to reports.\n- The MATCH Act aims to bring allies' controls on chipmaking machines into line with American ones. Washington could apply its own rules to an ally's equipment if the ally does not act within 150 days, according to reports.\n\nThe bill also covers renting: companies in countries of concern would need a licence to use advanced US chips remotely through cloud services. Fines for violations would rise, and the government would have to post at least 30 export control officers abroad.\n\n## Why now\n\nUS lawmakers have spent weeks asking how advanced Nvidia chips allegedly reached China despite existing restrictions. Megaspeed, a Singapore-based company that bought billions of dollars' worth of the chips, was blacklisted by the Commerce Department last month over concerns that it had diverted them. Nvidia's chief executive, Jensen Huang, told Congress this month that he had not believed the company was diverting chips to China, and said Nvidia was still investigating.\n\nJohn Moolenaar, the Republican who chairs the House committee on China, said the act \"cracks down on chip smuggling efforts\". It passed on the last day the House was due to sit before a new Congress is sworn in on 3 January.\n\n## How others have responded\n\nChina's foreign ministry spokesman, Guo Jiakun, said on Monday that Beijing would take \"resolute measures\" and accused Washington of overstretching the idea of national security, according to reports. Beijing has not said what those measures would be. It has previously answered chip controls by restricting exports of critical minerals, including gallium and germanium.\n\nThe European Union said it \"regrets\" the approval of the MATCH Act and called rules that reach beyond US borders inappropriate between close partners, according to reports. The Dutch company ASML, which makes the most advanced chipmaking machines, could lose about 10 per cent of its revenue, analysts at JPMorgan Chase estimated in November.\n\n## What it means for India\n\nIndia buys the advanced processors used in its AI data centres from US companies, and the two governments said in a joint statement on 6 February that they would significantly increase trade in such chips and data-centre equipment. India is not among the countries of concern, so the new licensing rules are not aimed at Indian buyers. They could, however, face new checks and record-keeping once the Commerce Department writes its rules, which it would have a year to do.\n\nThere are risks from Beijing's side too. India depends on China for rare earths and many electronic components, so any retaliation through export curbs could reach Indian factories even though the dispute is not theirs. India's planned chip plants will also need equipment from the same Dutch, Japanese and American suppliers that the act covers.\n\n## What happens next\n\nMr Trump can sign the bill or veto it. Both chambers passed it with more than the two-thirds majority needed to override a veto. A trade truce between the United States and China is due to expire on 10 January, and an extension has not been agreed, according to reports.",
+  "sources": [
+    {
+      "title": "US House Select Committee on China: House passes export control legislation, S. 6088, 21 Dec 2026",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+      "primary": true
+    },
+    {
+      "title": "ABC News: House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+      "title": "NBC News: House passes AI chip export restrictions, sending bill to Trump's desk",
+      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+    },
+    {
+      "title": "BBC: US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+    },
+    {
+      "title": "Al Jazeera: US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+    },
+    {
+      "title": "Global Semiconductor News (GSM): House passes AI chip export control bill 331-0",
+      "url": "https://gsmglobalnews.com/article/d20261221-chipexporthouse1.html"
+    },
+    {
+      "title": "indica News: U.S. moves to tighten AI chip exports to China, India implications in focus",
+      "url": "https://indicanews.com/u-s-moves-to-tighten-ai-chip-exports-to-china-india-implications-in-focus/"
+    }
+  ]
+}
