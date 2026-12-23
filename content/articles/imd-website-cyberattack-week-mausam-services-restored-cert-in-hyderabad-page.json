@@ -1,0 +1,40 @@
+{
+ "section": "Technology",
+ "format": "standard",
+ "title": "Weather office says most services are back after a week of cyberattacks on its website",
+ "dek": "IMD says no data was lost. Satellite, radar and forecast-model pages have been restored, but some features may still be missing in the middle of the fog season.",
+ "topics": [
+  "Cybersecurity",
+  "IMD"
+ ],
+ "body": "The India Meteorological Department (IMD) says most services on its website have been restored after cyberattacks that disrupted it for about a week. The department said the incident had been contained, that no data was lost and that it had reported the attack to CERT-In, the government's cybersecurity agency.\n\n\"Today (Tuesday), most of the services have been restored,\" it said in a statement. Satellite images, radar and the output of its forecasting models were available again, it added. A notice on the site warned that some features might not work until restoration was complete.\n\n## What happened\n\nIMD's Director General, Mrutyunjay Mohapatra, said on Tuesday that the website had been under attack for a week, and that one of the attacks came on Monday. The department asked the National Informatics Centre, which runs much of the government's web infrastructure, for a fix, and took the site into maintenance while it worked.\n\nVisitors had noticed something wrong earlier. The site went offline on Saturday, 19 December, with Thai characters on its home page, according to reports. On Monday, the page of IMD's Hyderabad centre was sending visitors to an online slot-machine site, mostly in Thai, with buttons to register and log in.\n\nAccounts of that episode differ. Officials were quoted as calling it \"a technical glitch, not a hack\". The department's later statement described the wider incident as a cyberattack. IMD has not said who was behind it, how they got in, or whether the Hyderabad page and the main site were hit by the same people.\n\nBecause regional sites share a central server, the disruption was also felt in Tamil Nadu, Puducherry, Kerala and Andhra Pradesh, according to one report. The latest press release on the site as of Tuesday was dated 18 December, the same report said.\n\n## Why it matters\n\nIMD's website is where airlines, farmers, fishermen, state disaster teams and the public look for official forecasts and warnings. The attack came in the fog season: on Tuesday the department warned of very dense fog, with visibility below 100 metres, in parts of Haryana, Punjab and Uttar Pradesh.\n\nWarnings did not stop. IMD continued to post forecasts on X and YouTube while the site was down, according to reports. No report found by Wednesday said that a warning had been missed because of the attack.\n\nAn attack that sends visitors to a gambling page is a familiar type. Attackers often look for weakly protected government sites because search engines trust them, and use them to push traffic to betting and shopping pages. Whether that was the aim here has not been established.\n\n## A run of incidents\n\nThe case follows several others reported in India this month:\n\n- Bank of Maharashtra: Rs 92.54 crore was allegedly siphoned from institutional accounts.\n- Bank of India: the bank flagged attempts at unauthorised access to its mobile app.\n- Renuka Sugars: the company was hit by ransomware.\n- Welspun: the company reported a cybersecurity incident.\n\nThere is no suggestion in the reports that these are linked to the attack on IMD. Last month CERT-In and the Indian Cyber Crime Coordination Centre warned banks and payment companies that attacks using artificial intelligence could target payment systems.\n\nIMD has been a target before. In June 2025, the X account of its regional forecasting centre in New Delhi was taken over.\n\n## What readers can do\n\n- Check IMD's official accounts on X and YouTube if a page on the website does not load.\n- Do not enter a phone number, password or payment details on any weather page. IMD forecasts are free to read.\n- Leave at once if a government address opens a gaming or shopping page, and do not press its buttons.\n\n## What happens next\n\nIMD has yet to say when every feature will be back or whether it will publish the findings of the inquiry.",
+ "sources": [
+  {
+   "title": "ThePrint (PTI): IMD website facing cyberattacks since past week",
+   "url": "https://theprint.in/india/imd-website-facing-cyberattacks-since-past-week/3133553/"
+  },
+  {
+   "title": "The Pioneer: IMD site faces cyberattack, maintenance underway",
+   "url": "https://dailypioneer.com/page1/imd-site-faces-cyberattack-maintenance-underway"
+  },
+  {
+   "title": "WION: Cyberattack disrupts IMD website for nearly a week, officials confirm no data breach",
+   "url": "https://www.wionews.com/india-news/cyberattack-disrupts-imd-website-for-nearly-a-week-officials-confirm-no-data-breach-1797933828866"
+  },
+  {
+   "title": "The Siasat Daily: IMD Hyderabad website hacked? Page redirects to online slots site",
+   "url": "https://www.siasat.com/imd-hyderabad-website-hacked-page-redirects-to-online-slots-site-3605147/"
+  },
+  {
+   "title": "Goodreturns: IMD website hit by cyber attack, malfunctioning for over a week",
+   "url": "https://www.goodreturns.in/news/imd-website-hit-by-cyber-attack-malfunctioning-for-over-week-can-you-check-weather-forecast-update-1555759.html"
+  }
+ ],
+ "author": "Declaration Desk",
+ "status": "published",
+ "correction": "",
+ "breaking": false,
+ "lead": false,
+ "publishedAt": "2026-12-23T07:24:16Z",
+ "updatedAt": "2026-12-23T07:24:16Z"
+}
