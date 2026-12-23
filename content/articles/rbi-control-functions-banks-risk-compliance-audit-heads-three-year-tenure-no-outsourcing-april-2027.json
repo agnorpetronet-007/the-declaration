@@ -1,0 +1,33 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-23T02:23:05Z",
+  "updatedAt": "2026-12-23T02:23:05Z",
+  "status": "published",
+  "correction": "",
+  "breaking": false,
+  "lead": false,
+  "title": "RBI rules give banks' risk and audit chiefs three-year terms and meetings without the CEO",
+  "dek": "From April, banks cannot outsource risk management, compliance or internal audit, or link the pay of staff in those teams to profits.",
+  "section": "Business",
+  "format": "standard",
+  "topics": [
+    "RBI",
+    "Banking"
+  ],
+  "body": "The Reserve Bank of India has issued final rules to protect the people inside banks whose job is to say no. From 1 April 2027, every commercial bank must have separate risk management, compliance and internal audit teams, led by senior officers with fixed terms and direct access to the board.\n\nThe directions, issued on Tuesday, bar banks from outsourcing these three \"control functions\" and from linking the pay of anyone in them to the bank's financial performance. Similar rules were issued for small finance banks, payments banks, co-operative banks, regional rural banks and non-banking finance companies.\n\n## What the rules say\n\nThe three officers are the chief risk officer, the chief compliance officer and the head of internal audit. Under the RBI's directions for commercial banks:\n\n- **Term:** They will ordinarily serve at least three years. Removing or transferring them sooner needs the board's approval.\n- **Rank:** They can be no more than two levels below the managing director and chief executive.\n- **Access:** They must meet the board or its committee at least once a quarter without senior management, including the chief executive, in the room.\n- **Appraisal:** The board or its committee, not the chief executive, reviews their performance.\n- **Records:** Their teams must have \"full and unconditional access\" to the bank's records.\n\nThe RBI also gets a say. A bank must give it at least five working days' notice before appointing any of the three or changing their term. Banks classed as systemically important, whose failure would threaten the wider system, need its prior approval.\n\n## The risk officer and big loans\n\nOne provision deals with how large loans are approved. The chief risk officer must be kept separate from the process and can act only as an adviser. If the officer sits on a loan committee, he or she will have no vote.\n\nThe advice must still be recorded. If a bank takes on a risk against it, without adequate safeguards, the decision passes to the next higher authority, and all such cases must be reported to the board or its risk committee. That creates a written trail for auditors and the RBI to follow if a loan later goes bad.\n\n## Why it matters\n\nThese teams check the decisions of the people who run the bank. If they answer to the same executives, or earn more when the bank lends more, they have less reason to raise concerns.\n\nFor customers, nothing changes directly: the rules do not affect deposit rates, loan terms or charges. They do make the compliance chief responsible for making sure that the bank follows its rules on treating customers fairly.\n\nBanks may still hire outside experts for particular tasks, as long as their own staff remain accountable. The RBI said using staff from another company in the same group would count as outsourcing. It made an exception for foreign banks that operate through branches in India, which may draw on experts from their group. Foreign banks with Indian branch assets below Rs 5,000 crore are exempt from the detailed requirements but are expected to set up the three functions.\n\n## Background\n\nThe rules were previously spread across several sets of directions. The RBI published drafts in June and invited comments before settling the final version.\n\nThe changes are part of a wider tightening of bank governance. Controls at public sector lenders have been under scrutiny this month, after hackers got into the one-time-password system of Bank of Maharashtra and moved about Rs 92 crore, according to police.\n\n## What happens next\n\nCommercial banks and non-banking finance companies have until 1 April 2027. All-India financial institutions, a group of large development lenders, have until 1 July 2027 after asking for more time, according to reports. Asset reconstruction companies also have until 1 July.\n\nMany banks already have officers with these titles. They now have a little over three months to check reporting lines, pay and terms against the new rules, and to get board approval for a policy on each function.",
+  "sources": [
+    {
+      "title": "Reserve Bank of India: Commercial Banks - Governance, Second Amendment Directions, 2026 (22 December 2026)",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13795&Mode=0",
+      "primary": true
+    },
+    {
+      "title": "ThePrint (PTI): RBI directs banks not to outsource risk management, compliance and internal audit functions",
+      "url": "https://theprint.in/economy/rbi-directs-banks-not-to-outsource-risk-management-compliance-and-internal-audit-functions/3133670/"
+    },
+    {
+      "title": "The Indian Wire: RBI final control norms, 3-year tenure for risk, audit heads",
+      "url": "https://www.theindianwire.com/business/rbi-final-control-function-norms-banks-nbfcs-april-2027-357145/"
+    }
+  ]
+}
