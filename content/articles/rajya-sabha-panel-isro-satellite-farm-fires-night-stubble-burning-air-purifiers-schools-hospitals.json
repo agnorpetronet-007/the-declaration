@@ -1,0 +1,33 @@
+{
+  "title": "MPs ask ISRO for a satellite that can spot farm fires at night",
+  "dek": "A Rajya Sabha committee says stubble burning is escaping the satellites that count it. It also wants air purifiers in schools and hospitals in the capital region.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Stubble burning",
+    "Air quality",
+    "ISRO"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-24T02:24:04Z",
+  "updatedAt": "2026-12-24T02:24:04Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "A parliamentary committee has asked the Indian Space Research Organisation (ISRO) to build a high-resolution satellite that can watch for farm fires round the clock, including at night. The Rajya Sabha's Standing Committee on Science, Technology and Environment made the recommendation in a report released on Wednesday.\n\nThe 41-member committee was responding to reports that farmers are lighting small, scattered fires, or burning after dark, to avoid being seen from space. If they are, the falling fire counts that governments cite each winter may say more about when fields are burned than how many.\n\n## The blind spot\n\nIndia's count of stubble fires relies mainly on sensors aboard satellites that circle the Earth from pole to pole. Each passes over Punjab and Haryana at fixed hours, mostly between 10.30 am and 1.30 pm. A field lit at 5 pm and burned out by nightfall may never be recorded.\n\nThe evidence that this is happening has been building:\n\n- **Timing:** the Delhi think tank iFOREST used images taken every 15 minutes by a European weather satellite. It found that more than 90 per cent of large farm fires in Punjab in 2024 and 2025 took place after 3 pm, compared with 3 per cent in 2021.\n- **Area burned:** the official fire count in Punjab and Haryana has dropped by more than 90 per cent since 2021. But Punjab's burned area fell far less, from 31,447 sq km in 2022 to about 20,000 sq km in 2025, iFOREST said.\n- **This season:** NASA said last week that its Aqua satellite, whose orbit has drifted later into the afternoon, had picked up far more fires in Punjab than a midday satellite did, though the two sensors cannot be compared directly. An independent study cited in reports estimates that half to two-thirds of Punjab's paddy area may have been burned this year.\n\n## What the committee wants\n\nSatellites that stay above one spot can watch all day, but from about 36,000 km up they see only the larger fires. Those in low orbits see finer detail, but only for a few minutes at a time. The committee is asking for both: fine detail and constant watch. The reports of its recommendations do not say how ISRO should do this, what it would cost or how long it would take.\n\nThe committee also proposed an application that would match fires seen from space with digital land records and send alerts to officials in real time. On the ground, it said the \"Parali Protection Force\", the teams that patrol for stubble burning, should draw on local informants.\n\nBetter detection raises a question of fairness as well. Farmers have said for years that they burn because there are only a few weeks between the rice harvest and wheat sowing, and because machines that clear stubble are expensive. A satellite can show where a fire is. It cannot give a farmer another way to clear the field.\n\n## Beyond the fires\n\nThe committee said the government had \"failed to adequately\" protect people in the Delhi region from dirty air. Its other recommendations include:\n\n- air purifiers in public schools, especially primary classes, and in hospital wards for newborns, mothers, older patients and those in intensive care\n- tamper-proof emission monitors at all thermal power plants and industries, with live data open to the public\n- a review of vehicle emission standards that takes account of petrol with more ethanol, which can raise some pollutants while lowering others\n\nThe government had pointed to its work on cutting pollution at the source and to the staged emergency curbs used on bad air days. The committee said this did not meet the immediate need to protect vulnerable people indoors.\n\n## What happens next\n\nThe recommendations of parliamentary committees are not binding. The government normally replies in writing, saying which it accepts. We found no response from ISRO by Thursday morning. Smoke from the northern plains also drifts east in winter, so a more accurate count would matter to Bihar and Bengal as well as Delhi. The next rice-stubble season begins in October.",
+  "sources": [
+    {
+      "title": "The Hindu via TheReader: ISRO should make satellites capable of monitoring farm fires around the clock, says Rajya Sabha Standing Committee",
+      "url": "https://thereader.ai/news/nation/isro-should-make-satellites-capable-of-monitoring-farm-fires-around-the-clock-rajya-sabha-standing-committee-6b2bff402efa4167e1ae5abe"
+    },
+    {
+      "title": "Matrix News: Rajya Sabha panel calls for satellites to monitor farm fires at night",
+      "url": "https://web.matrixnews.in/news/7hjtnkbn4s3xi/rajya-sabha-panel-calls-for-satellites-to-monitor-farm-fires-at-night"
+    },
+    {
+      "title": "The Tribune: Satellites miss majority of stubble fires, Delhi air pollution underestimated, says iFOREST report",
+      "url": "https://www.tribuneindia.com/news/delhi/satellites-miss-majority-of-stubble-fires-delhi-air-pollution-underestimated-report"
+    }
+  ],
+  "correction": ""
+}
