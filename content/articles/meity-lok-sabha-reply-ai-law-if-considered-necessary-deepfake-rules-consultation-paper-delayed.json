@@ -1,0 +1,43 @@
+{
+  "title": "Asked about an AI law, government makes no promise and points to existing rules",
+  "dek": "A reply in the Lok Sabha lists guidelines and deepfake rules but does not mention the consultation paper that was due in November.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Artificial intelligence",
+    "AI regulation",
+    "Parliament"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-24T07:22:19Z",
+  "updatedAt": "2026-12-24T07:22:19Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The government has told Parliament that it will bring in new rules for artificial intelligence only \"if considered necessary\", and gave no timetable for a law. The written reply, dated Wednesday, came from Jitin Prasada, the minister of state for electronics and information technology.\n\nTwo MPs, Avimanyu Sethi and S. Jothimani, had asked whether India would introduce a comprehensive framework for AI covering transparency, accountability and data privacy. Mr Prasada answered by listing what already exists. He did not mention the consultation paper on AI regulation that his ministry has been drafting since the autumn.\n\n## What the reply says\n\n\"Any legislative or regulatory measures, if considered necessary, are processed in accordance with the extant policy and established legislative procedures,\" the reply says. Several reports on Thursday said the government had \"no immediate plan\" for an AI law. Those words do not appear in the published answer, which neither promises a law nor rules one out.\n\nThe reply points instead to the India AI Governance Guidelines of November 2025, which are not binding. It says three bodies have been set in motion under them:\n\n- an inter-ministerial group to steer national AI policy;\n- an expert committee to advise on technical and policy questions;\n- an AI Safety Institute to test systems and study new risks.\n\n## The rules that do bind\n\nOn deepfakes the government already has firmer powers, and the answer sets them out. Changes to the Information Technology Rules made on 10 February 2026 require online platforms to label permitted AI-generated content clearly and to attach data that allows it to be traced.\n\nPlatforms must now remove unlawful material within three hours of a valid order from the government or a court. The limit used to be 36 hours. Complaints about sensitive content, such as nude images or impersonation, must be dealt with in two hours, down from 24.\n\nA platform that breaks these rules can lose its legal protection against being held responsible for what users post. People who are cheated or impersonated with AI can report it on the national cybercrime portal or call the helpline, 1930.\n\n## Safety research\n\nA second reply on the same day gave details of 13 research projects on responsible AI at universities and institutes. They include work at NIT Raipur on reducing bias in the analysis of medical images, and a system being built at IIT Kharagpur in West Bengal to detect fake voices in real time.\n\n## The missing paper\n\nThe gap in the first answer is the consultation paper. IT Minister Ashwini Vaishnaw said on 8 October that it would be published within a month. It was not. The ministry's secretary, S. Krishnan, was reported on 11 December as saying it was being revised to add a chapter on AI and encryption, and would be out within days. We found no sign of its publication by Thursday afternoon.\n\nA draft described in reports sets out 15 principles and asks 34 questions. It says it \"does not presume that a new horizontal AI law or a particular regulatory model is required\", and leaves open whether India should have one broad law, rules for each sector, or a mix. It asks whether safety tests should be compulsory for the most powerful systems, and whether foreign AI companies should have to name a representative in India.\n\n## Why it matters\n\nFor now, protection depends on where a person meets AI. A bank customer has new Reserve Bank guidance, which applies from April 2027. A social media user has the deepfake rules. Someone turned down for a job or a benefit by an automated system has no dedicated AI law to rely on, only general laws.\n\nCompanies face uncertainty too, because they do not yet know what future duties they should plan for.\n\n## What happens next\n\nThe winter session ends on 30 December, and we found no AI bill among the business listed for it. The next step is the consultation paper, which will be open for public comment once it appears.",
+  "sources": [
+    {
+      "title": "Lok Sabha: reply to Unstarred Question No. 689, Regulation of AI Generated Content, 23 Dec 2026 (PDF)",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU689_1GBUMO.pdf?source=lsapps",
+      "primary": true
+    },
+    {
+      "title": "Lok Sabha: reply to Unstarred Question No. 681, IndiaAI Safety Institute, 23 Dec 2026 (PDF)",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU681_yZZvkV.pdf?source=lsapps",
+      "primary": true
+    },
+    {
+      "title": "CASRAI: India's AI law reply omits ministry's draft paper",
+      "url": "https://casrai.org/news/india-no-comprehensive-ai-law-parliament-2026"
+    },
+    {
+      "title": "ThePrint: What the draft paper on AI regulation says",
+      "url": "https://theprint.in/india/governance/draft-paper-on-ai-regulation-govt-body-may-gather-intel-firms-cant-blame-ais-probabilistic-nature/3124298/"
+    },
+    {
+      "title": "ANI: Govt has no immediate plan to introduce comprehensive AI law in India",
+      "url": "https://www.aninews.in/news/business/govt-has-no-immediate-plan-to-introduce-comprehensive-ai-law-in-india-mos-meity20261224113729/"
+    }
+  ],
+  "correction": ""
+}
