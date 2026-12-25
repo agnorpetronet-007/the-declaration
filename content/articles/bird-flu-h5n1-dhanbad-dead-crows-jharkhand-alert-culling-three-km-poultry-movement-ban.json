@@ -1,0 +1,38 @@
+{
+  "title": "Bird flu found in dead crows in Dhanbad; Jharkhand orders culling and curbs",
+  "dek": "The H5N1 virus was confirmed at two campuses in the city, which lies next to West Bengal. Poultry movement is restricted in neighbouring districts.",
+  "section": "Science",
+  "format": "brief",
+  "topics": [
+    "Bird flu",
+    "Jharkhand",
+    "Public health"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-25T02:23:54Z",
+  "updatedAt": "2026-12-25T02:23:54Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Jharkhand has issued a bird flu alert after dead crows in Dhanbad, a city close to the West Bengal border, tested positive for the H5N1 virus. It follows an outbreak at a government poultry farm in Bastar, in neighbouring Chhattisgarh, that was confirmed on Tuesday.\n\nThe crows were found on the campuses of the mining institute IIT (ISM) and the fuel research centre CSIR-CIMFR. The national animal disease laboratory in Bhopal confirmed the virus in both samples in a report dated 19 December.\n\nThe state has ordered poultry to be culled and eggs destroyed within 3 km of the affected sites, and surveillance up to 10 km. Moving poultry and poultry products out of the neighbouring districts of Deoghar, Giridih and Bokaro is banned. Officials have not said how many birds have died or been culled.\n\nThe reports we reviewed mention no human case. H5N1 rarely infects people, and mostly those who handle sick or dead birds. Properly cooked chicken and eggs are safe, according to the World Health Organization.\n\nDhanbad adjoins West Bengal's Paschim Bardhaman and Purulia districts. We found no new order from the Bengal government. In an earlier scare, in March 2025, the state banned chicken from Jharkhand and set up checks at the border.\n\nPeople who find dead birds should not touch them with bare hands, and should tell the animal husbandry department.",
+  "sources": [
+    {
+      "title": "WHO: Influenza (avian and other zoonotic), fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(avian-and-other-zoonotic)",
+      "primary": true
+    },
+    {
+      "title": "The Pioneer: Bird flu alert in parts of Jharkhand after H5N1 detected in dead crows",
+      "url": "https://dailypioneer.com/india/bird-flu-alert-jharkhand-h5n1-dhanbad-crows"
+    },
+    {
+      "title": "ETV Bharat: Jharkhand on alert after bird flu outbreak in Dhanbad",
+      "url": "https://www.etvbharat.com/en/bharat/jharkhand-on-alert-after-bird-flu-outbreak-in-dhanbad-enn26122206074"
+    },
+    {
+      "title": "Assam Tribune: Amid avian flu scare, West Bengal imposes strict protocols (March 2025)",
+      "url": "https://epaper.assamtribune.com/health-and-fitness/amid-avian-flu-scare-west-bengal-imposes-strict-protocols-1571440"
+    }
+  ],
+  "correction": ""
+}

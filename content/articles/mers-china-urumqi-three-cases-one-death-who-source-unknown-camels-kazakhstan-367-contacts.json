@@ -1,0 +1,34 @@
+{
+  "title": "China reports three MERS cases with no known source; WHO finds no further spread",
+  "dek": "One of three patients in Urumqi has died. They are China's first MERS infections not traced to travel, and the gap between first detection and notice to WHO was 18 days.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Public health",
+    "MERS",
+    "China"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-22T13:22:26Z",
+  "updatedAt": "2026-12-22T13:22:26Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Three people in the Chinese city of Urumqi have been infected with the MERS coronavirus and one has died, the World Health Organization (WHO) has reported. None had travelled, met a known patient or had contact with camels, the animals that usually pass the virus to people, and WHO says the source remains unknown.\n\nNo further cases have been found among 367 contacts. These are, WHO said, \"the first reported MERS-CoV cases in China without an identified travel-associated source of infection\". China's only earlier case, in May 2015, was a traveller linked to a hospital outbreak in South Korea.\n\n## The three patients\n\n- A man in his fifties, admitted on 21 November, has recovered.\n- A woman over 80, admitted on 17 November, is improving but still in hospital.\n- A woman over 70, admitted on 19 November to the same hospital as the second patient, died on 2 December.\n\nAll three had long-term health conditions. The two women were on different floors and reportedly shared no medical or cleaning staff. Investigators have found no direct link among the three.\n\n## What the timeline shows\n\nGenetic sequencing first picked up the virus in the man's sample on 30 November. China's national disease control centre confirmed his case on 10 December, and the authorities told WHO on 18 December.\n\nThat is 18 days from the first signal to the international notice, and eight from national confirmation. WHO's report sets out the dates without criticising them. It does ask China for more information, including on testing in local camels and on where the patients sought care, and it urges prompt sharing of findings.\n\nChina says it has isolated the patients, traced contacts, gone back over pneumonia cases in Urumqi's hospitals and stepped up checks on unexplained pneumonia. Of the 367 contacts, 81 were health workers. By 16 December, 281 had finished 14 days of observation.\n\n## The camel clue\n\nThe virus from the woman who died is 99.87 per cent genetically similar to viruses found in camels in neighbouring Kazakhstan in December 2025. Urumqi, capital of the Xinjiang region, has two-humped Bactrian camels, which can also catch the virus.\n\nWHO cautions that the match \"alone does not establish the source of infection\". Infected animals, an undetected human case or some other route all remain possible.\n\n## What MERS is\n\nMiddle East respiratory syndrome was first identified in 2012 and belongs to the same family of viruses as the one that causes Covid-19. It causes fever, cough and breathlessness, and can lead to severe pneumonia. There is no licensed vaccine or specific antiviral treatment.\n\nIt is much deadlier than Covid-19 but spreads far less easily. WHO has recorded 2,649 cases and 967 deaths worldwide, a fatality rate of about 37 per cent, though that may be too high because mild cases are often missed. Large outbreaks have mostly occurred in hospitals. \"No sustained person-to-person transmission has been observed to date,\" WHO said.\n\n## What it means for India\n\nWHO advises against restricting travel to or trade with China, and nothing in its report points to a risk to the general public in India. The Declaration found no new advisory from India's health ministry.\n\nThe practical concern is for hospitals. Older people and those with diabetes, kidney or lung disease are most at risk of severe illness. The Urumqi cases came to light only because doctors ran genetic tests on patients with pneumonia, a reminder that asking about travel alone would have missed them. Many Indians also travel to the Gulf, where most MERS cases have been recorded. WHO advises people with chronic illness to avoid close contact with camels, and everyone to avoid raw camel milk.\n\n## What happens next\n\nWHO rated the global risk as moderate in January and says it will update that assessment as China's investigation continues. Two findings would matter most: the results of tests on Urumqi's camels, and whether the review of past pneumonia patients turns up cases that were missed.",
+  "sources": [
+    {
+      "title": "WHO: Disease Outbreak News, Middle East respiratory syndrome (MERS), China, 20 Dec 2026",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+      "primary": true
+    },
+    {
+      "title": "ABC News: What to know about MERS cases in China after first cases reported in more than a decade",
+      "url": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story?id=139088934"
+    },
+    {
+      "title": "Al Jazeera: China confirms three MERS cases to WHO",
+      "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
+    }
+  ],
+  "correction": ""
+}

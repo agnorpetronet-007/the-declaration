@@ -1,0 +1,44 @@
+{
+  "title": "India's first human spaceflight now set for 2028; uncrewed test due by March",
+  "dek": "The government told the Lok Sabha that three uncrewed Gaganyaan flights will come first, starting in the first quarter of 2027. The rocket stages for the first are ready.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Gaganyaan",
+    "ISRO",
+    "Space"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-23T13:23:17Z",
+  "updatedAt": "2026-12-23T13:23:17Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "India's first human space mission is scheduled for 2028, the government told Parliament on Wednesday, and the first uncrewed test flight has moved into 2027. The uncrewed mission, called G1, is now targeted for the first quarter of the year, Jitendra Singh, the minister of state who answers for the Department of Space, said in a written reply in the Lok Sabha.\n\nTwo more uncrewed flights, G2 and G3, will follow in the same configuration before any astronaut flies. The first crewed mission, H1, is \"targeted by 2028\", the reply said.\n\n## A date that keeps moving\n\nThe new schedule is a further delay. Gaganyaan was originally meant to put Indians in orbit in 2022. The crewed flight was later expected in 2027. G1 had been due by December 2026, and the government said it was put back to ensure safety and better readiness for recovering the capsule, according to reports. ISRO's chairman had said in November that the mission was not delayed.\n\nHuman spaceflight programmes often slip, because each system must be shown to work before people depend on it. The reply says more than 8,000 qualification tests have been completed so far.\n\n## What is ready\n\nAll the stages of the launch vehicle for G1 are ready, according to the reply. The rocket is a version of ISRO's heavy LVM3 adapted to carry people, with an escape system that can pull the crew capsule clear if something goes wrong.\n\n- **The rocket:** the launch campaign began in October. Both solid boosters and the liquid-fuelled core stage have been put together.\n- **The spacecraft:** the crew module and the service module, which supplies power and propulsion, have been assembled and have been through vacuum and temperature tests.\n- **Landing:** two full air-drop tests of the parachutes have been carried out, and the plan for recovering the capsule at sea is final.\n- **Still to finish:** software simulations and dynamic tests are under way.\n\nISRO last week also tested the floats that turn the capsule upright in the water and a new way of opening the main parachutes in two stages.\n\n## The astronauts\n\nThe astronauts chosen for the programme, whom ISRO calls Gaganyatris, have trained in Russia and have completed two of three semesters of training in India. They are now being trained for their specific missions, the reply said. It did not say who would fly first or how many would be aboard.\n\n## The space station\n\nThe same reply gave an update on the Bharatiya Antariksh Station, India's planned space station. Two early design reviews of its first module, BAS-01, are complete and detailed work on its subsystems has begun. The first steps towards building the hardware have been taken. The reply gave no launch date for the module.\n\nIn a separate answer on Wednesday, Dr Singh said ten Earth observation missions are planned over the next two years. India has ten such satellites in operation now, used by 22 central ministries and departments and by 20 state governments. Data from EOS-05, launched this year, will go to strategic users. It can also help to track cyclones, floods, forest fires and drought.\n\n## Why it matters\n\nOnly Russia, the United States and China have launched people into orbit on their own rockets. Gaganyaan would make India the fourth. The programme also has to deliver the crew capsule, life-support and recovery skills that a space station will need.\n\n## What happens next\n\nG1 is the flight to watch. It will test the rocket, the capsule's return through the atmosphere, the parachutes and the recovery at sea as one sequence for the first time. ISRO has not announced a date. If G1 goes well, G2 and G3 must follow before the crewed flight, which leaves limited room for further delay if the 2028 target is to be met.",
+  "sources": [
+    {
+      "title": "PIB: Department of Space release, India's first human space mission 'Gaganyaan' scheduled for 2028, 23 Dec 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353829&reg=3&lang=1",
+      "primary": true
+    },
+    {
+      "title": "PIB: Parliament question on Earth Observation Satellite-05, 23 Dec 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353747&reg=3&lang=1",
+      "primary": true
+    },
+    {
+      "title": "ISRO: Successful development of the Crew Module Uprighting System for Gaganyaan G1",
+      "url": "https://www.isro.gov.in/Successful_Development_of_CMUS_Gaganyaan_G1_mission.html",
+      "primary": true
+    },
+    {
+      "title": "The Reader: Isro's Gaganyaan mission launch delayed, government confirms in Parliament",
+      "url": "https://thereader.ai/news/science/isros-gaganyaan-mission-launch-delayed-government-confirms-in-parliament-6b2ba54228647c4e1dfc8b4b"
+    },
+    {
+      "title": "The Hans India: India's 1st human space mission 'Gaganyaan' scheduled for 2028",
+      "url": "https://www.thehansindia.com/business/indias-1st-human-space-mission-gaganyaan-scheduled-for-2028-dr-jitendra-singh-1154891"
+    }
+  ],
+  "correction": ""
+}

@@ -1,0 +1,55 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-21T07:23:43Z",
+  "updatedAt": "2026-12-24T13:20:48Z",
+  "status": "published",
+  "correction": "",
+  "lead": false,
+  "breaking": false,
+  "title": "Lok Sabha passes GST bills ending officers' arrest powers, lifting prosecution bar",
+  "dek": "The three bills now go to the Rajya Sabha, which meets again on Monday. One clause would validate tax notices covering several years at once, going back to 2017.",
+  "section": "Business",
+  "format": "standard",
+  "topics": [
+    "GST",
+    "Parliament",
+    "Taxation"
+  ],
+  "body": "The Lok Sabha on Thursday passed three bills that would take away GST officers' power to arrest taxpayers, limit criminal prosecution to cases involving more than Rs 5 crore of tax, and stop notices from being sent over sums below Rs 10,000. They were approved by voice vote after a debate in which Opposition members questioned whether small traders would benefit.\n\nThe bills go next to the Rajya Sabha, which meets again on Monday, 28 December. They are money bills, so the upper house can suggest changes within 14 days but cannot block them. They put into law the reforms that the GST Council recommended at its 57th meeting on 8 October. They do not change GST rates.\n\n## What changes for taxpayers\n\n- **Arrest:** officers would lose the power of arrest under the GST law. Finance Minister Nirmala Sitharaman said central GST officers had already been told not to make arrests.\n- **Prosecution:** the threshold rises from Rs 1 crore to Rs 5 crore. A mandatory minimum jail term of six months for some offences would go, so courts could impose a fine instead.\n- **Notices:** no show-cause notice where the tax involved is below Rs 10,000. Ms Sitharaman said the same limit would be used to settle pending notices and disputes.\n- **Notices for several years:** the bills would confirm that a single notice covering more than one financial year is valid, going back to 1 July 2017. High courts had given conflicting rulings on this. Ms Sitharaman said they had created \"huge uncertainties\".\n\nThe last change works in the tax department's favour. Taxpayers who have challenged such combined notices in court may lose that argument if the bills become law.\n\nThe Council's October recommendations, released by the finance ministry, went further. They included a lower maximum general penalty of Rs 10,000, down from Rs 25,000, easier input tax credit on some items, more automatic refunds, and simpler registration for small online sellers. Some of these changes are being made through rules and circulars, not through the bills.\n\n## The debate\n\nMs Sitharaman called GST a \"justifiable reform\" and accused the Opposition of resisting the simplification it had asked for. She also linked its objections to the coming Assembly election in Uttar Pradesh. Nishikant Dubey of the BJP said the changes would make it easier to do business.\n\nRajeev Rai of the Samajwadi Party asked whether matters had really been simplified for small traders. Asaduddin Owaisi of the AIMIM called the bills a \"New Year gift\" for big businesses. Saugata Roy of the Trinamool Congress also spoke in the debate.\n\n## Why it matters\n\nBusinesses have long complained that GST enforcement relies too heavily on arrests, blocked credit and notices over small amounts. These tie up working capital, especially in small firms and among exporters.\n\nThe government can afford to ease enforcement while revenue is strong. Gross GST collections in November rose 27 per cent from a year earlier to Rs 2.16 lakh crore, according to official data.\n\n## What happens next\n\nThe session is due to end on 30 December, which leaves the Rajya Sabha three days to consider the bills. According to reports, the changes to the central and Union Territory GST laws would take effect on 1 April 2027. One report says the changes to the law on GST between states would start earlier, on 1 January. State governments must also amend their own GST laws to match.",
+  "sources": [
+    {
+      "title": "PIB: Recommendations of the 57th Meeting of the GST Council (8 October 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934&lang=1&reg=48",
+      "primary": true
+    },
+    {
+      "title": "PIB: Next-Gen GST process reforms towards simpler, faster and more predictable (PDF)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10142_20261009_21430401.pdf",
+      "primary": true
+    },
+    {
+      "title": "Outlook India: Parliament winter session 2026, six new bills, anti-doping and GST amendments",
+      "url": "https://www.outlookindia.com/national/parliament-winter-session-2026-six-new-bills-anti-doping-and-gst-amendments"
+    },
+    {
+      "title": "ANI: Three GST reform bills to be introduced in Lok Sabha on Monday",
+      "url": "https://www.aninews.in/news/business/three-gst-reform-bills-to-be-introduced-in-lok-sabha-on-monday20261220112700/"
+    },
+    {
+      "title": "TaxGuru: 57th GST Council meeting, key reforms to registration, ITC, refunds and enforcement",
+      "url": "https://taxguru.in/goods-and-service-tax/57th-gst-council-meeting-key-reforms-registration-itc-refunds-enforcement.html"
+    },
+    {
+      "title": "Business Today: Lok Sabha passes three GST amendment bills",
+      "url": "https://www.businesstoday.in/latest/economy/story/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-prosecution-threshold-and-tax-notices-in-focus-575574-2026-12-24"
+    },
+    {
+      "title": "The Federal: Parliament winter session live, 24 December 2026",
+      "url": "https://thefederal.com/category/news/parliament-winter-session-2026-live-lok-sabha-to-take-up-three-gst-amendment-bills-267264"
+    },
+    {
+      "title": "Daily Pioneer: Lok Sabha passes three GST amendment bills through voice vote",
+      "url": "https://dailypioneer.com/india/lok-sabha-passes-three-gst-amendment-bills-arrest-powers"
+    }
+  ]
+}

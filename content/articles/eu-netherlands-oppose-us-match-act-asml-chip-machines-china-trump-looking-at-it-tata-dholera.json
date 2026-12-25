@@ -1,0 +1,42 @@
+{
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-23T02:23:05Z",
+  "updatedAt": "2026-12-23T02:23:05Z",
+  "status": "published",
+  "correction": "",
+  "breaking": false,
+  "lead": false,
+  "title": "EU and Dutch to fight US chip-machine curbs on China; India's first fab relies on ASML",
+  "dek": "Brussels says it is keeping all options open. Donald Trump says he is still looking at the bill, which could let Washington control what allies' companies sell.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Export controls",
+    "Semiconductors",
+    "US-China relations"
+  ],
+  "body": "The European Union and the Netherlands said they would oppose a bill, just passed by the US Congress, that could let Washington decide which chipmaking machines European companies may sell to China. The European Commission said on Tuesday it was keeping \"all options on the table\".\n\nUS President Donald Trump, whose signature the bill needs, was non-committal. \"We'll see. Looking at it now,\" he told reporters on Tuesday, a day after Congress finished passing it. India is not a target of the law, but its first large chip factory depends on the Dutch company at the centre of the dispute.\n\n## What Europe objects to\n\nThe dispute is over the MATCH Act, one part of a wider package on chip exports. It gives America's allies 150 days to bring their export rules into line with its own. If they do not, Washington could apply its restrictions to their companies directly.\n\nAntónio Costa, the president of the European Council, said Europe shared the goal of keeping sensitive technology out of the wrong hands. But he said controls that reach beyond a country's borders \"cannot be considered an appropriate approach between close partners\".\n\nA Commission spokesman, Olof Gill, said such rules \"must be agreed and discussed, not imposed\". Asked whether the EU might use its anti-coercion instrument, a legal tool for retaliating against economic pressure, he did not give a direct answer.\n\nThe Dutch Prime Minister, Rob Jetten, called the act \"unnecessary and unwise\". He said his government would keep opposing any law \"that undermines our sovereignty regarding national security\".\n\n## Why ASML matters\n\nASML, based near Eindhoven, makes lithography machines, which use light to print circuits on silicon. It already cannot sell its most advanced machines to China. The new law would reach older ones, known as deep ultraviolet or DUV, and the servicing of machines already sold.\n\nThe company said the vote brought no immediate change. It warned that the law could weaken its ability to service equipment in China, put its intellectual property at risk and \"potentially accelerate the development of alternatives\", meaning Chinese-made machines. It also said the law could disrupt chip supply worldwide.\n\nIn the United States, tighter controls have support from both parties, amid concern that the Trump administration was slow to act on Nvidia chips reaching China. Both chambers passed the wider package without opposition.\n\nChina has said it will take \"resolute measures\" in response, without saying what they will be.\n\n## What it means for India\n\nIn May, ASML and Tata Electronics announced a partnership to supply lithography tools to Tata's plant at Dholera in Gujarat, India's first commercial factory for 300 mm wafers. It is designed to make older types of chip, of 28 nanometres and above, which are used in cars, appliances and power equipment. Such chips are typically made with DUV machines.\n\nThat has two possible effects, in our reading:\n\n- **More room:** If ASML can sell less to China, more of its output could be available to other buyers. The company says demand is very strong and that it still plans to raise DUV capacity by 30 per cent in 2027.\n- **More risk:** China is India's main source for many electronic parts and for rare earths. If Beijing answers with export curbs of its own, as it has before, Indian factories could be caught up in them.\n\nThere is also a question of principle for New Delhi. A law that lets Washington override an ally's export rules could one day matter to India as its own chip industry grows.\n\n## What happens next\n\nMr Trump can sign the bill or veto it. It passed with more than the two-thirds majority needed to override a veto. If it becomes law, the 150-day period for talks with allies follows, and Mr Costa has urged Washington to negotiate before any restrictions take effect. Separately, a US-China trade truce is due to expire on 10 January.",
+  "sources": [
+    {
+      "title": "ASML: Tata Electronics and ASML announce strategic partnership, 16 May 2026",
+      "url": "https://www.asml.com/en/news/press-releases/2026/tata-electronics-and-asml-announce-strategic-partnership",
+      "primary": true
+    },
+    {
+      "title": "AP via Houston Chronicle: European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+      "url": "https://www.chron.com/news/world/article/european-union-and-the-netherlands-push-back-on-22592993.php"
+    },
+    {
+      "title": "EU Perspectives: Brussels pushes back as US Congress approves chip export restrictions",
+      "url": "https://euperspectives.eu/2026/12/eu-us-match-act-chip-export-controls-asml-china"
+    },
+    {
+      "title": "EU Law Live: Statements by President Costa and Commission on adoption of US MATCH Act",
+      "url": "https://eulawlive.com/statements-by-president-costa-and-commission-on-adoption-of-us-match-act/"
+    },
+    {
+      "title": "Tom's Hardware: ASML to equip India's first commercial chip fab",
+      "url": "https://www.tomshardware.com/tech-industry/asml-partners-with-tata-electronics-to-equip-indias-first-commercial-semiconductor-fab"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+ "section": "Business",
+ "format": "standard",
+ "title": "India puts five-year duty on Chinese AC gas after imports jump from 20 to 2,000 tonnes",
+ "dek": "The trade authority found China's R-125 landing at 60-70% below Indian makers' prices. It says the effect on the price of an air conditioner will be tiny.",
+ "topics": [
+  "India-China",
+  "Trade",
+  "Geopolitics"
+ ],
+ "body": "India has imposed anti-dumping duty for five years on R-125, a Chinese-made gas used in the refrigerant blends that fill air conditioners. The Finance Ministry notified the duty on Tuesday, according to reports. It goes up to $1,335 a tonne and follows an investigation which found that Chinese producers were selling the gas in India at unfairly low prices.\n\nThe case is a small example of a larger problem: when India taxes one cheap Chinese input, demand can move to the next one along the chain. Imports of R-125 from China were just 20 tonnes in 2021-22. In 2024-25 they were more than 2,000 tonnes, according to the Directorate General of Trade Remedies (DGTR), the Commerce Ministry body that investigates dumping.\n\n## What the investigation found\n\nIn its final findings, dated 23 September, the DGTR said the Chinese gas landed in India at 60-70% below the domestic industry's selling price. It concluded that the goods were dumped and that this had caused \"material injury\" to Indian producers.\n\nTwo companies, SRF and Gujarat Fluorochemicals, brought the complaint. Together they made all of India's R-125 in the period examined.\n\nChina supplied every tonne India imported until 2023-24, and about 97% in 2024-25. The duty varies by producer:\n\n- Ruyuan Dongyangguang Fluorine: $92 a tonne\n- Sinochem Environmental Protection Chemicals (Taicang): $743\n- Zibo Feiyuan Chemical: $903\n- Shandong Dongyue Refrigerants: $1,254\n- All other Chinese producers: $1,335\n\n## How the trade shifted\n\nThe DGTR's own figures tell the story. In December 2021 India put duties on ready-made refrigerant blends from China. Imports of those blends then fell from 5,225 tonnes in 2022-23 to 403 tonnes in 2024-25. Over the same two years, imports of R-125, an ingredient of the blends, rose from a trickle to about 2,000 tonnes. The authority said the \"pattern of consumption of R-125 underwent a significant change\" after the earlier duties.\n\nThe ministry has moved to keep the older barrier in place too. On 17 December it extended the duty on another Chinese gas, R-32, for five more years, at $1,171.78 to $1,519.70 a tonne.\n\n## The other side\n\nImporters and Chinese exporters opposed the duty. They argued that the surge was a side effect of the Kigali Amendment, the global agreement to phase down these gases, because China had raised output to secure higher future quotas. They also said a duty would raise costs for makers of air-conditioner parts, an industry the government is supporting with incentives, and that Indian producers had sold nothing on the open market in 2022-23.\n\nThe DGTR rejected those arguments. It said China's quotas cover this family of gases as a whole, so producers can switch between them, and that China's first cut is not due until 2029. No statement from Beijing on the duty had been found by Wednesday.\n\n## What it means for buyers\n\nVery little at the shop, on the DGTR's calculations. It put the effect at 0.02% to 0.05% of the price of air conditioners, chillers and heat pumps. On the Rs 37,000 air conditioner used in its example, that is less than Rs 20. It also said Indian capacity was enough to meet the whole of the country's demand, and that a third producer, Navin Fluorine, had started making the gas.\n\nThe risk runs the other way if domestic makers cannot deliver. With Chinese gas costlier, buyers will depend more on two or three Indian companies.\n\n## Background: a gas on its way out\n\nR-125 is also a powerful greenhouse gas. One tonne warms the planet as much as 3,500 tonnes of carbon dioxide over a century, the DGTR noted. Under the Kigali Amendment, India must freeze its use of this group of gases from 2028 and cut it by 85% by 2047. Its limit will be based partly on what it uses between 2024 and 2026.\n\nThat leaves Indian companies protected for five years in a market due to be capped from 2028. The longer contest with China will be over the cleaner refrigerants that replace it.",
+ "sources": [
+  {
+   "title": "Directorate General of Trade Remedies: final findings, anti-dumping investigation on HFC component R-125 from China PR, 23 Sep 2026 (PDF)",
+   "url": "https://dgtr.gov.in/sites/default/files/2026-09/Final%20Findings%20NCV_English%20-HFC%20125.pdf",
+   "primary": true
+  },
+  {
+   "title": "Ministry of Finance: Notification No. 37/2026-Customs (ADD) on HFC R-32 from China, 17 Dec 2026 (text via TaxGuru)",
+   "url": "https://taxguru.in/custom-duty/india-extends-anti-dumping-duty-chinese-hfc-32-extended-years.html",
+   "primary": true
+  },
+  {
+   "title": "Daily Prabhat (ANI): India imposes anti-dumping duty of up to USD 1,335 per tonne on Chinese HFC-125 imports",
+   "url": "https://www.dailyprabhat.com/india-imposes-anti-dumping-duty-of-up-to-usd-1335-per-tonne-on-chinese-hfc-125-imports/"
+  }
+ ],
+ "image": {
+  "src": "china-refrigerant-imports-blends-r125-india-2021-2025.jpg",
+  "alt": "Bar chart titled 'Tax one gas, and the next one arrives' comparing India's imports from China of refrigerant blends and of R-125, in tonnes. Blends: 3,468 in 2021-22, 5,225 in 2022-23, 2,286 in 2023-24 and 403 in 2024-25. R-125: 20, 60, 1,308 and 2,020 in the same years. A note says duty on blends began in December 2021.",
+  "caption": "As duty bit on ready-made blends, imports of their ingredient R-125 climbed.",
+  "credit": "Graphic: The Declaration",
+  "hero": false
+ },
+ "author": "Declaration Desk",
+ "status": "published",
+ "correction": "",
+ "breaking": false,
+ "lead": false,
+ "publishedAt": "2026-12-23T07:24:16Z",
+ "updatedAt": "2026-12-23T07:24:16Z"
+}
