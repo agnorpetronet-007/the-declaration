@@ -1,0 +1,59 @@
+{
+  "title": "China sends crewed submersible to study Indian Ocean ridge where India also explores",
+  "dek": "The 50-day voyage will survey vents and undersea mountains. India holds seabed exploration rights in the region, but its own submersible has so far reached 503 metres.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Indian Ocean",
+    "China",
+    "Geopolitics"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-26T07:22:42Z",
+  "updatedAt": "2026-12-26T07:22:42Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "A Chinese research ship carrying a crewed submersible left Shenzhen on Friday for the central Indian Ocean, where scientists will spend about 50 days studying life on the deep seabed. India holds exploration rights of its own in the same wider region.\n\nThe ship, Shenhai Yihao or Deep Sea No. 1, has the submersible Jiaolong on board, which can take people below 7,000 metres. About 20 scientists from seven countries and regions are taking part, according to Chinese state media. The reports we read did not name the countries.\n\n## What the scientists will do\n\nThe survey area runs from the Central Indian Ridge to the Saya de Malha Bank, between Mauritius and Seychelles. Species from different parts of the ocean meet there. Earlier work looked mostly at a few hydrothermal vents, where hot, mineral-rich water rises through the sea floor. There is almost no data on the habitats around them.\n\nThis voyage will add undersea mountains and the long cracks known as fracture zones. \"This will help us gain a more systematic understanding of how different seafloor habitats shape biodiversity,\" said Zhou Yadong, the chief scientist. The team will take water and seabed samples and high-resolution images.\n\nChina's natural resources ministry is the organiser. It is China's 101st ocean expedition and the second joint voyage of a deep-sea programme that a United Nations ocean science initiative endorsed in 2023. Mr Zhou said it would also train researchers from Indian Ocean coastal states and developing countries. Samples and data are to be shared among the partners under agreed terms.\n\n## Why it matters to India\n\nNothing in the published plan mentions mining or military work, and research on the high seas is lawful. But the same ridges hold deposits of metals such as copper, zinc and gold, and several countries are exploring for them.\n\nThe International Seabed Authority, the UN-backed body that manages the seabed beyond national waters, lists two Indian contracts to explore for these deposits, known as polymetallic sulphides. One, from 2016, covers part of the Indian Ocean Ridge. The other took effect in September 2025 and covers 10,000 sq km of the Carlsberg Ridge, further north. South Korea and Germany also hold contracts in the central Indian Ocean.\n\nChina has one as well, on the South-West Indian Ridge. The authority's January 2026 report gave its expiry date as 17 November 2026. We could not establish whether it has been extended.\n\nA contract covers minerals only. It does not give India the right to keep other countries' scientists out. The published reports do not say whether the voyage will enter India's blocks, or whether India was invited or told.\n\nThe question for India is one of capability. Detailed knowledge of the seabed can be useful for mining and for navigating submarines as well as for science, and China is gathering it in waters close to India's interests. Beijing presents this voyage purely as research into biodiversity. We found no Indian government comment on it.\n\n## How far India has got\n\nIndia is building its own crewed submersible, Matsya-6000, meant to carry three people to 6,000 metres. Science Minister Jitendra Singh said on 14 December that it had reached 503 metres in the Bay of Bengal in a trial without a crew. He called it \"a historic milestone in India's deep sea journey\".\n\nJiaolong has already worked in the Pacific, Atlantic and Indian oceans. Until Matsya-6000 can dive deep with people on board, India must rely on robotic craft or on other countries' vessels for this kind of work. The Union Cabinet approved about Rs 4,077 crore for the wider Deep Ocean Mission in 2021.\n\nThe two small island states have an interest too. Mauritius and Seychelles jointly manage a large area of seabed around the Saya de Malha Bank under a 2012 treaty. The reports do not say what arrangements, if any, were made with them.\n\n## What happens next\n\nIf the ship keeps to its schedule, the expedition should end around mid-February. The point to watch is how much of the data is published, and how soon. For India, the next step is a series of deeper trials for Matsya-6000 before anyone goes down in it.",
+  "sources": [
+    {
+      "title": "International Seabed Authority: status of contracts for exploration, ISBA/31/C/3, Feb 2026 (PDF)",
+      "url": "https://isa.org.jm/wp-content/uploads/2026/02/2601566E.pdf",
+      "primary": true
+    },
+    {
+      "title": "International Seabed Authority: signing of the polymetallic sulphides contract with the Government of India",
+      "url": "https://isa.org.jm/news/signing-of-the-polymetallic-sulphides-contract-between-the-international-seabed-authority-and-the-government-of-india/",
+      "primary": true
+    },
+    {
+      "title": "International Seabed Authority: polymetallic sulphides",
+      "url": "https://isa.org.jm/exploration-contracts/polymetallic-sulphides/",
+      "primary": true
+    },
+    {
+      "title": "CGTN: China launches expedition to study deep-sea habitats in Indian Ocean",
+      "url": "https://news.cgtn.com/news/2026-12-26/China-launches-expedition-to-study-deep-sea-habitats-in-Indian-Ocean-1TbkDudevuw/p.html"
+    },
+    {
+      "title": "ECNS: Shenhai Yihao sails for Indian Ocean deep-sea mission",
+      "url": "http://www.ecns.cn/cns-wire/2026-12-25/detail-ihfpfxpq1890078.shtml"
+    },
+    {
+      "title": "NationPress: Science minister says Matsya6000 completes sea trial",
+      "url": "https://www.nationpress.com/national/matsya6000-completes-sea-trial"
+    },
+    {
+      "title": "Commonwealth Secretariat: Mauritius and Seychelles sign treaty on joint management area",
+      "url": "https://thecommonwealth.org/news/mauritius-and-seychelles-sign-groundbreaking-treaty-create-worlds-largest-offshore-joint"
+    }
+  ],
+  "correction": "",
+  "image": {
+    "src": "jiaolong-matsya-6000-depth-comparison.jpg",
+    "alt": "Bar chart comparing submersible depths. India's Matsya-6000 reached 503 metres in an uncrewed trial announced on 14 December 2026. Its design target is 6,000 metres with a crew. China's Jiaolong is rated to dive deeper than 7,000 metres with a crew.",
+    "caption": "How deep the two countries' submersibles go. Matsya-6000's trial was uncrewed.",
+    "credit": "Graphic: The Declaration",
+    "hero": false
+  }
+}
