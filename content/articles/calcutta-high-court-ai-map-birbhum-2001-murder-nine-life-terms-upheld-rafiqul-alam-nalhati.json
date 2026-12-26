@@ -1,0 +1,38 @@
+{
+  "title": "Calcutta High Court uses AI to map a 2001 Birbhum murder scene, upholds nine life terms",
+  "dek": "The judges said the map was not the key to their decision. The judgment still turns to it when dealing with the defence's arguments.",
+  "section": "Bengal",
+  "format": "standard",
+  "topics": [
+    "Calcutta High Court",
+    "Artificial intelligence",
+    "Birbhum"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-26T13:22:53Z",
+  "updatedAt": "2026-12-26T13:22:53Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The Calcutta High Court has used artificial intelligence to draw a map of the scene of a 2001 village murder, and has upheld the life sentences of nine men convicted of the killing in Birbhum.\n\nJustices Rajasekhar Mantha and Anuj Singh dismissed the men's appeal, which had been pending since 2005. The nine, all said by their lawyers to be in their seventies, are on bail and must surrender within seven days of the judgment, which was delivered on 23 December.\n\n## Why the court made a map\n\nThe victim was attacked between 8 and 8.30 am on 11 March 2001 as he carried soil and building materials to his new house, according to the judgment. He was beaten, dragged and thrown into a manure pit. He died in hospital in Rampurhat that night. When neighbours tried to reach him, the attackers threw bombs to keep them back, the prosecution said.\n\nThe defence argued that the investigating officer's sketch did not show where the witnesses lived. It marked only the village road and the houses of two of the accused. The question was whether the witnesses were close enough to have seen the attack.\n\nThe judges said the witnesses' own evidence placed their houses by direction from the two on the sketch. \"We have therefore, with the help of artificial intelligence, reconstructed the scene of crime from the eyewitness accounts,\" they wrote. The map is printed in the judgment and marked \"not to scale\".\n\n## What the map did, and did not do\n\nThe court explained each choice. It kept the officer's sketch as a fixed frame and fitted the witnesses' descriptions into it. Some positions are estimates, and the judgment says so. One witness gave \"no specific direction\" for a row of houses, so the map runs them west. Another house is described as \"approximate\". A field is \"deduced\" from the evidence of six witnesses.\n\nThe bench said the map \"prejudices no one\", because it rested on accounts that had \"withstood the test of cross examination\". It added that the map had \"not been a key to the final conclusion\". The case was proved, it said, by eyewitness and medical evidence.\n\nEven so, the judges do rely on the map in their reasoning. They say it shows that four witnesses lived close to the spot, so their presence was \"natural\". They return to it when rejecting an alleged contradiction about where the victim lay.\n\nThe judgment does not name the AI tool in the passage describing the map, or say what instructions it was given.\n\n## The law behind it\n\nThe court cited a Supreme Court of India ruling from this year, State of Tamil Nadu v. Ponnusamy. It says a re-enacted crime scene can help a court understand the evidence, but cannot on its own be the basis for a conviction. The judges also cited a 2006 ruling from Pennsylvania in the United States that allowed a computer animation to be shown to a jury.\n\nThere is a difference. In the American case the prosecution offered the animation at trial, where the defence could challenge it. Here the judges made the map themselves, on appeal.\n\nThat may matter as India writes its rules. A Supreme Court committee published draft regulations on AI in courts in June, according to one analysis of the case. The draft would treat AI output as advisory only, and would require courts to declare when they use it. The rules are still a proposal.\n\n## What it means for readers\n\nFor anyone with a case in court, the practical point is about notice. If a judge builds an exhibit after arguments end, the parties may see it for the first time in the judgment. The passage on the map does not say whether the lawyers were shown it beforehand. The judgment records that the hearing ended on 22 December, a day before it was delivered.\n\n## What happens next\n\nThe men may ask the state to shorten their sentences. If they do, the court said, the government must consider their age and any illness, and the fact that the killing arose from a property dispute \"and nothing beyond\". They can also try to take the case to the Supreme Court.",
+  "sources": [
+    {
+      "title": "Calcutta High Court: judgment in CRA 403 of 2005, Rafiqul Alam and others v. State of West Bengal, 2026:CHC-AS:2288-DB (PDF, copy hosted by LawChakra)",
+      "url": "https://lawchakra.in/wp-content/uploads/2026/12/calcutta-hc-rafiqul-alam-v-state-of-west-bengal-ai-crime-scene-murder-appeal-judgment.pdf",
+      "primary": true
+    },
+    {
+      "title": "LawChakra: Calcutta HC uses AI to redraw crime scene, upholds life terms for nine",
+      "url": "https://lawchakra.in/high-court/calcutta-high-court/ai-crime-scene-calcutta/"
+    },
+    {
+      "title": "Millennium Post: HC uses AI to reconstruct 2001 murder, upholds life terms of 9",
+      "url": "https://www.millenniumpost.in/bengal/hc-uses-ai-to-reconstruct-2001-murder-upholds-life-terms-of-9-688410"
+    },
+    {
+      "title": "AI Commission: Calcutta High Court draws murder scene map with AI",
+      "url": "https://aicommission.org/2026/12/calcutta-high-court-draws-murder-scene-map-with-ai-says-it-was-not-key-to-upholding-nine-life-terms/"
+    }
+  ],
+  "correction": ""
+}
