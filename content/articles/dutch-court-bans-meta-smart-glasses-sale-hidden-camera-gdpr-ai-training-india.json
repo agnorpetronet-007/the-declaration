@@ -1,0 +1,51 @@
+{
+  "title": "Dutch court bans Meta's camera glasses, saying people can't tell they are being filmed",
+  "dek": "The Amsterdam judge also barred Meta from using recordings of Dutch residents without a legal basis, including to train AI. The glasses are on sale in India.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Meta",
+    "Data privacy",
+    "Artificial intelligence"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-25T07:23:14Z",
+  "updatedAt": "2026-12-25T07:23:14Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "A court in Amsterdam has banned Meta from selling its camera-equipped smart glasses in the Netherlands, ruling that they make it too easy to film people without their knowledge. The order, issued on Thursday, took effect at once. Fines of 100,000 euros a day can start from 18 January.\n\nThe judge also barred Meta from processing pictures or sound of people living in the Netherlands that were captured with the glasses, unless it has a valid legal basis. The ban expressly covers training artificial intelligence models. Meta has said it will appeal, but the judgment applies in the meantime.\n\n## What the court found\n\nThe case was brought by two Dutch groups, Offlimits and The Firewall. This was a fast-track procedure, so the findings are provisional and a full trial could follow. The 24 December judgment makes three main points.\n\n**The camera is hard to notice.** Meta argued that it was clearly visible. The court rejected that, pointing to Meta's own website, which says the glasses look like normal eyewear with technology built in discreetly.\n\n**The recording light is not enough.** A small light on the frame is meant to warn people nearby. The court cited the Dutch data protection authority, which said in November that such lights were poorly visible on almost all the camera glasses it examined. Even if people do see the light, the judge added, that does not mean they agree to be filmed.\n\n**Misuse is already happening.** The court cited a Dutch newspaper report in August that hundreds of women had been secretly filmed with camera glasses on beaches, at festivals and in supermarkets, and that the footage was shared in a Telegram group with 32,000 members. Meta did not dispute that such behaviour occurs, but said it could not be blamed for it.\n\nThe judge said widespread use would lead to large-scale intrusion into private life, because people would have to wonder whether any ordinary-looking pair of glasses was recording them.\n\n## What Meta must do\n\n- Stop offering the glasses to the public in the Netherlands, directly or through others.\n- Confirm in writing by 17 January how it has complied.\n- Pay 100,000 euros for each day of non-compliance from 18 January. The sales ban and the data ban each carry a cap of 10 million euros.\n\nThe court turned down some requests. It found too little evidence that recordings had been sent unlawfully to Kenya, and it dismissed the claims against Luxottica, the eyewear group also named in the suit. People who already own the glasses do not have to hand them in, according to reports.\n\n## What Meta says\n\nMeta said the ruling rested on \"an incorrect assessment of how our products and privacy protections work\". It says the glasses have stronger privacy safeguards than smartphones and comply with European law. In court it argued that the user, not the company, decides what to record and share. The judge replied that Meta, not the user, controls how the glasses are designed.\n\n## Why it matters in India\n\nThe Dutch order has no force in India, where Meta has sold the glasses since May 2025. A third version went on sale this year from Rs 44,300, according to reports.\n\nIndia's position is different. Its data protection law, the Digital Personal Data Protection Act, is being phased in, and the main duties on companies apply from May 2027. The law does not cover what individuals do for personal or domestic purposes. That leaves open how far it would help someone filmed by a stranger, although it could apply to what a company later does with the recording.\n\nThe ruling offers one approach to that gap: hold the maker responsible for the design, and not only the wearer for the misuse.\n\n## What happens next\n\nMeta's appeal will go to a higher Dutch court. The judgment relied on Europe-wide data protection rules, so campaigners in other EU countries may try similar cases, although courts there are not bound to follow it. The date to watch first is 17 January, when Meta must show that it has complied.",
+  "sources": [
+    {
+      "title": "Amsterdam District Court: judgment in Offlimits and The Firewall v Meta, case C/13/795186, 24 Dec 2026 (PDF, Dutch, published by a claimant)",
+      "url": "https://www.thefirewall.eu/uploads/files/Vonnis_Meta-bril.pdf",
+      "primary": true
+    },
+    {
+      "title": "PIB: Backgrounder on the Digital Personal Data Protection Rules, 2025",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655",
+      "primary": true
+    },
+    {
+      "title": "Al Jazeera: Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    },
+    {
+      "title": "HBP Media: Meta to appeal against Dutch sales ban on camera glasses (Dutch)",
+      "url": "https://hbpmedia.nl/nieuws/meta-kondigt-hoger-beroep-aan-tegen-nederlands-verkoopverbod-op-camerabrillen"
+    },
+    {
+      "title": "WeNotice: Ray-Ban Meta Gen 3 smart glasses launched in India",
+      "url": "https://wenotice.in/ai/ray-ban-meta-gen-3-india-price-2026"
+    },
+    {
+      "title": "TechCrunch: Meta to start selling its Ray-Ban smart glasses in India from May 19",
+      "url": "https://techcrunch.com/2025/05/13/meta-to-start-selling-its-ray-ban-smart-glasses-in-india-from-may-19/"
+    },
+    {
+      "title": "EY India: DPDP Act 2023 and Rules 2025 (PDF)",
+      "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/pdf/2025/11/ey-india-dpdp-act-2023-and-rules-2025-pov.pdf"
+    }
+  ],
+  "correction": ""
+}
