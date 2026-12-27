@@ -1,0 +1,48 @@
+{
+  "title": "Bank of India pauses online transfers as sixth bank this month reports a cyber incident",
+  "dek": "The bank suspects a few customers' login details were stolen. CSB Bank found unauthorised transactions, and most branches are shut until Monday.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Banking"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-26T07:22:42Z",
+  "updatedAt": "2026-12-26T07:22:42Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Bank of India has stopped customers sending money or adding payees through its internet and mobile banking, after detecting what it called an attempted cyber incident. It suspects the login details of \"a few customers\" were compromised.\n\nCSB Bank, based in Kerala, disclosed on the same day, Thursday, that it had found unauthorised transactions in some accounts. That brings to six the number of Indian banks that have reported cyber incidents in December. There is no evidence that the cases are linked.\n\n## What is not working\n\nThe Bank of India pause covers retail internet banking, retail mobile banking and corporate internet banking, the bank told the stock exchanges. A message to customers also said its QR payment service was suspended, according to reports.\n\nIn a notice on Friday afternoon the bank said the pause was still on, that other services were working normally, and that it was trying to restore the rest \"at the earliest\". It gave no date. Some news reports said services were already back. We found no confirmation of that from the bank, so customers should check before relying on a transfer.\n\nThe timing is awkward. Friday was Christmas, this is the fourth Saturday of the month, when banks close, and Sunday follows. Most branches will not open until Monday, in the week when many salaries are paid.\n\nThe bank said the incident had no material impact on its domestic operations or finances, based on what it knew so far. It has not said how the details were obtained, how many people are affected or whether any money was taken.\n\n## A difficult month\n\n- **13-14 December:** Kotak Mahindra Bank took UPI, net banking and its apps offline for most of a day after spotting suspicious activity in its cloud systems. It found no loss.\n- **14-17 December:** about Rs 92.5 crore was moved out of corporate accounts at Bank of Maharashtra, according to Pune police.\n- **19 December:** Bank of India reported an attempt to break into its mobile app in Kenya. Two days later it reported a similar attempt in Uganda.\n- **22 December:** Punjab & Sind Bank disclosed an attempted incident and said it had found no financial loss.\n- **23 December:** Indian Bank switched off internet banking after a flood of automated traffic, according to reports. It was later restored.\n- **24 December:** Bank of India and CSB Bank made their disclosures. CSB said its suspended services were back and the affected customers were being protected.\n\nSBI Life, an insurer, also said it had blocked several internet addresses after an unusual surge of requests to one of its applications. It reported no effect on customers.\n\n## What officials say\n\nIT Minister Ashwini Vaishnaw said cyber threats had grown \"exponentially\" over the past year as AI models became more powerful. He said he and Finance Minister Nirmala Sitharaman had met banks about 10 months ago and advised them to spend more on security. The Reserve Bank of India (RBI) urged banks this month to build specialist cyber teams.\n\n## What customers should do\n\nCheck recent transactions and the list of saved payees. If something is wrong, tell the bank at once, using the number on your card or its official website, and get a complaint number. Cyber fraud can also be reported on the national helpline, 1930. Ignore calls or messages offering to \"restore\" your account, and never share a PIN or one-time password.\n\nSpeed matters under the rules. At present a customer generally owes nothing if the breach was not their fault and they report it within three working days.\n\nNew RBI rules apply to transactions from 1 January 2027. Customers will have no liability where the bank was negligent. Where a third party was at fault, they will have none if they report the fraud within five calendar days. The bank will have to prove it if it says the customer was to blame. There will also be compensation of 85% of the net loss, up to Rs 25,000, for eligible victims of small frauds of up to Rs 50,000.\n\n## What happens next\n\nBank of India says a detailed assessment is under way. Its next disclosure should show whether money was lost and when transfers will resume.",
+  "sources": [
+    {
+      "title": "Digit: Bank of India and CSB Bank suspend some digital banking services over suspected cyberattacks",
+      "url": "https://www.digit.in/news/general/bank-of-india-and-csb-bank-report-cyber-incidents-temporarily-suspend-some-digital-banking-services-check-details.html"
+    },
+    {
+      "title": "The Tech Bag: Bank of India stops online transfers after a cyber attempt, its third report in six days",
+      "url": "https://www.thetechbag.com/blog/bank-of-india-online-transfers-stopped-cyber-attempt"
+    },
+    {
+      "title": "Business Standard: BOI halts fund transfers after cyber scare; SBI Life flags security event",
+      "url": "https://www.business-standard.com/amp/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html"
+    },
+    {
+      "title": "Informeia: 7 banks hit by cyber incidents",
+      "url": "https://informeia.com/seven-banks-cyber-incidents/"
+    },
+    {
+      "title": "Elets BFSI: Bank of Maharashtra, Bank of India report cyber incidents",
+      "url": "https://bfsi.eletsonline.com/bank-of-maharashtra-boi-cyber-incidents/"
+    },
+    {
+      "title": "MediaNama: RBI caps customer liability in digital fraud from 2027",
+      "url": "https://www.medianama.com/2026/06/223-rbi-final-amendment-directions-limiting-customer-liability-digital-transactions-effect-2027/"
+    },
+    {
+      "title": "The Free Press Journal: Time has come to regulate AI, says Ashwini Vaishnaw",
+      "url": "https://www.freepressjournal.in/business/time-has-come-to-regulate-ai-says-ashwini-vaishnaw-amid-rising-cyberattacks-on-indian-banks"
+    }
+  ],
+  "correction": ""
+}

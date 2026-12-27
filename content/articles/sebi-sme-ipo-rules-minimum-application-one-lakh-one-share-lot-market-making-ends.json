@@ -1,0 +1,34 @@
+{
+  "title": "SEBI halves the entry ticket for small-company IPOs to Rs 1 lakh, with one-share trading",
+  "dek": "The regulator is also ending compulsory market making and full underwriting. Nothing changes until the rules are formally notified.",
+  "section": "Business",
+  "format": "standard",
+  "topics": [
+    "SEBI",
+    "IPO",
+    "Stock markets"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-25T07:23:14Z",
+  "updatedAt": "2026-12-25T07:23:14Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Small investors will need half as much money to apply for shares in small-company IPOs under changes approved by the Securities and Exchange Board of India (SEBI). The minimum application falls from Rs 2 lakh to Rs 1 lakh, and once the shares are listed people will be able to buy or sell them one at a time.\n\nSEBI's board cleared the changes on 22 December as part of an overhaul of the market for small and medium enterprises (SMEs). They are not yet in force. The rules must first be published in the Official Gazette, and two of the biggest changes will need separate circulars.\n\n## What changes for investors\n\n- **Smaller applications:** Rs 1 lakh, made up of four lots of Rs 25,000 each.\n- **Wider allotment:** each individual retail applicant is to get at least one lot, if shares are available. The rest will be shared out in proportion.\n- **More shareholders:** an SME IPO must have at least 500 people allotted shares, up from 200.\n- **One-share trading:** the minimum trading lot on the SME platform drops to a single share, for old and new listings alike, from a date SEBI will announce.\n\nThat last change could matter most to existing shareholders. When shares trade only in large lots, a small investor may struggle to find a buyer or to sell part of a holding.\n\n## What changes for companies\n\nThe size test is being rewritten. It will be based on a company's market value after the issue, and no longer on its paid-up capital:\n\n- **Up to Rs 1,000 crore:** must list on the SME platform.\n- **Rs 1,000 crore to Rs 4,000 crore:** may choose the SME platform or the main board, subject to conditions.\n- **Above Rs 4,000 crore:** must list on the main board.\n\nThe profit test gets tougher. Companies now need an operating profit of at least Rs 1 crore in two of the previous three years. They will need an average of at least Rs 3 crore over three years. Those that fall short can still list if at least 75 per cent of the net offer goes to large institutions, among other safeguards.\n\nRaising money will cost less. SEBI is dropping the rule that SME issues be fully underwritten, meaning that someone promises to buy any unsold shares. In its place, at least 90 per cent of the issue must be subscribed, as on the main board.\n\n## The trade-off\n\nSEBI is also ending compulsory market making. Until now a broker has had to stand ready to buy and sell each SME share, so that there is some trading even when interest is low. SEBI says the change will cut costs for companies, and that one-share lots will bring in more buyers and sellers.\n\nWhether that works will depend on the company. Shares in small firms are often thinly traded. Without a market maker, someone who needs to sell quickly may have to accept a lower price. A lower entry ticket makes it easier to take part, but it does not make a small company less risky.\n\nOne safeguard is being tightened. Every company raising money through an issue will have to appoint an agency to monitor how the proceeds are used, whatever the size of the issue. SME IPOs have needed one only above Rs 50 crore. The agency will report directly to the stock exchanges, which can fine a company Rs 50,000 for each instance of non-cooperation.\n\n## Background\n\nSEBI put out a consultation paper with 51 proposals on 14 October and received comments from 36 entities. It says the aim is to open up the market while keeping \"appropriate safeguards for investor protection and market integrity\".\n\nAt the same meeting it scrapped a 2023 rule that made some large foreign investors disclose their ultimate owners in detail. Checks under anti-money-laundering law continue, according to reports.\n\n## What happens next\n\nThe new rules take effect when they are notified. For 90 days after that, companies can choose between the old and new systems. The new one then becomes compulsory for fresh filings. SEBI has not given a date for the notification or for the circulars on one-share lots and market making. Until then, the Rs 2 lakh minimum still applies.",
+  "sources": [
+    {
+      "title": "SEBI: Key decisions taken in the board meeting of 22 December 2026, PR No. 85/2026 (PDF)",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798102768606.pdf",
+      "primary": true
+    },
+    {
+      "title": "Forbes India: Sebi widens markets access, overhauls SME IPO rules & FPI norms",
+      "url": "https://www.forbesindia.com/business/markets/sebi-widens-markets-access-overhauls-sme-ipo-rules-fpi-norms-article/3001948"
+    },
+    {
+      "title": "ThePrint (PTI): Sebi board clears easier FPI disclosure rules; cuts SME IPO application size to Rs 1 lakh",
+      "url": "https://theprint.in/economy/sebi-board-clears-easier-fpi-disclosure-rules-cuts-sme-ipo-application-size-to-rs-1-lakh/3133753/"
+    }
+  ],
+  "correction": ""
+}

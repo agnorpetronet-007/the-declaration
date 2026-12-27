@@ -1,0 +1,50 @@
+{
+  "title": "India's online safety plan: unverified users' posts could come down without a hearing",
+  "dek": "The consultation paper also wants messaging apps to work with one another and VPN providers to register. Comments are open until 31 January.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Online safety",
+    "Digital policy",
+    "WhatsApp"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-25T13:23:05Z",
+  "updatedAt": "2026-12-25T13:23:05Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "A post by an unverified user could be taken down as soon as someone complains about it, while a verified user would first get a chance to reply, under proposals the government has put out for comment. The difference appears in a flow chart in the \"Consultation Paper on Online Safety in India\", published on Thursday by the Ministry of Electronics and Information Technology.\n\nThe paper also says messaging services should let their users write to people on other apps, and that companies selling virtual private networks (VPNs) should register with the government. None of this is law. Comments are open until 31 January 2027.\n\n## How complaints would work\n\nThe paper calls for complaints to be settled \"as close as possible to citizens\". A person would first complain to the platform. If that failed, the case would go to an officer in the state, then to a central authority. The chart ends with \"HC\", which appears to mean the High Court.\n\nFor most harmful posts, the chart gives two routes. Verified account holders could answer the complaint before the platform decides. For unverified accounts the first step is \"immediate takedown\", with a right to appeal to the state officer afterwards. The chart does not spell out whose verification counts, but the phrase \"give chance to user to respond\" points to the person who posted, and other reports have read it the same way. A separate chart covers the gravest harms, such as child abuse, digital arrest and deepfakes.\n\nThe text says platforms in general should offer \"voluntary verification\". The chart suggests that choosing not to verify would carry a cost. The chapter does not discuss how platforms would guard against false complaints, although a later list of possible codes mentions procedures for \"false or frivolous complaints\".\n\n## Messaging apps and VPNs\n\nMessaging and calling apps would face a stricter rule: they would have to verify users before letting them use the service. The paper says this \"does not mean that a person should only use the real name\", and that pseudonyms used in good faith would be allowed. Shopping sites and business directories would have to verify users too.\n\nApps would also have to let users message people on other services \"where technically feasible\", and tell recipients when a message has come from elsewhere. The paper names no company. The IT minister, Ashwini Vaishnaw, did. He said it should be possible to send a message from WhatsApp to Zoho, the Indian company behind the Arattai app.\n\nThe paper does not explain how end-to-end encryption, which keeps messages private between sender and receiver, would survive between two different apps.\n\nOn VPNs, some reports said individual users would have to register. The paper does not say that. It says providers should register, hand over data under their control and help law enforcement agencies.\n\n## Feeds and algorithms\n\nPlatforms would have to let users switch recommendations off, label paid ones and submit to independent audits. They would also have to \"prominently publish their computer source code\", a demand that large companies are likely to resist because they treat it as a trade secret.\n\n## Why the government says it is needed\n\nThe paper says the national cybercrime portal received more than 66 lakh complaints in five years, with losses of about Rs 55,000 crore. \"What matters more, the safety of our citizens or the profits of platforms?\" Mr Vaishnaw asked at the launch.\n\nThe Internet Freedom Foundation, a digital rights group, said any resulting measure \"should be enacted by Parliament\", with notice, written reasons, a hearing and independent review, and not brought in through changes to the IT Rules. Nikhil Pahwa, who edits a technology policy publication, called the paper probably the most sensible set of proposals he had seen from this government. We found no public response from WhatsApp or its owner, Meta.\n\n## What changes for you\n\nNothing yet. A separate rule on messaging apps does take effect soon: from 1 January, they must tie accounts to an active SIM card, according to reports.\n\n## What happens next\n\n- Anyone can send comments to onlinesafety@gov.in or through the MyGov website until 31 January. The ministry says they will be kept confidential.\n- The paper refers to an \"online safety law\" and a fund to support it, but does not include a draft bill or a date.",
+  "sources": [
+    {
+      "title": "MeitY: Consultation Paper on Online Safety in India, 24 December 2026 (PDF, very large file)",
+      "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf",
+      "primary": true
+    },
+    {
+      "title": "PIB: Government releases consultation paper on online safety of citizens",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354876",
+      "primary": true
+    },
+    {
+      "title": "Business Today: What MeitY's proposal suggests on messaging Arattai from WhatsApp",
+      "url": "https://www.businesstoday.in/india/story/can-you-message-arattai-from-whatsapp-without-switching-apps-what-meitys-proposal-suggests-575680-2026-12-25"
+    },
+    {
+      "title": "The South First: Centre moots algorithm opt-outs, VPN registration, WhatsApp interoperability",
+      "url": "https://thesouthfirst.com/beyond-south/centre-moots-algorithm-opt-outs-vpn-registration-whatsapp-interoperability/"
+    },
+    {
+      "title": "Tech Times: Paper proposes removing reported posts unheard if you skip verification",
+      "url": "https://www.techtimes.com/articles/332992/20261225/india-online-safety-paper-proposes-removing-reported-posts-unheard-if-you-skip-verification.htm"
+    }
+  ],
+  "correction": "",
+  "image": {
+    "src": "online-safety-paper-complaint-routes.jpg",
+    "alt": "Flow diagram. A complaint goes to the platform. If the person who posted is not verified, the step is immediate takedown. If the person is verified, they get a chance to respond and then the platform decides. Appeals from either route go to a state officer, then a central body, then the High Court. The proposal is open for comment until 31 January 2027.",
+    "caption": "What would happen to a complaint about a harmful post, as drawn in the consultation paper.",
+    "credit": "Graphic: The Declaration",
+    "hero": false
+  }
+}

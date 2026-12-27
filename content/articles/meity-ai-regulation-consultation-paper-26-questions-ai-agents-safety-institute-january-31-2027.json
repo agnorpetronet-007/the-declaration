@@ -1,0 +1,39 @@
+{
+  "title": "India asks if it needs an AI law, and who pays when an AI agent goes wrong",
+  "dek": "A 20-page government paper sets out 26 questions on testing, deepfakes, automated decisions and liability. The public has until 31 January to answer.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "AI regulation",
+    "Artificial intelligence",
+    "Digital policy"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-26T07:22:42Z",
+  "updatedAt": "2026-12-26T07:22:42Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The government has opened a public consultation on whether India should have a law on artificial intelligence. It wants answers on who should be responsible when an AI system causes harm, including when a software \"agent\" spends money or shares data on someone's behalf.\n\nThe 20-page paper from the Ministry of Electronics and Information Technology (MeitY) is dated 24 December and asks 26 questions. Comments are open until 31 January 2027. It proposes no law, and says it \"does not represent a final decision of the Government of India\".\n\n## What the paper says\n\nThe ministry lists the choices as enforcing existing laws better, amending them, writing rules for particular sectors, passing a framework law, passing a full AI law, or some mix of these. It does not say which it prefers.\n\nIt does set out principles. Duties should depend on what each company does and how much control it has, with no \"blanket liability for every harmful output\". But a company could not escape blame just by pointing to the machine. Relying on AI, the paper says, \"should not by itself absolve an actor of responsibilities that properly rest with it\".\n\nLow-risk uses should not face heavy rules. Tougher duties could apply where life, safety, rights, livelihoods or essential services are at stake.\n\n## What could change for ordinary users\n\n- **AI agents:** programs that make payments or give consent for a user could need a verified identity, limited permissions that can be withdrawn, a log of what they did, human approval for important steps, and an off switch.\n- **Decisions about you:** where AI influences a job, a loan, school admission or medical care, people could be told so, get reasons, and ask for a human to review the outcome.\n- **Deepfakes:** the paper asks how well labels and watermarks work, and how to protect satire, art and research.\n- **Your data:** it asks what users should be told when their prompts and files are used to train models.\n\nIt also says systems should be tested in Indian languages and checked for bias, including by caste, gender and disability.\n\n## Tests before launch\n\nOne question asks whether the most powerful general-purpose models should face compulsory safety checks before they are released in India. Another asks whether overseas providers should have to appoint an Indian representative.\n\nAn IndiaAI Safety Institute would run tests and study incidents. The paper suggests it could start as an advisory body. Any power to block a product or punish a company would need a clear basis in law.\n\nThere is a security strand too. The paper says advanced models may speed up the search for software flaws and the breaking of codes. It asks whether operators of critical systems should be given access to AI tools with cyber skills, and how they should move to encryption that can withstand future quantum computers.\n\n## Why now\n\nThe paper had been delayed while officials reworked it. As recently as this week the government told Parliament only that it would consider a law if necessary.\n\nIT Minister Ashwini Vaishnaw went further in an interview reported on Saturday, saying a regulatory framework was needed to keep AI safe for people. \"Over the past year, ever since AI models have become very powerful, cybersecurity threats have grown exponentially,\" he said. Several Indian banks have reported cyber incidents this month, though none has publicly said AI was the cause.\n\nIndia's present approach rests on voluntary guidelines issued in 2025, plus older laws on information technology, data protection, consumers and crime. The Reserve Bank and the telecom regulator have been drafting AI rules for their own sectors, and the paper says it wants to keep that role for regulators.\n\n## What is missing\n\nThe paper gives no timetable for a decision, no draft clauses and no figures for penalties. It also asks, without answering, when a firm that adapts someone else's model should be treated as its maker. That matters to Indian start-ups, many of which build on foreign models.\n\n## How to respond\n\nComments can be sent through the MyGov InnovateIndia portal or by email to ai.regulation@meity.gov.in. The ministry asks people to name the question they are answering and to include evidence where they can.",
+  "sources": [
+    {
+      "title": "MeitY: Consultation Paper, Regulatory Framework for Artificial Intelligence in India, 24 Dec 2026 (PDF)",
+      "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+      "primary": true
+    },
+    {
+      "title": "MyGov InnovateIndia: AI consultation page",
+      "url": "https://innovateindia.mygov.in/ai-consultation/",
+      "primary": true
+    },
+    {
+      "title": "The Free Press Journal: Time has come to regulate AI, says Ashwini Vaishnaw amid rising cyberattacks on Indian banks",
+      "url": "https://www.freepressjournal.in/business/time-has-come-to-regulate-ai-says-ashwini-vaishnaw-amid-rising-cyberattacks-on-indian-banks"
+    },
+    {
+      "title": "Tech Times: AI agent liability: India opens consultation on who pays when agents exceed user authority",
+      "url": "https://www.techtimes.com/articles/332985/20261225/ai-agent-liability-india-opens-consultation-who-pays-when-agents-exceed-user-authority.htm"
+    }
+  ],
+  "correction": ""
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Ransomware knocks out Bengaluru power company's rooftop solar website",
+  "dek": "Police have opened a case after files on a BESCOM server were locked and a ransom note was left.",
+  "section": "Technology",
+  "format": "brief",
+  "topics": [
+    "Cybersecurity",
+    "Solar power",
+    "Karnataka"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-26T13:22:53Z",
+  "updatedAt": "2026-12-26T13:22:53Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "A ransomware attack has shut down the rooftop solar application and website of BESCOM, the state company that supplies electricity to Bengaluru. Police have registered a case under the Information Technology Act.\n\nThe attack took place between 3 pm and 3.30 pm on Thursday, 24 December, according to the company's complaint to police, as described in reports. The attackers encrypted all the files on the server, including its database, and left a ransom note. The complaint names the software as LockBit 3.0, a type of ransomware linked to stealing data as well as locking it.\n\nThe server handled applications for rooftop solar connections and was hosted on a commercial cloud service through a contractor. We found no report that electricity supply was affected.\n\nBESCOM has informed CERT-In, the national agency for cyber emergencies. The reports do not say how much was demanded, whether customers' data was copied, or when the service will return. Police are trying to establish the extent of the breach.\n\nThe attack comes in a month when six Indian banks have also reported cyber incidents. Nothing has been published to link them. Solar applicants should be wary of calls or messages asking for payment or personal details.",
+  "sources": [
+    {
+      "title": "The Bengaluru Live: BESCOM server hit by LockBit ransomware, website down; police register FIR",
+      "url": "https://thebengalurulive.com/bescom-srtpv-server-lockbit-ransomware-attack-fir-bengaluru-cyber-police/"
+    },
+    {
+      "title": "Matrix News: Ransomware attack makes BESCOM solar application and website inaccessible",
+      "url": "https://web.matrixnews.in/news/er2nmudssrfnm/ransomware-attack-makes-bescom-solar-application-and-website-inaccessible"
+    }
+  ],
+  "correction": ""
+}

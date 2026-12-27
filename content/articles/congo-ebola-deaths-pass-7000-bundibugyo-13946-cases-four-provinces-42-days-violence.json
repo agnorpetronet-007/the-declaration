@@ -1,0 +1,35 @@
+{
+  "title": "Congo's Ebola deaths pass 7,000, but four provinces go 42 days without a new case",
+  "dek": "The virus is fading where health teams can work safely. It is still spreading where there is fighting.",
+  "section": "Science",
+  "format": "brief",
+  "topics": [
+    "Ebola",
+    "Public health",
+    "WHO"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-26T13:22:53Z",
+  "updatedAt": "2026-12-26T13:22:53Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The Ebola outbreak in the Democratic Republic of the Congo has killed more than 7,000 people, the country's health ministry said on Saturday. It has recorded 7,021 deaths among 13,946 confirmed cases, and 3,921 people have recovered.\n\nOn 15 December the World Health Organization (WHO) counted 13,392 cases and 6,710 deaths. It is the second-deadliest Ebola outbreak on record, after the 2014-16 West African epidemic, which killed more than 11,000.\n\nThere is some good news. Four of the eight affected provinces have gone 42 days without a new confirmed case, a step towards being declared free of the disease. Kenya, Nigeria and Uganda, which also had cases, have been declared Ebola-free.\n\nThe other four provinces are caught up in fighting. North Kivu had 58 per cent of new cases in the three weeks to 15 December, WHO said. Only 66 per cent of people exposed to the virus there were being followed up, against a target of 95 per cent.\n\nWHO chief Tedros Adhanom Ghebreyesus, who visited last weekend, has asked for truces of at least six months. The outbreak is caused by the rarer Bundibugyo virus, for which there is no approved vaccine or treatment. Trials are under way.",
+  "sources": [
+    {
+      "title": "WHO: Disease Outbreak News, Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo (data to 15 Dec 2026)",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+      "primary": true
+    },
+    {
+      "title": "UN News: 'We need peace to stop Ebola': WHO chief warns of violence in DR Congo",
+      "url": "https://news.un.org/en/story/2026/12/1169037",
+      "primary": true
+    },
+    {
+      "title": "CP24 (AP): Congo's fastest-growing Ebola outbreak tops 7,000 deaths",
+      "url": "https://www.cp24.com/news/world/2026/12/26/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response/"
+    }
+  ],
+  "correction": ""
+}
