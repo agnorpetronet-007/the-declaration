@@ -1,0 +1,42 @@
+{
+  "title": "Indian scientists find how an aggressive breast cancer speeds up its growth",
+  "dek": "Disabling the link between two proteins sharply cut the spread of tumours in mice. A treatment is still a long way off.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Cancer",
+    "Medical research",
+    "Health"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-27T07:21:37Z",
+  "updatedAt": "2026-12-27T07:21:37Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Scientists in Lucknow and Bengaluru have found a way in which an aggressive form of breast cancer appears to speed up its own growth machinery. When they disabled it, the cancer spread much less in mice.\n\nThe work comes from the Central Drug Research Institute (CDRI) in Lucknow and the Indian Institute of Science. It was published online this month in the Journal of Clinical Investigation. It has not been tested in patients and is not a treatment.\n\n## The disease\n\nTriple-negative breast cancer lacks the three markers that many modern drugs aim at: the oestrogen and progesterone receptors and a protein called HER2. That leaves doctors with fewer targeted options.\n\nIt matters more in India than in many countries. A 2020 review of 34 Indian studies found that about 27% of breast cancer patients had this type. Estimates for the United States are 12% to 15%. The Indian studies varied widely, so the true share is uncertain. India recorded about 1.92 lakh new breast cancer cases and 98,000 deaths in 2022, according to the global cancer database GLOBOCAN.\n\n## What they found\n\nThe study is about a protein called CXCR4. Scientists have long known it as a receptor, a kind of antenna on the surface of a cell, that helps cancer spread.\n\nThe team found that in triple-negative tumours a large amount of CXCR4 also sits inside the cell. There it attaches to RPL35A, a part of the ribosome. Ribosomes are the tiny factories that make a cell's proteins.\n\nBy holding on to RPL35A, the receptor stops it from being broken down. The factories keep running, and the cancer cell keeps making the proteins it needs to grow and move.\n\nThe link depends on a stretch of just six amino acids, the building blocks of proteins. When the researchers removed those six:\n\n- the two proteins no longer joined up;\n- protein production fell;\n- cells became less able to invade tissue;\n- tumours in mice spread far less.\n\nThe team did not see the link in the non-cancerous human kidney cells it tested. That suggests cancer cells may use it in a way that healthy cells do not, though one cell type is limited evidence.\n\n## The patient data\n\nThe researchers also looked at records from hundreds of breast cancer patients. Those with high levels of both proteins had significantly worse survival. This shows a connection. It does not prove that the mechanism caused the worse outcomes.\n\n## Why earlier drugs may have failed\n\nDrugs that block CXCR4 already exist, but they act on the cell surface. The authors suggest that this is partly why trials of such drugs, including one known as AMD3100, disappointed in cancer. The receptor inside the cell was left untouched.\n\nThe corresponding author, Dipak Datta of CDRI, said the work \"reveals an unanticipated dimension of GPCR biology\". GPCRs are the large family of receptors to which CXCR4 belongs, and many common medicines act on them.\n\nIt also means the existing drugs cannot simply be reused. A new medicine would have to get inside the cell and break the link between the two proteins.\n\n## What it means for patients\n\nFor now, nothing changes in treatment. Many findings that work in mice do not work in people, and moving from a target to an approved drug usually takes many years.\n\nPatients should not change or delay treatment because of this study. What still makes the biggest difference is finding the disease early. Anyone who notices a new lump, a change in the shape or skin of the breast, or unusual discharge should see a doctor soon.\n\n## What happens next\n\nThe next step is to find or design a molecule that can break the link inside cells, and then test whether it is safe. The reports we read did not mention a drug candidate or a planned trial. Other laboratories will also need to repeat the result.",
+  "sources": [
+    {
+      "title": "Journal of Clinical Investigation: Intracellular CXCR4 interaction with RPL35A sustains protein translation and promotes triple-negative breast cancer metastasis",
+      "url": "https://www.jci.org/articles/view/202631",
+      "primary": true
+    },
+    {
+      "title": "Research Matters: Researchers discover dual roles of a cell receptor",
+      "url": "https://researchmatters.in/news/researchers-discover-dual-roles-of-a-cell-receptor-offering-new-hope-for-breast-cancer-treatment"
+    },
+    {
+      "title": "Infomance: Indian scientists on breast cancer and CXCR4",
+      "url": "https://www.infomance.com/news/indian-scientists-just-caught-breast-cancer-cheating-every-drug-we-have/"
+    },
+    {
+      "title": "JCO Global Oncology (2020): review of triple-negative breast cancer prevalence in India",
+      "url": "https://doaj.org/article/792595dcfd964e0ba9e1f77c4891d56f"
+    },
+    {
+      "title": "JCO Global Oncology: Comprehensive overview of breast cancer in India (cites GLOBOCAN 2022)",
+      "url": "https://ascopubs.org/doi/10.1200/GO-25-00083"
+    }
+  ],
+  "correction": ""
+}

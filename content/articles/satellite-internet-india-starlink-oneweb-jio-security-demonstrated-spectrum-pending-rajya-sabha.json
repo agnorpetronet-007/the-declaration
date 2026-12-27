@@ -1,0 +1,45 @@
+{
+  "title": "Starlink, OneWeb and Jio pass security demos, but India still can't use satellite internet",
+  "dek": "The government told Parliament its rules are fair to all three. Frequencies, a price for them and a security nod are still pending.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Satellite internet",
+    "Starlink",
+    "Telecom"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-27T07:21:37Z",
+  "updatedAt": "2026-12-27T07:21:37Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Three companies now hold licences to sell satellite internet in India and have shown they can meet its security rules, the government has told Parliament. None can sign up a customer yet, because the radio frequencies they need have not been assigned.\n\nThe companies are Elon Musk's Starlink, Eutelsat's OneWeb and Reliance's Jio Satellite. The government set out their position in a written reply to the Rajya Sabha on Thursday. It gave no launch date.\n\n## What the government said\n\nThe question was whether powerful business interests had blocked Starlink. Pemmasani Chandra Sekhar, the minister of state for communications, said the telecom department had examined the allegations. It had found the rules \"fair and non-discriminatory\", he said.\n\nHe said all three companies had accepted the licence terms, including those on foreign investment, and had demonstrated \"compliance with prescribed security and technical requirements\".\n\nThat is a narrower statement than it may sound. A demonstration is not a clearance to begin service. Each company must also meet its continuing licence conditions and receive spectrum.\n\n## What is still missing\n\n- **Security clearance:** the minister had said earlier that the matter was with the home ministry. Reports this week said spectrum for all three was on hold for security reasons, citing unnamed sources.\n- **Price of spectrum:** in September the Digital Communications Commission backed a charge of 5% of a company's adjusted gross revenue, or 4% for rural and remote areas. It would run for five years, with a possible two more. Further approval is needed.\n- **Rules for handing it out:** draft rules were published for comment in June. We found no report that they have been made final.\n\nThe government plans to assign the frequencies directly and not by auction. It says the Telecommunications Act of 2023 allows this for satellite services, that several operators can share the same frequencies, and that other countries do the same.\n\n## The security question\n\nSatellite internet worries security agencies because signals come from space and not through a local network. India's conditions are meant to deal with that. Starlink says it has accepted all of them. According to the company:\n\n- traffic from Indian users will pass through gateways inside India;\n- data on Indian users will be stored in the country;\n- terminals can be blocked by area or switched off one by one;\n- customers will have to prove their identity.\n\nStarlink says it has about 20 gateway sites ready and that no official queries are pending. Those are the company's own claims.\n\n## A long wait and a public row\n\nStarlink applied in October 2022 and received its licence in June 2025. It was given temporary spectrum that August, and showed its system to more than 30 officials in October 2025.\n\nA year later, Mr Musk alleged that business interests were blocking it and questioned the role of Reliance chairman Mukesh Ambani. Reliance denied this and said its own satellite service was waiting too. The communications minister, Jyotiraditya Scindia, said at the time that India \"does not allow a monopoly in any sector\". The ministry's latest reply repeats its position that all three are being treated alike.\n\n## What it means for users\n\nNo company has announced a price in India. Satellite service generally costs more than fibre or mobile data because each customer needs a dish. It is likely to matter most where cables and towers are hard to build.\n\nIn Bengal, that could mean hill villages in Darjeeling and Kalimpong or islands in the Sundarbans, where storms often cut other links. That is our assessment; no operator has named the areas it would serve first.\n\nAnyone offered a Starlink kit now should be careful. Service has not been launched, and only customers verified in India will be able to use it once it has.\n\n## What happens next\n\nThe next real steps are the home ministry's decision, approval of the spectrum charge and the final assignment rules. Until all three are done, any launch date is a guess. Starlink says it will announce prices only after the remaining approvals.",
+  "sources": [
+    {
+      "title": "ETV Bharat: India confirms Starlink satellite security requirements; commercial launch pending",
+      "url": "https://www.etvbharat.com/en/technology/india-confirms-starlink-satellite-security-requirements-commercial-launch-pending-enn26122501374"
+    },
+    {
+      "title": "Communications Today: Govt defends satcom rules amid Starlink's wait for spectrum",
+      "url": "https://communicationstoday.co.in/govt-defends-satcom-rules-amid-starlinks-wait-for-spectrum-allocation"
+    },
+    {
+      "title": "Devdiscourse (ANI): Govt says satellite internet rules fair to all",
+      "url": "https://www.devdiscourse.com/article/business/4025701-govt-says-satellite-internet-rules-fair-to-all-amid-questions-over-starlinks-entry"
+    },
+    {
+      "title": "Asia Daily: Starlink, OneWeb and Jio meet security requirements, but spectrum blocks launch",
+      "url": "https://asiadaily.org/news/23942/"
+    },
+    {
+      "title": "Shattered: Starlink India: three licences, no spectrum, no launch date",
+      "url": "https://shattered.io/starlink-india-satellite-rules-fair-three-licences-zero-spectrum-dec-25/"
+    },
+    {
+      "title": "Deccan Chronicle: Satcom security clearance awaited from home ministry",
+      "url": "https://www.deccanchronicle.com/business/satcom-security-nod-from-home-ministry-still-awaited-mos-telecom-1994117"
+    }
+  ],
+  "correction": ""
+}
