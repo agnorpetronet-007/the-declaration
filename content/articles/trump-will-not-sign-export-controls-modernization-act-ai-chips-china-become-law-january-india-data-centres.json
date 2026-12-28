@@ -1,0 +1,47 @@
+{
+  "title": "Trump won't sign China chip curbs but will let them become law, reversing his pledge",
+  "dek": "The bill passed the House 331-0. It would also bring location checks on advanced American AI chips, including those sold to India.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Export controls",
+    "Semiconductors",
+    "US-China relations"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-28T02:24:05Z",
+  "updatedAt": "2026-12-28T02:24:05Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "US President Donald Trump said on Sunday that he would not sign a bill tightening controls on sales of advanced AI chips to China, but would not block it either. \"I will allow this misguided Legislation to move forward, but will not sign it,\" he wrote on social media.\n\nThat should make the Export Controls Modernization Act law in the first days of January. For India the bill matters in two ways: it orders checks on where powerful American chips end up after they are sold abroad, and China has promised to hit back.\n\n## A change of mind\n\nThree days earlier Mr Trump had said the opposite. \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" he told an interviewer on 24 December.\n\nOn Sunday he called the measure \"not necessary\" and said it \"does serious damage to our relationship with China\". Beijing had been preparing to double its purchases of American farm goods before Congress acted, he said. China has not confirmed that in any report we found.\n\nAccording to reports, he had also warned lawmakers in private that the bill could lead to a world war. The White House did not respond to one news organisation's request for comment.\n\n## How a bill becomes law unsigned\n\nUnder the US Constitution, a bill becomes law if the president neither signs it nor sends it back within 10 days, not counting Sundays. The exact date depends on when the bill reached him. One report puts it at 1 January.\n\nThere is a catch. If Congress has adjourned and cannot receive a veto, an unsigned bill can lapse, which is known as a pocket veto. The present Congress ends on 3 January. Mr Trump's statement suggests he does not intend that outcome. If he did veto the bill, both chambers passed it by more than the two-thirds needed to override him: the Senate without objection, the House by 331 votes to none.\n\n## What the bill does\n\n- **A ban:** licences for the most powerful AI chips, a class that includes Nvidia's Blackwell, would be refused for buyers in China for at least 18 months, according to reports.\n- **Location checks:** exported chips would need a security mechanism that lets the US government find out if they have been diverted.\n- **Remote access:** the bill aims to close the loophole by which Chinese firms rent such chips abroad through cloud services.\n- **Penalties:** some fines would rise from $300,000 to $1.2 million.\n- **Allies:** it presses other countries to bring their controls on chipmaking machines into line with American ones.\n\nLawmakers acted after hearings into how Nvidia chips allegedly reached China through Megaspeed, a Singapore-based company that Washington has since blacklisted.\n\n## Beijing's position\n\nChina's foreign ministry spokesman, Guo Jiakun, has urged Washington to stop politicising trade and technology and said China would retaliate if the bill became law. Beijing has not said how. Reports last week said wider curbs on rare earth exports were one option.\n\nIts past conduct gives some guide. China has answered earlier chip controls by restricting exports of gallium and germanium, minerals used in electronics.\n\n## What it means for India\n\nIndia is not a target of the bill. But its AI data centres run on the same American processors, so buyers here could face new tracking and record-keeping once the US Commerce Department writes the rules. India's planned chip plants will also buy machines from the Dutch, Japanese and American suppliers the bill covers.\n\nThe larger risk comes from China's reply. India gets about 85 per cent of its rare earth magnets from China, according to an industry report in September. They go into electric vehicles, phones and wind turbines. Beijing's most sweeping controls on rare earths are suspended, but the Chinese order that suspends them runs only to 10 January. China has agreed to extend the trade truce to July. We have not found the formal notice that would put that into effect.\n\nEnforcement is another unknown. A president who calls a law misguided still decides how firmly it is applied.\n\n## What happens next\n\nWatch for three things: the date on which the bill takes effect, any announcement from China's commerce ministry, and whether Beijing publishes its rare earth notice before 10 January.",
+  "sources": [
+    {
+      "title": "US House Select Committee on China: House passes export control legislation, S. 6088, 21 Dec 2026",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+      "primary": true
+    },
+    {
+      "title": "China's Ministry of Commerce and General Administration of Customs: Announcement No. 58 of 2026 on continued suspension of export-control measures (Chinese)",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html",
+      "primary": true
+    },
+    {
+      "title": "Al Jazeera: Trump refuses to sign US Congress's effort to restrict chip sales to China",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+    },
+    {
+      "title": "Fox Business: Trump says he won't sign AI chip export bill",
+      "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+    },
+    {
+      "title": "AOL (USA Today): Trump to allow AI chip export bill to become law without signing",
+      "url": "https://www.aol.com/articles/trump-allow-ai-chip-export-220848000.html"
+    },
+    {
+      "title": "Washington Examiner: Trump to allow 'misguided' chips bill to 'move forward'",
+      "url": "https://washingtonexaminer.com/policy/technology/4845164/trump-chips-export-restrictions-bill-allow-to-become-law"
+    }
+  ],
+  "correction": ""
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Bangladesh's first nuclear reactor cleared to run at up to half power",
+  "dek": "The Rooppur unit can now raise output to about 600 MW. Full commercial operation is some 10 months away, and needs another approval.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Nuclear power",
+    "Energy",
+    "India-Bangladesh"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-28T02:24:05Z",
+  "updatedAt": "2026-12-28T02:24:05Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Bangladesh's nuclear regulator has cleared the country's first power reactor to begin trial operation, allowing it to run at up to half its capacity. The licence for Unit 1 at Rooppur, in Pabna district, was handed over in Dhaka on Sunday, three days earlier than planned.\n\nThe reactor can now supply about 600 megawatts (MW) to the grid as its output is raised. It has been sending out about 362 MW in its present test run. The plant stands on the Padma, as the Ganga is known in Bangladesh, downstream of West Bengal. India signed up in 2018 to help train its staff.\n\n## What the licence allows\n\nThe Bangladesh Atomic Energy Regulatory Authority issued the licence to the state company that will run the plant. It moves the unit from the third stage of commissioning to the fourth, known as Stage D.\n\nA five-member team from the regulator inspected the plant on 26 December and found its trial running satisfactory, according to reports. The licence had been due on 30 December.\n\nPower will be raised in steps: 40 per cent, 50, 75, 90 and finally 100. Output is expected to reach half of capacity after 2 January. At each stage engineers will test the turbine and generator, the safety systems and the plant's connection to the grid. Short shutdowns are possible along the way.\n\n## How the unit got here\n\n- **11 October:** first criticality, the point at which a nuclear chain reaction sustains itself\n- **17 November:** first electricity sent to the grid, about 350 MW\n- **23 November:** second trial supply, about 320 MW for roughly 30 hours\n- **Late December:** third trial supply, about 362 MW, due to run until 31 December\n\nReports differ slightly on some of these figures and on whether the latest run began on 23 or 24 December.\n\n## Why it is done slowly\n\nA reactor behaves differently as it gets hotter and more powerful. Engineers need to confirm at each level that it responds as the design predicts and that it can be shut down safely. Operators must also show they can deal with faults, such as the sudden loss of the grid connection.\n\nIndia follows the same approach. Its newest reactor, at Rawatbhata in Rajasthan, reached criticality on 30 November and is also going through tests before it is connected.\n\nGrid stability is a real concern. A single 1,200 MW unit is large for a system the size of Bangladesh's. If it trips, other plants have to make up the shortfall within seconds.\n\n## Russia's project, with an Indian part\n\nRooppur is being built by Russia's state nuclear company, Rosatom. It will have two units of 1,200 MW each, for a total of 2,400 MW.\n\nIndia's part was set out in an agreement signed in Moscow in March 2018 by Bangladesh, Russia and India. It covered training, consulting support and the exchange of experience. It also allowed Indian companies to take part in construction and to supply equipment that is not critical to safety. It was described at the time as India's first civil nuclear project on foreign soil. We found no recent official account of how much of that work was carried out.\n\n## What it means for India and Bengal\n\n**Power trade.** Bangladesh buys electricity from India. A steady new source at home could, over time, reduce what it needs to import, though demand there is also growing.\n\n**Safety.** An accident at a plant close to the border would concern both countries. That makes prompt sharing of information between the two regulators important. Nothing in the reports we read suggests a safety problem at Rooppur.\n\n**Influence.** The plant ties Bangladesh to Russia for years for fuel and technical support, at a time when relations between Dhaka and Delhi are under strain.\n\n## What happens next\n\nTrial operation is expected to last about 10 months under the agreement with the contractor. Commercial generation can begin only when all the tests are complete and the regulator gives final approval. On that timetable, it would not start before late 2027.",
+  "sources": [
+    {
+      "title": "Prothom Alo English (BSS): Rooppur plant gets trial operation licence, eyes 600MW grid supply",
+      "url": "https://en.prothomalo.com/bangladesh/ia6mddcuo9"
+    },
+    {
+      "title": "The Daily Star: Rooppur Unit 1 gets trial run licence",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/rooppur-unit-1-gets-trial-run-licence-4371526"
+    },
+    {
+      "title": "Prothom Alo English: Bangladesh, Russia, India sign pact for Rooppur (March 2018)",
+      "url": "https://en.prothomalo.com/bangladesh/news/171924/Bangladesh-Russia-India-sign-pact-for-Rooppur"
+    }
+  ],
+  "correction": ""
+}
