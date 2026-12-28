@@ -1,0 +1,48 @@
+{
+  "title": "Axis, Saraswat and Karur Vysya report cyber incidents; nine banks hit in December",
+  "dek": "Saraswat Bank switched off its apps, net banking and website. Axis says its services are running normally.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Banking"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-28T07:21:47Z",
+  "updatedAt": "2026-12-28T07:21:47Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Three more Indian banks have reported cyber incidents since Saturday. Axis Bank, one of the country's largest private lenders, and Saraswat Bank, its largest urban cooperative bank, both made theirs public on Sunday. Karur Vysya Bank disclosed one a day earlier.\n\nBy our count that makes nine banks this month. Saraswat's customers were hit hardest: the bank turned off its mobile and internet banking and its website, and cash machine withdrawals were affected too. An official said on Monday that digital services would most likely be back by the evening.\n\n## What each bank has said\n\n**Axis Bank** told the stock exchanges late on Sunday that it had \"detected a cyber security incident\" and had begun protective steps. A first assessment found \"no impact on the bank's operations or business continuity\". It said digital banking and payments were working. It did not say when the incident was found, what kind it was, or whether any data was reached.\n\n**Saraswat Bank** said its services were \"temporarily put on hold as a matter of precaution\". It said no customer account was affected. It has told the Reserve Bank of India (RBI), and a forensic audit is under way. Branches opened as normal on Monday. One report said some customers had complained of problems for nearly two days before the bank explained.\n\n**Karur Vysya Bank** saw suspicious activity from a few internet addresses on its DLite mobile app. It blocked them and paused the app for a time. The app is working again and the bank reported no material impact.\n\n## Is this one attack?\n\nNobody has shown that it is. The incidents look different from each other: stolen login details in one case, a flood of automated traffic in another, unauthorised transfers in a third. No investigator has publicly linked them.\n\nSome of the rise may also reflect faster reporting. Banks are on alert, and Saraswat's official said measures taken after other banks' troubles had helped it spot the problem early.\n\nThe others to report incidents this month are Kotak Mahindra Bank, Bank of Maharashtra, Bank of India, Punjab & Sind Bank, Indian Bank and CSB Bank. The largest known loss is at Bank of Maharashtra, where about Rs 92.5 crore was taken in 1,113 unauthorised transactions.\n\n## Bank of India: check before you transfer\n\nBank of India stopped online transfers and the adding of new payees on 24 December. Some reports have said the service is back. We found no confirmation from the bank by early Monday afternoon, so customers should check with it before relying on a transfer.\n\n## What the market made of it\n\nAxis Bank shares fell by up to about 2% on Monday morning. Bank of India dropped more than 3% in early trade, and public-sector bank shares as a group were down about 1.3%.\n\n## What regulators have done\n\nThe RBI told senior executives of large banks on 14 December to strengthen their defences and hire specialists, according to reports. Private advisories followed on 20 and 22 December, one of them listing 22 software flaws known to have been exploited. The RBI has not published these.\n\n## What customers should do\n\n- **Look at your recent transactions** and your list of saved payees.\n- **Keep a fallback.** With the month-end near, do not leave rent, loan or salary payments to the last hour. A second account or some cash helps if an app goes down.\n- **Report anything wrong at once**, using the number on your card. The national cyber fraud helpline is 1930.\n- **Ignore calls or messages** offering to unlock or restore an account. Outages are a good time for fraudsters. Never share a PIN or one-time password.\n\nNew RBI rules from 1 January give customers more protection. Where a third party is at fault, they owe nothing if they report the fraud within five calendar days.\n\n## What happens next\n\nAxis says a detailed assessment is in progress. Its next filing should show whether any data was exposed. Saraswat's promised return on Monday evening is the first thing to watch.",
+  "sources": [
+    {
+      "title": "Forethreat: Axis Bank's exchange filing on a cyber security incident",
+      "url": "https://forethreat.com/news/axis-bank-cyber-security-incident-dec-2026/"
+    },
+    {
+      "title": "Millennium Post: Saraswat Bank likely to restore digital services by evening",
+      "url": "https://www.millenniumpost.in/business/saraswat-bank-likely-to-restore-digital-banking-services-by-evening-after-cyber-incident-688621"
+    },
+    {
+      "title": "ETV Bharat: Axis, CSB, Bank of India and Karur Vysya in focus after cyber incidents",
+      "url": "https://www.etvbharat.com/en/business/stocks-in-focus-axis-bank-csb-bank-ltd-bank-of-india-karur-vysya-bank-ltd-cyber-security-attack-enn26122801468"
+    },
+    {
+      "title": "Newsage: Saraswat Bank cyber incident disrupts digital services",
+      "url": "https://www.newsage.in/saraswat-bank-suspends-digital-services-cyber-incident/"
+    },
+    {
+      "title": "Upstox: Saraswat Bank suspends digital banking services",
+      "url": "https://upstox.com/news/business-news/latest-updates/saraswat-bank-suspends-digital-banking-services-after-cyber-incident-axis-bank-also-report-breach/article-205657/"
+    },
+    {
+      "title": "Elets BFSI: RBI alert on 22 exploited flaws",
+      "url": "https://bfsi.eletsonline.com/rbi-bank-cybersecurity-22-vulnerabilities/"
+    },
+    {
+      "title": "HDFC Sky: Sensex, Nifty open lower as bank stocks drag",
+      "url": "https://hdfcsky.com/news/bse-nse-sensex-december-28-2026-open-report-sensex-nifty-open-lower-as-banking-stocks-oil-drag"
+    }
+  ],
+  "correction": ""
+}
