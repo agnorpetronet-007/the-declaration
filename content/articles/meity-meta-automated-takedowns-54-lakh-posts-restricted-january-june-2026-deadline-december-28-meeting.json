@@ -1,0 +1,37 @@
+{
+  "title": "Why Meta blocked 54 lakh posts in India, and why the government now objects",
+  "dek": "The IT ministry says automated removals go too far and will set Meta a deadline. Meta has said it was largely following Indian law.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Meta",
+    "Digital policy",
+    "Online safety"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-29T07:24:19Z",
+  "updatedAt": "2026-12-29T07:24:19Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Meta restricted more than 54 lakh posts and other items in India in the first half of 2026. In the six months before that, the figure was about 41,400. The government now says the company is taking down too much, and plans to give it a deadline to change how it does so.\n\nThe IT ministry raised this with Meta officials at a meeting on Monday, according to reports citing unnamed government officials. They said the ministry was unhappy with the company's explanation, and that obeying Indian law could not be a reason for \"indiscriminate\" removals by automated systems. The length of the deadline has not been made public. Meta had not commented on the meeting in the reports we read.\n\n## Two explanations for one number\n\nThe figures come from Meta's own transparency report, and the rise is about 131-fold. The company and the government explain it differently.\n\n**Meta** says in the report that the \"large majority\" of the items were ones it was \"obligated to proactively restrict\", and it points to the amended IT Rules. They include identical copies of the same content, blocked in bulk. The categories it lists are online gaming, AI-made content showing prominent people, threats to India's sovereignty, gender-based harassment and promoting enmity between groups.\n\n**The government** says the choice to automate was Meta's own, according to the same officials, and that legal posts are being swept up with illegal ones.\n\nBoth could be true. A rule can set a short deadline, and a company can meet it with software that is too blunt.\n\n## The three-hour rule\n\nThe rule at the centre of this was changed in February 2026. Platforms used to have 36 hours to act on a lawful order to remove content. They now have three.\n\nMany of those requests come through Sahyog, a government portal run by the home ministry's cybercrime centre. Meta told the Madras High Court that it handles Sahyog requests in 1.7 to 1.8 hours on average, using \"enhanced internal automation\".\n\nThat leaves little time for a person to look at each post. A petition in the Delhi High Court makes the same argument. It says the deadline and the automatic link to the portal \"leave no scope for any human examination of individual items\".\n\nCritics of the government say it helped to build the system it is now complaining about. On 30 November the ministry told platforms to inform users when a post is removed at the government's request, which authority asked for it, and on what legal grounds.\n\n## How the dispute began\n\n- **July:** Facebook briefly removed a video posted by Prime Minister Narendra Modi. Meta blamed a technical fault and apologised. The ministry called the explanation \"not reasonable\".\n- **22 December:** the ministry said on X that it had summoned Meta over posts taken down or blocked on Facebook and Instagram.\n- **24 December:** it published a consultation paper on online safety, which would allow faster removal of posts by unverified users.\n- **28 December:** the meeting.\n\nThe last two pull in different directions. The ministry wants fewer wrongful removals by Meta, while its own paper proposes \"immediate takedown\" of posts by unverified accounts after a complaint, with an appeal only afterwards.\n\n## What it means for you\n\nIf your post disappears, ask the platform why. Under the November direction, it should tell you if a government agency was behind the removal and which law was cited. If it was the company's own decision, you can use its appeal process.\n\nNothing has changed yet in how Facebook or Instagram handle posts. Any new system will depend on what the ministry asks for in writing, which it has not published.\n\n## What happens next\n\nThe ministry's deadline to Meta is the first thing to watch, along with whether it covers other platforms. Comments on the online safety paper close on 31 January. The Delhi High Court case could matter most, because it challenges the three-hour rule itself.",
+  "sources": [
+    {
+      "title": "The Tribune (ANI): MeitY raises concerns over Meta's automated content takedowns",
+      "url": "https://www.tribuneindia.com/news/business/meity-raises-concerns-over-metas-automated-content-takedowns-to-set-timeline-for-corrective-measures-govt-sources"
+    },
+    {
+      "title": "Inc42: MeitY flags Meta's automated takedowns, seeks corrective action",
+      "url": "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/"
+    },
+    {
+      "title": "MediaNama: MeitY summons Meta officials over content takedowns",
+      "url": "https://www.medianama.com/2026/12/223-meity-summons-meta-content-takedowns-instagram-facebook/"
+    },
+    {
+      "title": "The Statesman: MeitY flags indiscriminate content takedowns by Meta",
+      "url": "https://www.thestatesman.com/india/meity-flags-indiscriminate-content-takedowns-by-meta-seeks-corrective-action-1503679665.html"
+    }
+  ],
+  "correction": ""
+}

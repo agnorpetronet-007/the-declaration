@@ -1,0 +1,35 @@
+{
+  "title": "Gaganyaan spacecraft passes shake and heat tests, and heads for Sriharikota in January",
+  "dek": "ISRO shook the spacecraft for its first uncrewed flight nearly 50 per cent harder than it expects at launch. Noise and radio tests are still to come.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "Gaganyaan",
+    "ISRO",
+    "Space"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-29T07:24:19Z",
+  "updatedAt": "2026-12-29T07:24:19Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "The spacecraft for India's first uncrewed Gaganyaan flight has come through its environmental tests, ISRO has announced. The tests, which show whether it can survive launch and work in orbit, were completed on Sunday, 27 December, at the U R Rao Satellite Centre in Bengaluru.\n\nIt is due to leave for the launch site at Sriharikota in January. ISRO still gives the launch date for the mission, called G1, as the first quarter of 2027, without naming a day.\n\n## What was tested\n\nThe orbital module is the part of Gaganyaan that goes into orbit: the crew module, where astronauts will one day sit, joined to the service module, which supplies power and propulsion. ISRO describes four sets of checks.\n\n- **Shaking.** Fitted with more than 450 sensors, the module was mounted on a shaker and vibrated at 1.48 times the level expected at launch. ISRO said its behaviour \"closely matched\" predictions.\n- **Heat and cold.** In a vacuum chamber it was taken through repeated swings between minus 30 and plus 50 degrees Celsius, as it would face in orbit.\n- **Direction.** Sensors and thrusters were checked in 138 combinations to make sure each one points and fires the right way.\n- **Unfolding.** The solar panel mechanisms and an antenna were made to deploy.\n\nThe third check sounds minor, but it isn't. If a thruster is wired the wrong way round, a command meant to steady the spacecraft would make it spin faster.\n\n## Why shake it harder than launch\n\nEngineers test beyond what they expect because their estimates could be wrong. Passing at 1.48 times the predicted level shows there is room for error. ISRO said the results confirm that \"the required design margins have been achieved\".\n\nFor a satellite, a failure means losing a machine. Gaganyaan's later flights will carry people, so the uncrewed ones have to show how the whole system behaves first.\n\n## What is left to do\n\nThe list is still long. Before the module leaves Bengaluru, ISRO plans:\n\n- tests for electromagnetic interference, to check that its electronics do not disturb one another\n- acoustic tests, which imitate the roar of a rocket at lift-off\n- more solar panel deployments\n\nAt Sriharikota, teams will fit the parachutes, fill the propellant tanks and run combined checks. The module will then be joined to the crew escape system and the rocket, a version of ISRO's heavy LVM3 adapted to carry people.\n\n## Background\n\nG1 will carry no one. It is meant to test the rocket, the return through the atmosphere, the parachutes and the recovery at sea in a single flight. It had been due by December 2026. On 23 December the government told the Lok Sabha that it had moved to early 2027.\n\nEarlier this month ISRO tested the floats that turn the crew module upright in the water, and a new way of opening the main parachutes in two stages.\n\nTwo more uncrewed flights, G2 and G3, are to follow. The first flight with astronauts, H1, is targeted by 2028. If it succeeds, India will be the fourth country to put people into orbit on its own rocket, after Russia, the United States and China.\n\n## What happens next\n\nThe move to Sriharikota is the milestone to watch. If the module leaves in January as planned, a launch by the end of March is possible, but a good deal of assembly has to fit into those weeks. A delay in that move would leave less time for it.",
+  "sources": [
+    {
+      "title": "ISRO: Orbital Module for G1 has successfully completed its environment tests",
+      "url": "https://www.isro.gov.in/OrbitalModuleforG1.html",
+      "primary": true
+    },
+    {
+      "title": "PIB: Department of Space release on the Gaganyaan schedule, 23 Dec 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353829&reg=3&lang=1",
+      "primary": true
+    },
+    {
+      "title": "FlightGlobal: Orbital module for first Gaganyaan uncrewed mission completes environmental tests",
+      "url": "https://www.flightglobal.com/space/2026/12/orbital-module-for-first-gaganyaan-uncrewed-mission-completes-environmental-tests/"
+    }
+  ],
+  "correction": ""
+}
