@@ -1,0 +1,40 @@
+{
+  "title": "SBI blames overnight outage on a 'technical issue'; Bandhan Bank reports a cyber incident",
+  "dek": "The country's biggest bank kept pushing back its restart time until 3 am. The government says an October data leak at SBI touched 4,280 customers.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Banking"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-29T13:24:30Z",
+  "updatedAt": "2026-12-29T13:24:30Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "State Bank of India (SBI), the country's largest bank, lost much of its digital service for several hours on Monday night. Online payments, its YONO app and UPI were all affected. The bank said everything was back at about 3 am on Tuesday and blamed a technical issue. It has not said what went wrong.\n\nSBI has not linked the failure to a cyberattack, and nor has any official. The question is being asked because of the timing. Within hours, Kolkata-based Bandhan Bank told the stock exchanges that it had detected a cyber incident. Reports count at least nine Indian banks that have disclosed one in December.\n\n## A night of moving deadlines\n\nSBI gave its updates on X. It first said services would return by 10.30 pm on Monday, then by 11.30 pm for YONO. At 11.22 pm it said YONO was working again. For the rest of its digital banking the deadline moved to 12.30 am, then 1.15 am, then 2 am.\n\n\"Our Digital Banking services have now been resumed. We regret the inconvenience,\" it said at around 3 am. Customers had been told to use cash machines or UPI Lite, which handles small payments, in the meantime.\n\nSBI shares were down about 1.6 per cent on Tuesday morning. Shares of public sector banks as a group ended the day 1.5 per cent lower.\n\n## What Bandhan Bank said\n\nBandhan Bank found its incident on Monday, 28 December. A first assessment showed no effect on its operations, it told the exchanges, and all services were working normally. A detailed review is under way.\n\nIt did not say what kind of incident it was, or whether anyone had reached customer data. Its first notice is close in wording to the one Axis Bank issued on Sunday.\n\n## The October leak at SBI\n\nThe government has separately given its first official figure for an earlier problem at SBI. In a written reply in the Lok Sabha, junior finance minister Pankaj Chaudhary said records found on the dark web in October affected 4,280 customers. The dark web is a hidden part of the internet where stolen data is often traded.\n\nIndia's cyber response agency, CERT-In, found the records and alerted the bank. SBI told the government that every affected customer had been informed by SMS, email and WhatsApp, and that an outside forensic investigation had been carried out.\n\nThe question came from Abhishek Banerjee of the Trinamool Congress. He had asked about reports that 3.75 lakh records were on sale. The reply did not explain why the two numbers are so far apart. Nor did it say what kind of information was exposed.\n\n## What the government is doing\n\nThe finance ministry's financial services secretary met the heads of public sector banks on Monday. They were told to stay alert and to review \"at the highest level\" how they would respond to an attack and recover from one.\n\nRules the Reserve Bank of India issued on 31 July require banks to have clear procedures for reporting incidents and for telling customers where necessary. They leave the bank to judge when that is. Several of this month's notices have said little beyond the fact that something happened.\n\n## What you should do\n\n- **Check Monday night's payments.** If money left your account but did not arrive, note the transaction number and complain to your bank first.\n- **Don't pay twice** until you know the first attempt failed.\n- **Be wary of calls or messages** offering to fix a failed payment or restore YONO. No bank will ask for your PIN or a one-time password.\n- **Know your rights.** If a fraud happens because of the bank's own negligence, you owe nothing, whether or not you reported it.\n- **Report fraud at once** to your bank and to the national helpline, 1930.\n\n## What to watch\n\nSBI's explanation is the main thing missing. Bandhan's next filing should show whether any data was reached. Both matter more than usual this week, with salaries, rents and loan instalments due at the turn of the year.",
+  "sources": [
+    {
+      "title": "Upstox: SBI online banking, YONO hit by tech glitch; Bandhan Bank reports cyber security incident (quotes the bank's filing)",
+      "url": "https://upstox.com/news/business-news/latest-updates/sbi-online-banking-yono-hit-by-tech-glitch-bandhan-bank-reports-cyber-security-incident/article-205729/"
+    },
+    {
+      "title": "The Hindu: SBI digital services restored after overnight outage; shares slip",
+      "url": "https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece"
+    },
+    {
+      "title": "The Hans India: Data of 4,280 SBI customers affected in dark web exposure: Govt",
+      "url": "https://www.thehansindia.com/news/national/data-of-4280-sbi-customers-affected-in-dark-web-exposure-govt-1157159"
+    },
+    {
+      "title": "Digit: 3.75 lakh records reportedly leaked, govt confirms 4,280 customers affected",
+      "url": "https://www.digit.in/news/general/sbi-data-breach-375-lakh-records-reportedly-leaked-on-dark-web-govt-confirms-4280-customers-were-affected.html"
+    },
+    {
+      "title": "HDFC Sky: Market close report, 29 December 2026",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+    }
+  ],
+  "correction": ""
+}
