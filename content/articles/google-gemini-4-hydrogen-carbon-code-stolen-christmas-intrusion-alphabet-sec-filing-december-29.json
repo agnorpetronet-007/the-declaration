@@ -1,0 +1,42 @@
+{
+  "title": "Hacker copied code of two Google AI models over Christmas, company tells regulator",
+  "dek": "Google says an employee credential was involved and no customer data was touched. It has not said whether the models themselves were taken.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Artificial intelligence",
+    "Google"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-30T02:22:59Z",
+  "updatedAt": "2026-12-30T02:22:59Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Google says a hacker broke into one of its cloud testing systems over Christmas and copied code from two of its newest artificial intelligence models. Its parent company, Alphabet, disclosed the theft to the US stock market regulator on Tuesday, under the heading used for material cybersecurity incidents.\n\nThe company said there was no sign that customer, user or training data had been accessed. It did not say how much code was copied or who was responsible.\n\n## What the filing says\n\nThe filing to the Securities and Exchange Commission runs to one paragraph. These are its main points:\n\n- **When:** 24 and 25 December.\n- **Where:** a \"standalone cloud testing environment hosting Gemini models\", meaning it stood apart from other systems.\n- **How:** the attacker \"exploited a vulnerability involving an employee credential\". That means some weakness connected to a staff member's login or access key. Google says there is no sign of an insider.\n- **What was taken:** \"copies of code from versions of\" Gemini 4 Hydrogen and Gemini 4 Carbon.\n- **What was not, so far as Google knows:** its other models, including those not yet released.\n\nGoogle says it has blocked the attacker, that its products are working normally, and that it is helping law enforcement to investigate. A blog post by two of its security chiefs, Heather Adkins and Chris Betz, gave much the same account.\n\n## The question it leaves open\n\nThe key word is \"code\". An AI system has two valuable parts. One is the software that runs it. The other is the \"weights\", the billions of numbers a model learns during training, which cost enormous sums to produce.\n\nIf only the running software was copied, the damage may be limited. If \"code\" is loose wording for weights, that is \"a different level of concern altogether\", Juan Andres Guerrero-Saade of the security firm SentinelOne told reporters. Whoever held the weights could, in principle, run or copy much of what Google built.\n\nGoogle has not said which it was, and it did not answer reporters' questions. Nor has it said when it discovered the break-in, or whether it suspects a government.\n\n## Why these models matter\n\nBoth were released in recent weeks. They are built to carry out long tasks by themselves, such as writing software. Carbon is the more advanced. Reports differ on how widely it is available: the filing calls both models \"widely available\", while one report said Carbon had been held back from the general public because of its cybersecurity abilities.\n\nSome security specialists said this was the first publicly known theft of code from a leading AI company. Others cautioned that rivals may have been hit without saying so. The French company Mistral disclosed a security incident in its own test systems two days earlier. No link between the two has been established.\n\n## What it means for India\n\n**If you use Gemini or Gmail,** nothing in the filing suggests your account or data was exposed, and it does not ask users to do anything. Turning on two-step verification is sensible in any case.\n\n**For companies,** the method is the lesson. The way in was a flaw involving one employee's credential, and the target was a test system, the kind of place that often has weaker protection than the live service. Indian banks have had a difficult month of their own: by Monday, nine had been hit by cyber incidents in December.\n\n**For governments,** the theft strengthens the argument that advanced AI models are strategic assets, to be guarded like chip designs. India is building its own models and hosts large data centres for foreign firms, so it has an interest in how these systems are secured.\n\n## What happens next\n\n- **More disclosure:** US rules require a company to update its filing if it learns significant new facts.\n- **The investigation:** the FBI has declined to comment.\n- **Washington:** leaders of the top AI companies are due to testify to Congress in February, as worries about AI and security grow.",
+  "sources": [
+    {
+      "title": "Alphabet Inc.: Form 8-K, Item 1.05 Material Cybersecurity Incidents, 29 Dec 2026 (US SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+      "primary": true
+    },
+    {
+      "title": "BBC News: Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+    },
+    {
+      "title": "NBC News/Reuters: Google says hacker stole code of two Gemini AI models",
+      "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960"
+    },
+    {
+      "title": "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+      "title": "The Hindu/PTI: Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
+      "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
+    }
+  ],
+  "correction": ""
+}
