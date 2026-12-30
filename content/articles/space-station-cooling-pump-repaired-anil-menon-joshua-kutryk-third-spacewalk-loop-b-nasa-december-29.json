@@ -1,0 +1,38 @@
+{
+  "title": "Anil Menon and crewmate fix space station's cooling in third spacewalk in six days",
+  "dek": "A pump that ran for over 20 years failed on 21 December. The new one is working, and equipment that was switched off will come back over the coming days.",
+  "section": "Science",
+  "format": "standard",
+  "topics": [
+    "International Space Station",
+    "NASA",
+    "Space"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-30T02:22:59Z",
+  "updatedAt": "2026-12-30T02:22:59Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Two astronauts have repaired the International Space Station's damaged cooling system, finishing the job on their third spacewalk in six days. NASA's Anil Menon, whose father is from Kerala, and Canada's Joshua Kutryk ended the work at 12.03 am IST on Wednesday.\n\nThe replacement pump was started from the ground and the cooling loop \"is operating normally\", NASA said. The seven people on board were never in immediate danger, but the station had been left without a backup for one of its most important systems.\n\n## What went wrong\n\nThe station keeps cool rather as a car engine does. Ammonia is pumped around two separate loops, picks up heat from the equipment inside, and releases it into space through large radiators.\n\nOn 21 December the pump in one of them, Loop B, stopped after a circuit breaker feeding it tripped. It had been running for more than 20 years. Attempts to restart it from the ground failed.\n\nThe other loop carried on working. But one loop cannot cool everything, so controllers switched off less important equipment, mainly in the Harmony, Columbus and Kibo modules. Life support and the freezers that hold research samples were kept running. Had the second loop also failed, most work on the American side of the station might have had to stop, and the crew might have had to come home early.\n\n## Three trips outside\n\n- **24 December:** the pair began disconnecting the old pump, but a jammed coolant line forced them to stop early.\n- **27 December:** with a method worked out by engineers on the ground, they freed the line, took out the failed pump and moved on to installing the spare.\n- **29 December:** they connected four fluid lines, moved the old pump to a storage platform outside the station and cleared up. This took 6 hours and 27 minutes.\n\nThe replacement unit weighs about 780 pounds on Earth, or roughly 350 kg. It weighs nothing in orbit, but it is just as hard to start and stop moving, which is why handling it is slow work in thick gloves. Leaking ammonia is a further danger, because it is toxic and must not be carried back inside on a spacesuit.\n\n\"It's been a heck of a week,\" Mr Kutryk said once they were inside.\n\n## Who is Anil Menon\n\nMr Menon is an emergency doctor and a colonel in the US Space Force. He was born in Minneapolis to a father from Ottapalam in Kerala's Palakkad district and a mother from Ukraine. He made his first spacewalk only in August. Tuesday's was his eighth, according to NASA.\n\n## Why it matters\n\nThis is the third time a pump of this kind has had to be replaced. The earlier repairs were in 2010, which took three spacewalks, and in 2013, which took two.\n\nThe first part of the station was launched in 1998, and it was not meant to last for ever. NASA plans to retire it and bring it down in a controlled way. Until then, ageing parts will go on failing, and each repair uses up spares. Two pumps of this type now remain in reserve, going by the three that were reported to be on board before this week.\n\nThere is a lesson here for India too, which plans a space station of its own. Building one is only the first step. It also has to be designed so that people in spacesuits can take it apart and mend it.\n\n## What happens next\n\nTeams on the ground will spend the coming days restoring power to the systems and experiments that were turned off. Tuesday's outing was the 289th spacewalk for the building and upkeep of the station.",
+  "sources": [
+    {
+      "title": "NASA: Astronauts complete spacewalk, restore station cooling functionality, 29 Dec 2026",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+      "primary": true
+    },
+    {
+      "title": "NPR: Spacewalk to replace faulty pump on space station successful",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful"
+    },
+    {
+      "title": "CBS News: NASA plans Christmas Eve spacewalk to repair critical cooling system",
+      "url": "https://www.cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair/"
+    },
+    {
+      "title": "Onmanorama: NASA astronaut with Kerala roots Anil Menon completes first spacewalk",
+      "url": "https://www.onmanorama.com/news/world/2026/08/07/nasa-astronaut-with-kerala-roots-anil-menon-completes-first-ever-spacewalk.html"
+    }
+  ],
+  "correction": ""
+}

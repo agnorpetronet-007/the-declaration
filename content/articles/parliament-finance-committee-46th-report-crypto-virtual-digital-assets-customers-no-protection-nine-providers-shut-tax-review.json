@@ -1,0 +1,39 @@
+{
+  "title": "If your crypto exchange shuts, no law clearly protects your coins, MPs' panel finds",
+  "dek": "Nine of 54 registered platforms have closed, and nobody has told Parliament what happened to customers' assets. The panel says India isn't ready for a full crypto law.",
+  "section": "Business",
+  "format": "standard",
+  "topics": [
+    "Cryptocurrency",
+    "Parliament",
+    "Indian economy"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-30T02:22:59Z",
+  "updatedAt": "2026-12-30T02:22:59Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Indians who keep cryptocurrency with an exchange have no clear legal protection if it closes down, a parliamentary committee has found. Nine of the 54 registered platforms are reported to have stopped operating or been wound up. The committee says it has not been told what became of their customers' assets.\n\nEven so, the Standing Committee on Finance does not want a full law for the sector yet. India \"is not, at present, adequately prepared\" for one, says its report, presented to the Lok Sabha on Tuesday. It wants the government to protect customers under existing laws, and to check whether the present crypto taxes are doing their job.\n\n## The gap\n\nWe read the 46th report of the committee, which is headed by the BJP MP Bhartruhari Mahtab. Its central finding is that present rules cover the company, its officers and its books, \"but not the assets it holds for customers\".\n\nThe committee said it knew of no rule requiring platforms to hold customers' coins in trust or keep them separate from their own money. It is also unclear where customers would stand in the queue if a platform went bankrupt.\n\nThe sums are large. As of October 2026, 55 registered platforms reported about 4.42 crore verified users and holdings of about Rs 24,661 crore. One person can be counted more than once, because the ministry says verified users are not the same as unique users.\n\n## What it recommends\n\n- **Separate the money:** examine making platforms keep customers' assets apart from their own and publish independently certified statements of what they hold.\n- **An industry fund:** examine cover for losses from hacks, theft or breakdowns, paid for by the platforms and not backed by the government.\n- **No one under 18:** platforms should check every user's age against PAN or other identity records.\n- **Yearly security audits,** in place of one check at registration.\n- **Inheritance:** a way for legal heirs to recover assets when the holder dies.\n\nNone of this would cover a fall in prices. The measures should not be read as approval of crypto, the committee says. It agrees with the finance ministry that regulation should not lend these assets legitimacy.\n\n## The tax question\n\nGains on crypto are taxed at 30 per cent, with no setting off of losses, and 1 per cent is deducted at source on each transfer. Nothing changes now. But the committee wants the Central Board of Direct Taxes to assess, within a fixed time, whether those rates push people to foreign platforms. After that the government could look again at the 1 per cent deduction.\n\nThere are signs of such a shift. Between May and October 2026, registered foreign platforms took in crypto deposits worth about Rs 23,148 crore, against Rs 8,676 crore on Indian ones. The picture is mixed, though. Purchases on Indian platforms, at Rs 17,124 crore, were still higher than the Rs 10,271 crore on foreign ones.\n\n## How much has been lost to fraud\n\nSome reports on Tuesday said crypto crime had cost victims Rs 2,243 crore this year. The report itself gives a figure one-tenth of that: Rs 224.24 crore, in 2,380 complaints between 1 January and 10 November. That matches the average loss it states, about Rs 9.42 lakh a complaint.\n\nOnly Rs 1.54 crore of it had been put on hold by late November. The government has no figure for how much was returned to victims.\n\nThe true total is probably higher. Another 12,671 complaints mentioned crypto but were filed under other headings, and the Rs 224 crore does not appear to include them.\n\n## What it means for you\n\n- A platform's registration with the Financial Intelligence Unit is an anti-money-laundering step. It is not a licence or a guarantee.\n- If your platform has stopped working, there is no special scheme that will repay you.\n- Ask what proof a platform publishes that it holds customers' assets, and keep your own records of what you own.\n\n## What happens next\n\nThe recommendations do not bind the government. The committee also wants a decision on joining a global system for sharing data on crypto accounts, so that exchanges of information can begin in 2027. The Union Budget is about a month away, but nothing in the report says any tax change will be in it.",
+  "sources": [
+    {
+      "title": "Lok Sabha: Standing Committee on Finance, 46th Report, 'A Study on Virtual Digital Assets and Way Forward' (PDF)",
+      "url": "https://sansad.in/getFile/app/lsscommittee/Finance/18_Finance_46.pdf?source=app",
+      "primary": true
+    },
+    {
+      "title": "Lok Sabha Secretariat: press release on the 46th Report, 29 Dec 2026 (PDF)",
+      "url": "https://sansad.in/getFile/app/lsscommittee/Finance/pr_files/Press%20Release-46th%20Report_VDA.pdf?source=app",
+      "primary": true
+    },
+    {
+      "title": "The Hindu: India is not prepared for comprehensive regulation of cryptos, finds parliamentary panel",
+      "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece"
+    },
+    {
+      "title": "Millennium Post: Crypto crime losses in 2026, parliamentary panel",
+      "url": "https://www.millenniumpost.in/nation/crypto-crime-drains-rs-2243-cr-in-2026-just-rs-154-cr-frozen-panel-688859"
+    }
+  ],
+  "correction": ""
+}
