@@ -1,0 +1,46 @@
+{
+  "title": "Bengal's schools will use face scans for attendance. What parents should know",
+  "dek": "The state has issued instructions for a phone-based system. The national rule on children's data that would govern it is not yet in force.",
+  "section": "Bengal",
+  "format": "standard",
+  "topics": [
+    "Bengal education",
+    "Digital policy",
+    "Bengal government"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-30T13:24:30Z",
+  "updatedAt": "2026-12-30T13:24:30Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "West Bengal has told its schools how to start taking attendance by scanning faces, for both pupils and teachers. The Paschimbanga Samagra Shiksha Mission, which runs the state's school programmes, issued the instructions on Monday, 28 December, according to reports.\n\nOfficials have earlier given 2 January as the start date and said the system would in time cover about 1.6 crore pupils and 4 lakh teachers. The latest notice describes a more gradual start. In the first phase, two teachers from each of 50 chosen schools in every district will be trained.\n\nWe have not seen the notice itself. This account is based on reports of it.\n\n## How it is meant to work\n\n- **For pupils:** a teacher photographs the class on a phone. Software compares each face with stored pictures and produces a list of who is present, which the teacher then checks.\n- **For teachers:** attendance is recorded by a face scan, with a location check to show they are at the school. This will be compulsory.\n- **The records:** these would link to Banglar Shiksha, the state's school database, and be held at the State Data Centre.\n\nThe plan also allows for optional text messages to parents when a child is absent for long.\n\nA trial was planned for December. Reports put its size at anything from 100 to 150 schools. We found no published results, so it is not known how often the software failed to recognise a child or picked the wrong one.\n\n## Why the state wants it\n\nThe department says roll calls use up teaching time and that paper registers are easy to get wrong. The Education Minister, Dipak Barman, has said the system will help schools track attendance and encourage pupils to come regularly.\n\nAccurate records could help schools notice sooner when a child stops coming. They would also show whether teachers are turning up.\n\n## What the law says about children's data\n\nIndia's Digital Personal Data Protection Rules were notified in November 2025. The part that covers children takes effect on 13 May 2027, more than four months after this system is due to begin.\n\nWhen it does, companies and public bodies will generally need a parent's verifiable consent to use a child's data. Schools have an exemption. They may carry out \"tracking and behavioural monitoring\" without that consent, but only for two purposes: their own educational activities, or the safety of enrolled children.\n\nAttendance appears to fit. Other uses of the same photographs may not. The rules do not mention face scans in schools, and no court has yet tested the point.\n\n## Questions the reports do not answer\n\n- Will parents be asked, and can a family refuse?\n- How long will photographs be kept, and are they deleted when a child leaves?\n- Who can see the data? Can the police or other departments ask for it?\n- What happens to a child the software fails to recognise? A wrong absence could matter where benefits depend on attendance.\n- What will schools do where the signal is poor, or where teachers do not want to use their own phones?\n\nThe last point matters most for remote schools, such as those in the hills and the Sundarbans. We could not find whether the app works offline.\n\n## What parents can do\n\nAsk the school three things in writing: whether it is among the first 50 in the district, what pictures it will hold, and who to contact if a record is wrong. Keep your own note of days missed for illness until the system has settled down.\n\n## A busy January for schools\n\nThis is one of several changes for the new school year. Primary schools have been told to give each class its own teacher. The state has also picked 844 junior high schools to be raised to high schools, and upper primary schools with fewer than 20 pupils for several years in a row may be merged with others nearby.\n\nEach depends on staff, and Bengal is short of teachers. The attendance system could save some of their time, or add another task to their day. The first weeks should show which.\n\n## What happens next\n\nSchools reopen for the new session in January. The things to watch are the published instructions, the list of schools in each district, and any results from the December trial.",
+  "sources": [
+    {
+      "title": "The Statesman: Now, Bengal to use facial recognition to record students' attendance",
+      "url": "https://www.thestatesman.com/cities/kolkata/now-bengal-to-use-facial-recognition-to-record-students-attendance-1503680188.html"
+    },
+    {
+      "title": "Digital Personal Data Protection Rules, 2025: Fourth Schedule (text, reproduced by DPDPA.com)",
+      "url": "https://www.dpdpa.com/schedule/schedule4.html",
+      "primary": true
+    },
+    {
+      "title": "DPDPA.com: Rule 12, exemptions for processing children's data, text and commencement",
+      "url": "https://www.dpdpa.com/dpdparules/rule12.html"
+    },
+    {
+      "title": "Particle: West Bengal to use facial recognition for school attendance from Jan 2",
+      "url": "https://particle.news/story/west-bengal-to-use-facial-recognition-for-school-attendance-from-jan-2"
+    },
+    {
+      "title": "Education Post: West Bengal biometric attendance in schools from January 2, 2027",
+      "url": "https://educationpost.in/news/education/schools/west-bengal-biometric-attendance-schools-january-2-2027"
+    },
+    {
+      "title": "Elets Digital Learning: West Bengal AI attendance app for schools",
+      "url": "https://digitallearning.eletsonline.com/2026/11/west-bengal-ai-attendance-app/"
+    }
+  ],
+  "correction": ""
+}
