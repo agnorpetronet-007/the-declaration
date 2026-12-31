@@ -1,0 +1,42 @@
+{
+  "title": "RBI says banks are strong but warns on gold loans and borrowers juggling several debts",
+  "dek": "Bad loans are at a multi-decade low. Yet defaults at gold-loan companies have nearly doubled, and most small unsecured loans go to people who already have three.",
+  "section": "Business",
+  "format": "standard",
+  "topics": [
+    "RBI",
+    "Banking",
+    "Indian economy"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-31T07:22:11Z",
+  "updatedAt": "2026-12-31T07:22:11Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "India's banks are in their best shape for decades, but strain is building among households that borrow against gold or carry several loans at once, the Reserve Bank of India has warned. Its half-yearly Financial Stability Report was published on Wednesday.\n\nBank and non-bank balance sheets are sound, the central bank said in its release, and capital would stay well above the legal minimum even in a crisis. Governor Sanjay Malhotra added a caution in the report. The system's resilience, he wrote, \"should neither breed complacency nor be mistaken for safety\".\n\n## The warning on gold loans\n\nLoans against gold jewellery have become the fastest-growing kind of consumer credit. The total rose 51.3 per cent in the year to September 2026, according to reports of the document. Gold loans now make up 23.2 per cent of retail lending other than home loans, up from 14.9 per cent in March 2024.\n\nTrouble is showing at finance companies that specialise in them. Bad loans there nearly doubled to 2.1 per cent in the July-September quarter. The figure is 0.3 per cent at private banks and 0.1 per cent at public sector banks.\n\nThe RBI is also uneasy about \"top-ups\", where a customer borrows more on an existing gold loan. About 90 per cent of those given by finance companies in April-June came without any extra gold being pledged.\n\nThe danger lies in the gold price. While it rises, the jewellery covers the debt. If it falls sharply, more borrowers could default and more pledged jewellery could be auctioned. Gold loans are still only 7.7 per cent of all lending by banks and finance companies, and the RBI does not regard them as a threat to the whole system.\n\n## Too many loans at once\n\nHousehold debt reached 45.9 per cent of GDP in March 2026, compared with 45.5 per cent six months earlier. The RBI considers that manageable. Its concern is who is borrowing.\n\nNearly seven in ten small unsecured loans went to people already repaying three or more. Unsecured means nothing is pledged, as with most personal loans and app-based credit. Someone in that position has little room if a job is lost or interest rates rise, and one missed payment can lead to others.\n\n## How strong are the banks?\n\n- **Bad loans:** 1.6 per cent of all bank lending in September, a multi-decade low\n- **Lending:** up 17.7 per cent in a year, slightly faster than deposits, which grew 16.8 per cent\n- **Profit:** up 25.2 per cent\n\nThe RBI also tested 46 large banks against imagined shocks. Their combined capital ratio, a measure of the cushion against losses, was 17.5 per cent in September. It would slip to 15.6 per cent by March 2028 if things go roughly as expected, and to 13 per cent in the harsher of two bad scenarios. The minimum is 9 per cent.\n\nA separate and more extreme test pushed bad loans up to 8.2 per cent. In that case up to six banks could fall below the minimum. The banks were not named in the reports we read.\n\nFinance companies look less even. Of 174 tested, 18 could fall short of their 15 per cent requirement even without a shock.\n\n## Cyber attacks and AI\n\nThe report lists cyber attacks and artificial intelligence among the newer risks. The RBI surveyed 26 institutions, and about 70 per cent had detected attacks that used AI. Two had lost money to deepfake impersonation, in which a voice or face is faked. At least nine Indian banks have reported cyber incidents this month.\n\n## What it means for you\n\nThe report does not change any rule or interest rate. A few practical points follow from it; they are ours, not the RBI's:\n\n- **Before a gold top-up,** ask what happens if the gold price falls, and how much notice you get before an auction.\n- **If you have three or more loans,** list the monthly payments together before taking another.\n- **For lenders,** a warning like this can lead to stricter checks, so some applicants may find small loans harder to get.\n\n## What happens next\n\nThe wider economy will decide how much of this matters. Growth was strong at 7.9 per cent in July-September. But retail inflation reached 6.2 per cent in November, above the RBI's 6 per cent upper limit, and oil jumped on Thursday on fears of new US strikes on Iran. Dearer fuel would squeeze the same households the report is worried about.",
+  "sources": [
+    {
+      "title": "Reserve Bank of India: RBI releases the Financial Stability Report, December 2026 (press release, 30 December 2026)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+      "primary": true
+    },
+    {
+      "title": "Daijiworld: RBI flags rising gold loan stress, household debt and cyber risks",
+      "url": "https://daijiworld.com/news/newsDisplay?newsID=1340407"
+    },
+    {
+      "title": "National Herald: RBI warns against complacency as gold loan stress builds",
+      "url": "https://www.nationalheraldindia.com/business/rbi-warns-against-complacency-as-gold-loan-stress-builds"
+    },
+    {
+      "title": "Particle: RBI forecasts low bad loans but warns shocks could expose risks",
+      "url": "https://particle.news/story/rbi-forecasts-low-bad-loans-but-warns-shocks-could-expose-goldloan-household-and-ai-risks"
+    },
+    {
+      "title": "Indian Opinion: RBI reports household debt at 45.9% of GDP",
+      "url": "https://indianopinion.org/rbi-flags-multiple-loans-as-household-debt-reaches-45-9-of-gdp/"
+    }
+  ],
+  "correction": ""
+}
