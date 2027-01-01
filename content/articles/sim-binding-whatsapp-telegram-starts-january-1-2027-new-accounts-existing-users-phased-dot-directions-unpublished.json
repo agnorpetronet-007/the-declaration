@@ -1,0 +1,41 @@
+{
+  "title": "SIM rule for WhatsApp starts today: new accounts first, no sudden cut-off for others",
+  "dek": "New accounts on messaging apps must be tied to the SIM in the phone. A digital rights group says the full orders have never been published.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Digital policy",
+    "Cybersecurity",
+    "WhatsApp"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2027-01-01T07:24:11Z",
+  "updatedAt": "2027-01-01T07:24:11Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Anyone opening a new WhatsApp, Telegram or Signal account in India from today must have the registered SIM card in the phone. The rule, known as SIM binding, came into force on Friday after a year of argument between the government and the apps.\n\nIf you already have an account, it should not stop working overnight. The government softened the plan in December, and existing users are to be moved over in stages. No final date has been given for them.\n\n## What changes for you\n\nAccording to the communications ministry's release of 12 December, as reported:\n\n- **New accounts:** can be created only with SIM binding.\n- **Existing accounts:** the app should check by itself whether the registered SIM is in the phone. If it is not, expect messages and help on how to fix it.\n- **If you do nothing:** the app can limit your account in phases and finally log you out, after \"adequate opportunity\" to comply. You can get back in once the SIM is in place.\n- **WhatsApp on a computer:** still works once linked to a phone that has the SIM. The computer does not need one.\n\nAn early plan to log out web users every six hours has been dropped in favour of checks based on risk, according to a reply in Parliament in April.\n\nThe people most likely to run into trouble are those who keep their number in a second handset, use a tablet, share an account at work, or travel abroad with a foreign SIM.\n\n## Why the government wants it\n\nUntil now an account kept working after its SIM was taken out, switched off or moved overseas. The government says fraud gangs used this to run scams from abroad on Indian numbers, which made them hard to trace. It put losses to cyber fraud at more than Rs 22,800 crore in one year.\n\n## Why it was softened\n\nThe first version would have made apps stop working when the SIM was removed. Meta, which owns WhatsApp, called that impractical. WhatsApp has more than 500 million users in India, and offered to apply the check only to accounts it considered risky, about 3% to 4% of them. A government committee turned that down in November.\n\nThen on 10 December the telecom department wrote to the companies asking for \"graded\" steps instead. One official said forcing it on everyone at once risked \"chaos\", because many people in villages would not know what the rule was.\n\n## The questions that remain\n\n**What exactly is the rule?** The Internet Freedom Foundation, a digital rights group, says four documents contain the directions and none has been published. It also says they do not match. The December letter asks for binding where \"technically feasible\", while the press release two days later says companies \"are required\" to act.\n\n**Is it legal?** The foundation argues that the telecom law covers networks, not messaging apps. The government issued the directions under its telecom cyber security rules. We found no court ruling on the point.\n\n**Will it work?** Doubters say determined criminals will find ways around it. One expert quoted by the foundation thought it might cut such crime by only 2% to 3%. The government has not published an estimate of its own.\n\nReports also differ on how many apps are covered. The original order of November 2025 went to eight services, including Arattai, ShareChat and JioChat. The December letter went to six.\n\n## What you can do now\n\n- Keep the SIM for your WhatsApp number active, and in the phone you use for the app.\n- If you have an old number on the account, change it in the app's settings before you lose the SIM.\n- Back up your chats.\n- Be wary of any message or call that says your account will be blocked unless you click a link or share a code. Fraudsters often exploit rule changes. Act only on notices inside the app itself.\n\n## What happens next\n\nThe apps now have to show how they will apply the rule, and how much warning they will give. The foundation has asked the telecom department to publish its orders and put the rule on hold for public comment. It has also written to committees in both Houses of Parliament.",
+  "sources": [
+    {
+      "title": "DD News: SIM binding mandatory for messaging apps from January 1, 2027; existing users to get transition period (carries the PIB release)",
+      "url": "https://ddnews.gov.in/en/sim-binding-mandatory-for-messaging-apps-from-january-1-2027-existing-users-to-get-transition-period/"
+    },
+    {
+      "title": "Internet Freedom Foundation: SIM binding starts on 1 January 2027; DoT has not published the directions that require it",
+      "url": "https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/"
+    },
+    {
+      "title": "The Star (Reuters): India backs down from SIM-binding rule for WhatsApp and others",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/india-drops-plan-mandating-whatsapp-other-apps-to-link-sim-card-or-app-will-stop-working"
+    },
+    {
+      "title": "The Pioneer: SIM binding from January 1, eight messaging apps covered by DoT order",
+      "url": "https://dailypioneer.com/technology/sim-binding-from-january-1-whatsapp-telegram-among-eight-messaging-apps-covered-by-dot-order"
+    },
+    {
+      "title": "News On AIR: DoT mandates SIM binding for messaging apps to curb digital fraud",
+      "url": "https://www.newsonair.gov.in/dot-mandates-sim-binding-for-messaging-apps-to-curb-digital-fraud"
+    }
+  ],
+  "correction": ""
+}

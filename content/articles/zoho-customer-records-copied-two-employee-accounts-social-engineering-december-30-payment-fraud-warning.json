@@ -1,0 +1,41 @@
+{
+  "title": "Zoho says intruders copied customer records after tricking two employees",
+  "dek": "The Indian software company says passwords, card numbers and data stored in its apps are safe. The main danger now is fake invoices and calls in its name.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Cybersecurity",
+    "Data privacy"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-31T07:22:11Z",
+  "updatedAt": "2026-12-31T07:22:11Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Zoho, the Indian software company, has told customers that intruders copied some of their details after taking over the work accounts of two employees. The accounts were captured through \"a social engineering attack\", it said in a notice published on Wednesday, meaning that the staff were deceived into giving access.\n\nPasswords, card and bank account numbers, and the business data that customers keep inside Zoho's applications were not affected, according to the company. It has not said how many customers are involved.\n\n## What was taken\n\nOne of the two accounts was used to copy information from the system in which Zoho keeps records about its own customers. The notice says the copied records may include:\n\n- **Contact details:** name, job title, email address, phone number, company name and address\n- **Dealings with Zoho:** subscriptions, renewals, invoices, payments and contracts\n- **Conversations:** records of contact with its sales and support teams\n\nZoho says it has cut off the intruders' access, secured the two accounts and is looking for other unusual activity. It is telling affected customers directly and informing authorities where the law requires it. The company has apologised for what it called a \"security lapse\", according to reports.\n\n## What we do not know\n\nThe notice leaves several questions open. It does not say when the break-in happened, how long it lasted, who was responsible or what the second account was used for. It does not say which countries' customers are affected. Zoho says its investigation is continuing and that it will add to the notice.\n\n## Why details like these matter\n\nNobody can log in to an account with a name and an invoice number. But they are enough to make a fraud convincing. A caller who knows which product a firm uses, when its subscription is due and whom it last spoke to at Zoho will sound genuine.\n\nThat is the risk the company itself stresses. It asks customers to check any request to pay into a different bank account, or by a different method, before sending money.\n\n## If you or your firm uses Zoho\n\nThe company's advice, in short:\n\n- **Verify before paying.** Confirm any change of bank details through Zoho's official website, not through the message that asked for it.\n- **Share nothing.** Zoho says it will never ask by phone or email for a password, a one-time code or a backup code.\n- **Refuse odd requests.** It will not ask you to approve a sign-in you did not start, or to pay into a personal account, by gift card or in cryptocurrency.\n- **Tell your accounts team.** They are the likeliest targets. Pass the notice to them and to whoever manages your Zoho account.\n\nQuestions can be sent to breach-notification@zohocorp.com. The notice does not tell customers to change their passwords, because it says none were exposed.\n\n## Background\n\nZoho sells email, accounting, customer management and office software to businesses. It also has a public role in India. The government told Parliament in December 2025 that 12.68 lakh official email accounts had been moved to its platform, among them those of central government staff.\n\nNothing in the notice suggests that those mailboxes were touched, and the company says data inside its applications is unaffected. The notice does not mention government accounts specifically.\n\nThe method is a familiar one. Attackers often find it easier to fool a person than to break software. Several Indian banks and a power company have reported cyber incidents this month, though nothing we have read connects them to this one.\n\nIndia's new data protection rules will require companies to inform a regulator, and the people affected, after a breach of personal data. Those duties are due to begin in May 2027, according to legal guides. Until then, separate rules already require many cyber incidents to be reported to CERT-In, the national cybersecurity agency.\n\n## What happens next\n\nThe number of people affected is the figure to watch for. Customers who have not heard from Zoho should not assume they are in the clear, since the inquiry is not finished.",
+  "sources": [
+    {
+      "title": "Zoho: Security incident involving some customers' information (company notice, 30 December 2026)",
+      "url": "https://www.zoho.com/blog/general/security-notice.html",
+      "primary": true
+    },
+    {
+      "title": "The Hacker News: Zoho confirms hackers stole customer data after compromising two employee accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    },
+    {
+      "title": "YourStory: Zoho hit by data breach, customer logins unaffected",
+      "url": "https://yourstory.com/2026/12/zoho-customer-data-breach"
+    },
+    {
+      "title": "Storyboard18: MeitY migrates 12.68 lakh official accounts to Zoho Cloud",
+      "url": "https://www.storyboard18.com/digital/meity-mandates-nic-email-system-migrates-12-68-lakh-official-accounts-to-zoho-cloud-85635.htm"
+    },
+    {
+      "title": "DPDPA TrustOS: Personal data breach notification under the DPDP Rules",
+      "url": "https://dpdpatrustos.com/dpdp-act/breach-notification"
+    }
+  ],
+  "correction": ""
+}

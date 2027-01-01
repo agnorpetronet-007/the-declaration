@@ -1,0 +1,28 @@
+{
+  "title": "Judges may use AI but must check every detail, Delhi High Court rules in Akasa Air case",
+  "dek": "It threw out a Rs 1.08 crore award after finding signs that a lower court had relied on unchecked AI summaries.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Artificial intelligence",
+    "Courts"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2026-12-30T13:24:30Z",
+  "updatedAt": "2026-12-30T13:24:30Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Judges can use artificial intelligence to research, summarise and even draft judgments, but must check the result down to the smallest detail before signing, the Delhi High Court has ruled. A human judge has to stay in control throughout. \"Judge-in-the-Loop (JITL) is Mandatory,\" it said.\n\nThe court made the point while cancelling a Rs 1.08 crore award against the airline Akasa Air. Justices Prathiba M. Singh and Dinesh Bhatt found that the lower court's judgment contradicted itself on what the Supreme Court had said. They took that as a sign that AI had been used to summarise past rulings without proper checking.\n\nThat is the High Court's own conclusion. The reports we read do not mention any admission or explanation from the lower court. We have not seen the judgment itself, only reports that quote it.\n\n## What went wrong\n\nThe case began with a holiday booking. A travel agency, ABS Tour and Travels, booked 640 seats on Akasa flights between Delhi and Goa for Christmas and New Year 2023-24. It paid an advance of Rs 4.82 lakh on tickets worth about Rs 19.30 lakh.\n\nThe agency says the airline cancelled without notice and then put the seats back on sale at about Rs 17,000 each. It sued for lost profit. In February 2026 a commercial court awarded it Rs 1.08 crore.\n\nAkasa appealed. It said the judgment credited Supreme Court rulings with things they had not said, and that there was not enough proof of the loss. The High Court found:\n\n- the same Supreme Court ruling was read in different ways in different parts of the judgment\n- the damages were worked out wrongly, because the full value of the tickets cannot simply be counted as lost profit\n\n## The rules it set out\n\n- **Allowed:** research, summaries and first drafts, as long as everything is verified. The judges said AI could help clear simple cases, such as traffic fines, where the law is settled.\n- **Not allowed:** putting pleadings or case papers into publicly available AI tools, even for a summary. That could expose the private details of the people involved.\n- **Always:** the judge who signs is responsible for every word. The use of AI is no excuse.\n\nThe court applied the same principle to government authorities and tribunals that decide disputes. It wants judges trained to use the tools well. Its judgment will be sent to judicial officers across Delhi's district courts.\n\n## Why it matters\n\nAI systems that produce text can state things that are untrue in a confident tone, including court rulings that do not exist. Lawyers in several countries have been caught citing them. This case raises a different worry: that the errors can reach the judgment itself.\n\nFor people in court, that is serious. A wrong citation in a lawyer's argument can be challenged before the decision. A mistake in the judgment has to be put right on appeal, which costs time and money.\n\nIndia's courts are also under pressure to go faster, with a very large backlog of cases. That is why the ruling does not ban the technology. The Supreme Court has published draft rules on the use of AI in courts this year, and the High Court drew on them. They are not final.\n\n## If you have a case in court\n\nYou can ask your lawyer to check that every ruling quoted in a judgment exists and says what is claimed. If it does not, that can be a ground for appeal, as it was here. It is also reasonable to ask whether your own papers are being put into a public AI tool.\n\n## What happens next\n\nThe fight over the Goa tickets is not finished. The High Court did not decide who broke the contract. It sent the case to a different commercial court, which will hear final arguments again without new evidence.\n\nBoth sides are due there on 12 January 2027. Rs 20 lakh that Akasa deposited with the High Court will stay there until the case is decided.",
+  "sources": [
+    {
+      "title": "LiveLaw: 'Judge-in-the-Loop is mandatory', Delhi High Court on verifying AI-assisted judgments (quotes the judgment)",
+      "url": "https://www.livelaw.in/high-court/delhi-high-court/judge-in-the-loop-is-mandatory-delhi-high-court-says-judges-cannot-abdicate-responsibility-of-verifying-ai-assisted-judgments-564389"
+    },
+    {
+      "title": "Millennium Post: 'Judge-in-the-loop' mandatory for AI-assisted judgments",
+      "url": "https://www.millenniumpost.in/big-stories/judge-in-the-loop-mandatory-for-ai-assisted-judgments-judges-cannot-abdicate-responsibility-delhi-hc-688902"
+    }
+  ],
+  "correction": ""
+}

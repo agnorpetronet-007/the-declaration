@@ -1,0 +1,46 @@
+{
+  "title": "US bans Chinese cars and car software from today. Indian parts makers have homework to do",
+  "dek": "The new law looks at who designed a car's technology as well as where it was built. China supplies about 36% of India's imported car parts.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "India-China",
+    "Digital policy",
+    "Geopolitics"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2027-01-01T02:22:16Z",
+  "updatedAt": "2027-01-01T02:22:16Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "A US law that shuts Chinese cars out of the American market starts to take effect today. President Donald Trump signed the Connected Vehicle Security Act on Wednesday. It bars the import and sale of vehicles designed or made in China, Russia, Iran or North Korea, or by companies those countries control.\n\nThe law goes further than earlier rules because it also covers the technology inside the car. A vehicle built in a third country, India included, can be blocked if it was designed by a Chinese-controlled company or runs on Chinese software.\n\n## Why software is the target\n\nModern cars carry cameras, location tracking and a permanent internet connection, and makers can update them remotely. The law's backers say a hostile state could use that to spy on drivers or disable vehicles. The law is a precaution. The material we read cites no case of this happening in the US.\n\n## When each part starts\n\nAccording to an analysis by the US law firm Holland & Knight:\n\n- **1 January 2027:** the ban on vehicles\n- **Model year 2027:** covered software, such as connectivity and automated-driving systems\n- **2030:** connectivity hardware\n- **Model year 2032:** battery-management electronics, which could slip to 2034\n- **By the end of 2032:** the making and sale of vehicles over 10,000 pounds, about 4.5 tonnes. Importing them is banned from 2027.\n\nBattery cells and packs are not covered. Some companies already established in the US get more time.\n\nOwnership matters too. A carmaker is caught if Chinese interests hold more than 25% of it. That falls to 20% in 2030. Congress raised both limits after concern that Mercedes-Benz and Volvo would be hit.\n\nThe House of Representatives passed the final version by 405 votes to 7. The restrictions last 15 years and can be extended.\n\n## What the two sides say\n\n**Washington.** John Moolenaar, who chairs the House committee on China, said the law \"defends America's national security, consumer data, and the future of American manufacturing\".\n\n**Beijing.** Foreign ministry spokesperson Mao Ning said the US had \"overstretched the concept of national security\". China \"strongly deplores and firmly rejects\" the law, she said, adding that it would hurt American buyers and global supply chains.\n\nChinese carmakers sell very little in the US, where tariffs had already priced them out. The bigger effect may be on suppliers in other countries.\n\n## What it means for India\n\n**The opening.** India sold car parts worth about $6.2 billion to the US in 2025-26, roughly 26% of its parts exports, according to industry figures cited in reports. American buyers looking for non-Chinese suppliers could turn to Indian ones.\n\n**The catch.** India's own industry leans on China. China accounted for about 36% of India's imported car components in 2025-26, up from 29% a year earlier, according to the Automotive Component Manufacturers Association.\n\nMost ordinary parts, such as bolts and castings, have nothing to do with connectivity and should not be affected. Companies that make connected systems, control units or battery electronics will need to know where their chips, code and designs come from.\n\n**Joint ventures.** The ownership limits could matter for any Indian carmaker with a large Chinese shareholder that wants to sell in America.\n\n**Trade pressure.** Washington is already unhappy about Chinese inputs in Indian goods. In November the US Trade Representative proposed duties of up to 25% on some Indian products, partly on that ground. Comments close on 5 January and hearings start on 25 January. Most cars and core parts would be exempt from those duties because they already pay a separate 25% tariff.\n\n## What happens next\n\nThe US Commerce Department must update its existing rules to match the law. Those rules will decide how much proof foreign suppliers have to give.",
+  "sources": [
+    {
+      "title": "US House Select Committee on China: statement on the signing of the Connected Vehicle Security Act",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/president-trump-drives-american-national-security-forward-signs-ban-on-chinese-vehicles",
+      "primary": true
+    },
+    {
+      "title": "Holland & Knight: The Connected Vehicle Security Act, what companies need to know",
+      "url": "https://www.hklaw.com/en/insights/publications/2026/12/the-connected-vehicle-security-act-what-companies-need-to-know"
+    },
+    {
+      "title": "Al Jazeera: Trump signs law targeting Chinese vehicle technology",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears"
+    },
+    {
+      "title": "BBC: Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+    },
+    {
+      "title": "Autocar Professional: China inputs at heart of US tariff case against India",
+      "url": "https://www.autocarpro.in/news/china-inputs-at-heart-of-us-tariff-case-against-india-automotive-impact-seen-narrow-but-uneven-136169"
+    },
+    {
+      "title": "ABC Live: Connected Vehicle Security Act and India's China dilemma",
+      "url": "https://abclive.in/2027/01/01/connected-vehicle-security-act-india-china"
+    }
+  ],
+  "correction": ""
+}
