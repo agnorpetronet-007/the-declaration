@@ -1,0 +1,41 @@
+{
+  "title": "Railways sets 15 May deadline to retire its 1986 ticketing system",
+  "dek": "The replacement should handle 1.5 lakh bookings a minute and let you pick a berth. It will not add a single seat, and an earlier deadline was missed.",
+  "section": "Technology",
+  "format": "standard",
+  "topics": [
+    "Indian Railways",
+    "Digital policy"
+  ],
+  "author": "Declaration Desk",
+  "publishedAt": "2027-01-02T07:22:08Z",
+  "updatedAt": "2027-01-02T07:22:08Z",
+  "lead": false,
+  "breaking": false,
+  "status": "published",
+  "body": "Indian Railways will finish moving to a new ticket booking system by 15 May, Railway Minister Ashwini Vaishnaw has said. It will replace the Passenger Reservation System, the software behind every reserved ticket, which dates from 1986.\n\nThe new system is meant to handle 1.5 lakh bookings a minute and let passengers choose their berths. It is expected to be in full operation from June. That should ease the rush when Tatkal booking opens, but it will not create more seats.\n\n## What changes for passengers\n\n- **Speed:** six times as many bookings a minute as the 25,000 the minister gave for the present system.\n- **Enquiries:** more than 40 lakh a minute, up from 4 lakh, according to a government paper published in August.\n- **Berths:** passengers will be able to pick one while booking. At present they can only state a preference.\n- **Language:** a multilingual interface for bookings and enquiries.\n\nA redesigned website from IRCTC, the railways' ticketing company, has been on trial since July. It has fewer steps and pop-ups, shows availability in all classes at once and saves passenger details. It will be connected to the new system. The existing site handles about 14.5 lakh bookings a day.\n\n## Why the old system struggles\n\nThe reservation system replaced paper registers at station counters. It does more than sell tickets: it assigns seats, runs waiting lists and prepares the charts for each train.\n\nIts present version was installed in 2010 on a type of server and operating system that the government paper says was \"designed for a different scale of digital demand\". Since then booking has moved online. Between June 2025 and June 2026, passengers booked 65.08 crore reserved tickets, and 89 per cent of them were bought online, the paper says.\n\nThe pressure peaks when Tatkal opens, as lakhs of people try at the same moment. The railways has also tried to keep out bots and touts, by requiring Aadhaar checks for online Tatkal since July 2025 and one-time passwords after that.\n\n## A deadline that has moved\n\nThis is not the first date the railways has given. In June 2025 it said the new system would be ready by the end of that year. Moving trains across began only in August 2026. By 30 October more than 2,200 had been shifted, according to a report. We found no newer figure, so it is hard to say how close the railways is to finishing.\n\nThe official numbers do not match either. The government paper in August said the present system handles 32,000 bookings a minute, not 25,000. On that figure the new one would be a little under five times as fast, not six. Nobody has explained the difference.\n\n## What it will not do\n\nA faster system decides who gets through first. It does not change how many berths there are. On crowded routes, such as those from Howrah and Sealdah before Durga Puja, tickets could sell out even more quickly once more people can book in the same minute.\n\nWhether choosing a berth will cost extra has not been said in the reports we read.\n\n## What happens next\n\nTrains will go on moving across in batches. An official of the Railway Board has described the approach as \"slow and steady load-based testing\". Passengers do not need to do anything, and tickets already booked are not reported to be affected. The first real test will come after June, with the festival bookings that open 60 days ahead of travel.",
+  "sources": [
+    {
+      "title": "Government of India (PIB): From Queues to Clicks, four decades of passenger reservation, 6 Aug 2026 (PDF)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202686945401.pdf",
+      "primary": true
+    },
+    {
+      "title": "The Pioneer: Railways targets May 15 for replacing 40-year-old reservation system",
+      "url": "https://dailypioneer.com/india/railways-targets-may-15-for-replacing-40-year-old-passenger-reservation-system"
+    },
+    {
+      "title": "Millennium Post: End of the line for Railways' 40-year-old ticketing system",
+      "url": "https://www.millenniumpost.in/big-stories/end-of-the-line-for-railways-40-year-old-ticketing-system-689259"
+    },
+    {
+      "title": "Madhyamam: Railways to complete new reservation system by May 15",
+      "url": "https://madhyamamonline.com/india/indian-railways-to-complete-new-passenger-reservation-system-upgrade-by-may-15-1587353"
+    },
+    {
+      "title": "Business Today: Railways shifts 2,200 trains to new reservation platform (Nov 2026)",
+      "url": "https://www.businesstoday.in/india/story/indian-railways-shifts-2200-trains-to-new-reservation-platform-what-changes-for-passengers-567985-2026-11-18"
+    }
+  ],
+  "correction": ""
+}
